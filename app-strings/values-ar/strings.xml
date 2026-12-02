@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">وحدة تحكم الوسائط ScreenOnAuto</string>
     <string name="stop_mirroring">إيقاف النسخ المطابق</string>
     <string name="pref_auto_start_title">بدء النسخ المطابق تلقائيًا</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">المساعد ذو الامتيازات ما زال من إصدار أقدم من التطبيق — انقر على «قطع الاتصال» بالأعلى، ثم أعد الاتصال</string>
     <string name="pref_root_screen_off_probe_crashed">التحقق من هذه الميزة يُعطّل المساعد ذا الامتيازات على هذا الهاتف، لذلك توقّف التطبيق عن السؤال — انقر على «قطع الاتصال» بالأعلى، ثم أعد الاتصال للمحاولة مرة أخرى</string>
     <string name="root_screen_off_failed">تعذّر إطفاء الشاشة — تم تعتيم الإضاءة الخلفية بدلًا من ذلك</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">اتصل أولًا بـ Shizuku أو Root</string>
     <string name="pref_root_display_category">شكل الشاشة</string>
     <string name="pref_root_display_override_title">مطابقة شاشة الهاتف مع شاشة السيارة</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">شاشة السيارة أعرض من أن يُمدّ الهاتف إلى هذا الحد، لذلك جرى تصغير الضلع القصير بدلًا من ذلك</string>
     <string name="pref_root_display_derived_active">المطبَّق حاليًا: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">غيّره النظام إلى %1$d×%2$d، لذلك لا يتطابق الشكلان تمامًا</string>
-    <string name="pref_root_display_value_out_of_range">أدخل رقمًا بين %1$d و%2$d</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">أدخل رقمًا بين %1$d و%2$d</string>
     <string name="pref_root_display_restore_done">تمت استعادة شاشة الهاتف</string>
     <string name="pref_root_display_restore_failed">تعذّرت الاستعادة. اتصل بـ Shizuku أو Root وأعد المحاولة، أو نفّذ من الحاسوب: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">استعادة الشاشة</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">جارٍ استعادة شاشة الهاتف…</string>
     <string name="restore_shortcut_mirroring">غير ممكن أثناء النسخ المطابق — تعود شاشة الهاتف تلقائيًا عند إيقاف النسخ المطابق</string>
     <string name="pref_display_override_takes_over">لا يُستخدم أثناء تفعيل «%1$s»</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">حقن اللمس الحقيقي</string>
     <string name="pref_root_touch_injection_summary">تصل لمسات السيارة إلى الهاتف كحركات إصبع حقيقية: الضغط المطوّل والسحب وعدة أصابع</string>
     <string name="pref_root_virtual_touch_title">شاشة لمس افتراضية</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">سياسة الخصوصية</string>
     <string name="about_link_terms">شروط الاستخدام</string>
     <string name="about_link_licenses">تراخيص الجهات الخارجية</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">ابدأ النسخ المطابق على الهاتف</string>
     <string name="mirror_wait_step_open">افتح ScreenOnAuto وانقر على «%1$s»</string>
     <string name="mirror_wait_step_allow">في النافذة التي تظهر، انقر على «%1$s»</string>
     <string name="mirror_wait_allow_button">بدء</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">أدخل عددًا صحيحًا</string>
     <string name="number_reset_default">الافتراضي</string>
     <string name="number_clear">مسح</string>
     <string name="value_off">إيقاف</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto متصل</string>
     <string name="status_aa_disconnected">Android Auto غير متصل</string>
@@ -221,7 +230,6 @@
     <string name="pref_overlay_summary">يتيح التعتيم التلقائي وقفل الاتجاه والتعتيم الليلي</string>
     <string name="pref_write_settings_summary">يتيح قفل الاتجاه في وضع الجهاز اللوحي (Android 16 والإصدارات الأحدث)</string>
     <string name="pref_accessibility_summary">لمسات Android Auto تتحكم في شاشة الهاتف</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">النسخ المطابق «ScreenOnAuto»</string>
@@ -254,13 +262,11 @@
     <string name="restore_notice_title_plain">شاشة الهاتف ليست بشكلها الأصلي</string>
     <string name="restore_notice_sub">ليس شكلها الأصلي، ويبقى كذلك بعد إعادة التشغيل</string>
     <string name="action_restore">استعادة</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">تجريبي</string>
     <string name="tag_nav_mirror">النسخ المطابق ScreenOnAuto</string>
     <string name="tag_legacy_mirror">النسخ المطابق Legacy</string>
     <string name="pref_video_delay_summary">يطابق الصورة مع صوت يصل متأخرًا</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">يظهر في السيارة «%1$s»</string>
     <string name="shortcut_car_icon_only">في السيارة الأيقونة فقط</string>
