@@ -10,7 +10,9 @@ defaults:
       layout: "doc"
 
 # Repo tooling and the app's string resources, not site content (tools/ holds the CI scripts;
-# app-strings/ is the translation source, see app-strings/README.md).
+# app-strings/ is the translation source, see app-strings/README.md; crowdin.yml is written by
+# Crowdin's GitHub integration).
 exclude:
   - tools/
   - app-strings/
+  - crowdin.yml

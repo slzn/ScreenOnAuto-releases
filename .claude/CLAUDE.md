@@ -135,6 +135,63 @@ whichever side changed, and stops on a conflict). So:
   *Contributions* section.
 - Every README has a short "Help Translate" section (before Special Thanks) linking there.
 
+### Crowdin (since 2026-12-02)
+
+`app-strings/` is also a Crowdin project, **https://crowdin.com/project/screenonauto** (project ID
+951017, public, owner slzn), so volunteers can translate without Git. Set up in the Crowdin web UI,
+not by hand:
+
+- **GitHub integration** (Crowdin → Integrations → GitHub, "source and translation files" mode)
+  on branch `main`. It owns the root `crowdin.yml` — edit the file filter in the integration's
+  branch configuration, which commits the file to `main` itself; don't hand-edit it.
+  One filter: `/app-strings/values/*.xml` → `/app-strings/values-%two_letters_code%/%original_file_name%`.
+  Approved translations come back once a day (or on "Sync Now") as a PR from branch
+  `l10n_main`; squash-merge it and delete the branch (Crowdin recreates it).
+  **CI does not run on it:** every Crowdin commit message carries `[ci skip]`, so
+  `check-strings.yml` is skipped on the PR, and on the squash commit too if its message keeps
+  the commit list. Before merging, run the check on the PR branch
+  (`git archive origin/l10n_main app-strings | tar -x -C <tmp>` then
+  `python3 tools/check_strings.py <tmp>/app-strings`), and merge with a fresh body
+  (`gh pr merge <n> --squash --delete-branch --subject "…" --body "…"`) so the push check runs.
+- **Language codes** (Settings → Languages → custom language codes): `two_letters_code` is
+  overridden for Indonesian → `in`, Chinese Simplified → `zh-rCN`, Chinese Traditional →
+  `zh-rTW`; every other target already matches its `values-*` folder. Twelve `locale` overrides
+  (ar de es fr id it ja ko ru th tr vi → the site's codes) are left over from a docs filter
+  that was dropped; harmless, and ready if docs ever come back.
+- **Export:** skip untranslated strings, export only approved translations, no context in files.
+  Volunteers' suggestions reach the repo only after they are approved in Crowdin (the free
+  plan cannot require approval to join, so the approval is the gate).
+- **Hidden strings:** `night_dim_trigger_entries`, `force_orientation_mode_entries` (`@string/…`
+  references) and `auto_dim_delay_values` (seconds) exist only in `values/arrays.xml` and must
+  not be translated, so they are hidden in Crowdin. The proper fix — `translatable="false"` on
+  those three arrays in the app repo — is still to do; then unhide nothing, Crowdin drops them.
+- **Export format:** Crowdin rebuilds each locale file on the English skeleton — XML declaration,
+  `xmlns:tools`, the English comments, English order, no blank lines. That was normalized once
+  (PR #111); don't "tidy" it back, or every Crowdin PR turns into a reformat. Its plural rules
+  for es/fr/it/pt have no `many`, so those `<plurals>` carry only `one`/`other` (Android falls
+  back to `other`, and the texts were identical).
+- **Free plan = 40,000 hosted words = English source words × target languages.** The app
+  strings are ~1.7k words × 18 ≈ 31k. **Docs do not fit** (the three site-only pages alone are
+  ~5.5k words × 14 ≈ 77k), so docs stay out of Crowdin and keep the hand-synced 15-language
+  workflow. Adding a target language or a large block of English strings eats into the limit;
+  check Crowdin's usage bar first.
+
+**The repo and Crowdin must not drift.** "Always import new translations from the repository"
+is off (Crowdin's advice), so a translation edited only in the repo is unknown to Crowdin, and
+its next export puts the old text back — or, for a brand-new key that Crowdin has no approved
+translation for, leaves it out, which fails `check_strings.py`. So:
+
+- **Translation fixes** go in Crowdin (edit + approve), not in the XML here.
+- **New or changed English strings with translations written at the same time** (the usual
+  app-repo flow): merge any open Crowdin PR first; push the English change so Crowdin picks
+  up the new source; then upload the changed locale files in Crowdin → Translations → Upload
+  existing translations, with "Allow target translation to match source" and "Approve added
+  translations" ticked. `values-in` and `values-pt` are not auto-detected there — set them to
+  Indonesian and Portuguese, Brazilian by hand.
+- **A translation PR from GitHub** is still welcome: after merging, upload the files it touched
+  the same way.
+- After merging a Crowdin PR, run the app repo's string sync as for any translation PR.
+
 ## Repository Structure
 
 ```
@@ -160,6 +217,7 @@ ScreenOnAuto-releases/
 │                             text (Jekyll-excluded; README.md there is the public translation guide)
 ├── .github/CONTRIBUTING.md ← points contributors at app-strings/README.md
 ├── images/                 ← site images (incl. how-to-use screenshots)
+├── crowdin.yml             ← written by Crowdin's GitHub integration (see "Crowdin"); Jekyll-excluded
 ├── robots.txt / sitemap.xml← this site's own SEO files (sitemap: 120 URLs)
 ├── <32-hex>.txt            ← IndexNow key file; must sit at the site root to cover the whole host
 │                             (the key is public by design; it is also KEY in tools/indexnow.py)

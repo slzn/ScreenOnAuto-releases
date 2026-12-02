@@ -5,6 +5,15 @@ files the app is built from, so a fix merged here ships in the next release. Cor
 welcome: a word that sounds machine-made, a setting whose name doesn't match what the phone
 calls it, a typo.
 
+## The easy way: Crowdin
+
+The same strings are on Crowdin: **https://crowdin.com/project/screenonauto**. Sign in, pick
+your language, and suggest a better wording next to any string; no Git, no XML, no escaping.
+Suggestions are reviewed there, and approved ones come back to this folder as a pull request.
+The style and punctuation rules below apply on Crowdin too.
+
+If you prefer Git, a pull request against the files here works just as well; read on.
+
 ## Where your language is
 
 | Folder | Language | | Folder | Language |
@@ -23,8 +32,9 @@ calls it, a typo.
 Indonesian is `values-in`, not `id`: Android resource folders use the old locale code.
 `values-pt` is Brazilian Portuguese (`tela`, not `ecrã`).
 
-Each folder has `strings.xml` and, for most languages, `arrays.xml`. Change only the text
-between the tags. Never rename, add or remove a `name="…"`.
+Each folder has `strings.xml` and `arrays.xml`. Change only the text between the tags. Never
+rename, add or remove a `name="…"`. The files are written by Crowdin's export, which is why each
+one repeats the English file's comments and follows its order.
 
 ## How to send a fix
 
