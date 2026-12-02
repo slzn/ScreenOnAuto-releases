@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto Contrôleur multimédia</string>
     <string name="stop_mirroring">Arrêter la duplication</string>
     <string name="pref_auto_start_title">Démarrage automatique</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">L\'assistant privilégié provient encore d\'une version plus ancienne de l\'application — appuyez sur «&#160;Se déconnecter&#160;» ci-dessus, puis reconnectez-vous</string>
     <string name="pref_root_screen_off_probe_crashed">La vérification de cette fonctionnalité fait planter l\'assistant privilégié sur ce téléphone&#160;: l\'application ne la demande plus — appuyez sur «&#160;Se déconnecter&#160;» ci-dessus, puis reconnectez-vous pour réessayer</string>
     <string name="root_screen_off_failed">Impossible d\'éteindre l\'écran — le rétroéclairage a été atténué à la place</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">Connectez-vous d\'abord à Shizuku ou Root</string>
     <string name="pref_root_display_category">Forme de l\'écran</string>
     <string name="pref_root_display_override_title">Adapter l\'écran du téléphone à celui de la voiture</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">L\'écran de la voiture est trop large pour étirer autant le téléphone&#160;; le côté court a donc été réduit à la place</string>
     <string name="pref_root_display_derived_active">Actuellement en vigueur&#160;: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">Le système a changé cela en %1$d×%2$d&#160;; les formes ne correspondent donc pas exactement</string>
-    <string name="pref_root_display_value_out_of_range">Saisissez un nombre entre %1$d et %2$d</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">Saisissez un nombre entre %1$d et %2$d</string>
     <string name="pref_root_display_restore_done">Écran du téléphone rétabli</string>
     <string name="pref_root_display_restore_failed">Rétablissement impossible. Connectez-vous à Shizuku ou Root et réessayez, ou depuis un ordinateur exécutez&#160;: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">Rétablir l\'écran</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">Rétablissement de l\'écran du téléphone…</string>
     <string name="restore_shortcut_mirroring">Impossible pendant la duplication — l\'écran du téléphone se rétablit tout seul quand elle s\'arrête</string>
     <string name="pref_display_override_takes_over">Inutilisé tant que «&#160;%1$s&#160;» est activé</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">Injection tactile réelle</string>
     <string name="pref_root_touch_injection_summary">Les touchers dans la voiture arrivent au téléphone comme de vrais gestes du doigt&#160;: appui long, glisser et plusieurs doigts</string>
     <string name="pref_root_virtual_touch_title">Écran tactile virtuel</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">Politique de confidentialité</string>
     <string name="about_link_terms">Conditions d\'utilisation</string>
     <string name="about_link_licenses">Licences tierces</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">Lancez la duplication sur le téléphone</string>
     <string name="mirror_wait_step_open">Ouvrez ScreenOnAuto et appuyez sur «&#160;%1$s&#160;»</string>
     <string name="mirror_wait_step_allow">Dans la fenêtre qui s\'affiche, appuyez sur «&#160;%1$s&#160;»</string>
     <string name="mirror_wait_allow_button">Commencer</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">Saisissez un nombre entier</string>
     <string name="number_reset_default">Par défaut</string>
     <string name="number_clear">Effacer</string>
     <string name="value_off">Désactivé</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto connecté</string>
     <string name="status_aa_disconnected">Android Auto non connecté</string>
@@ -211,14 +220,12 @@
     <string name="perm_not_granted">Non accordé</string>
     <plurals name="status_permissions_missing">
         <item quantity="one">%d autorisation non accordée — certaines fonctions ne marcheront pas</item>
-        <item quantity="many">%d autorisations non accordées — certaines fonctions ne marcheront pas</item>
         <item quantity="other">%d autorisations non accordées — certaines fonctions ne marcheront pas</item>
     </plurals>
     <string name="pref_notification_access_summary">«&#160;ScreenOnAuto Contrôleur multimédia&#160;» dans Android Auto affiche et contrôle ce qui est lu sur le téléphone</string>
     <string name="pref_overlay_summary">Active l\'atténuation automatique, le verrouillage de l\'orientation et l\'atténuation de nuit</string>
     <string name="pref_write_settings_summary">Active le verrouillage de l\'orientation en mode tablette (Android 16 et versions ultérieures)</string>
     <string name="pref_accessibility_summary">Les interactions tactiles d\'Android Auto contrôlent l\'écran du téléphone</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">Duplication «&#160;ScreenOnAuto&#160;»</string>
@@ -251,13 +258,11 @@
     <string name="restore_notice_title_plain">L\'écran du téléphone n\'a pas sa forme d\'origine</string>
     <string name="restore_notice_sub">Ce n\'est pas sa forme d\'origine, et elle est conservée après un redémarrage</string>
     <string name="action_restore">Rétablir</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Expérimental</string>
     <string name="tag_nav_mirror">Duplication ScreenOnAuto</string>
     <string name="tag_legacy_mirror">Duplication Legacy</string>
     <string name="pref_video_delay_summary">Aligne l\'image sur un son qui arrive en retard</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Affiche «&#160;%1$s&#160;» dans la voiture</string>
     <string name="shortcut_car_icon_only">Icône seule dans la voiture</string>
