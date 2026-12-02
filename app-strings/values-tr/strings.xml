@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto Medya Denetleyicisi</string>
     <string name="stop_mirroring">Yansıtmayı durdur</string>
     <string name="pref_auto_start_title">Yansıtmayı otomatik başlat</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">Ayrıcalıklı yardımcı hâlâ uygulamanın eski sürümünden kalma — yukarıdaki “Bağlantıyı kes”e dokunun, sonra yeniden bağlanın</string>
     <string name="pref_root_screen_off_probe_crashed">Bu özelliğin denetlenmesi bu telefonda ayrıcalıklı yardımcıyı çökertiyor, bu yüzden uygulama artık sormuyor — yukarıdaki “Bağlantıyı kes”e dokunun, sonra yeniden bağlanarak tekrar deneyin</string>
     <string name="root_screen_off_failed">Ekran kapatılamadı — bunun yerine arka ışık karartıldı</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">Önce Shizuku veya Root ile bağlanın</string>
     <string name="pref_root_display_category">Ekran biçimi</string>
     <string name="pref_root_display_override_title">Telefon ekranını araca uydur</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">Araba ekranı, telefonu o kadar uzatmak için fazla geniş; bunun yerine kısa kenar küçültüldü</string>
     <string name="pref_root_display_derived_active">Şu anda geçerli: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">Sistem bunu %1$d×%2$d olarak değiştirdi, bu yüzden biçimler tam olarak eşleşmiyor</string>
-    <string name="pref_root_display_value_out_of_range">%1$d ile %2$d arasında bir sayı girin</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">%1$d ile %2$d arasında bir sayı girin</string>
     <string name="pref_root_display_restore_done">Telefon ekranı geri yüklendi</string>
     <string name="pref_root_display_restore_failed">Geri yüklenemedi. Shizuku veya Root ile bağlanıp yeniden deneyin ya da bir bilgisayardan şunu çalıştırın: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">Ekranı geri yükle</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">Telefon ekranı geri yükleniyor…</string>
     <string name="restore_shortcut_mirroring">Yansıtma sırasında olmaz — yansıtma durduğunda telefon ekranı kendiliğinden geri gelir</string>
     <string name="pref_display_override_takes_over">“%1$s” açıkken kullanılmaz</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">Gerçek dokunma enjeksiyonu</string>
     <string name="pref_root_touch_injection_summary">Araçtaki dokunuşlar telefona gerçek parmak hareketleri olarak ulaşır: uzun basma, sürükleme ve çok parmak</string>
     <string name="pref_root_virtual_touch_title">Sanal dokunmatik ekran</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">Gizlilik Politikası</string>
     <string name="about_link_terms">Kullanım Koşulları</string>
     <string name="about_link_licenses">Üçüncü taraf lisansları</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">Yansıtmayı telefonda başlatın</string>
     <string name="mirror_wait_step_open">ScreenOnAuto\'yu açıp “%1$s” düğmesine dokunun</string>
     <string name="mirror_wait_step_allow">Açılan pencerede “%1$s” düğmesine dokunun</string>
     <string name="mirror_wait_allow_button">Başlat</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">Bir tam sayı girin</string>
     <string name="number_reset_default">Varsayılan</string>
     <string name="number_clear">Temizle</string>
     <string name="value_off">Kapalı</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto bağlı</string>
     <string name="status_aa_disconnected">Android Auto bağlı değil</string>
@@ -217,7 +226,6 @@
     <string name="pref_overlay_summary">Otomatik karartma, yön kilidi ve gece karartmasını etkinleştirir</string>
     <string name="pref_write_settings_summary">Tablet modunda (Android 16 ve üzeri) yön kilidini etkinleştirir</string>
     <string name="pref_accessibility_summary">Android Auto dokunuşları telefon ekranını kontrol eder</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">“ScreenOnAuto” yansıtması</string>
@@ -250,13 +258,11 @@
     <string name="restore_notice_title_plain">Telefon ekranı özgün şeklinde değil</string>
     <string name="restore_notice_sub">Özgün şekli değil ve yeniden başlattıktan sonra da böyle kalır</string>
     <string name="action_restore">Geri yükle</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Deneysel</string>
     <string name="tag_nav_mirror">ScreenOnAuto yansıtması</string>
     <string name="tag_legacy_mirror">Legacy yansıtması</string>
     <string name="pref_video_delay_summary">Görüntüyü geç gelen sesle eşler</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Araçta “%1$s” görünür</string>
     <string name="shortcut_car_icon_only">Araçta yalnızca simge</string>
