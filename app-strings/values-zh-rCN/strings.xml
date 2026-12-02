@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto 媒体控制器</string>
     <string name="stop_mirroring">停止镜像</string>
     <string name="pref_auto_start_title">自动开始镜像</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">特权服务仍是旧版应用残留的 — 请点按上方的“断开连接”，再重新连接</string>
     <string name="pref_root_screen_off_probe_crashed">查询这项功能会导致这部手机的特权服务中止，因此应用不再查询 — 请点按上方的“断开连接”，再重新连接以重新尝试</string>
     <string name="root_screen_off_failed">无法关闭屏幕 — 改为将背光调暗</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">请先连接至 Shizuku 或 Root</string>
     <string name="pref_root_display_category">画面形状</string>
     <string name="pref_root_display_override_title">让手机画面比例匹配车机</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">车机画面太宽，无法把手机拉那么长，因此改为缩短边</string>
     <string name="pref_root_display_derived_active">当前生效：%1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">系统把它改成了 %1$d×%2$d，因此形状并未完全一致</string>
-    <string name="pref_root_display_value_out_of_range">请输入 %1$d 到 %2$d 之间的数字</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">请输入 %1$d 到 %2$d 之间的数字</string>
     <string name="pref_root_display_restore_done">已还原手机画面</string>
     <string name="pref_root_display_restore_failed">无法还原。请连接至 Shizuku 或 Root 后重试，或在电脑上执行：adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">还原画面</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">正在还原手机画面…</string>
     <string name="restore_shortcut_mirroring">镜像进行中无法还原 — 停止镜像时手机画面会自动还原</string>
     <string name="pref_display_override_takes_over">“%1$s”启用中，此项目不生效</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">真实触控注入</string>
     <string name="pref_root_touch_injection_summary">车机上的触控以真实手指动作发送到手机，支持长按、拖动与多指手势</string>
     <string name="pref_root_virtual_touch_title">虚拟触摸屏</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">隐私政策</string>
     <string name="about_link_terms">使用条款</string>
     <string name="about_link_licenses">第三方许可</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">在手机上开始镜像</string>
     <string name="mirror_wait_step_open">打开 ScreenOnAuto，点按“%1$s”</string>
     <string name="mirror_wait_step_allow">在弹出的窗口中点按“%1$s”</string>
     <string name="mirror_wait_allow_button">开始</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">请输入整数</string>
     <string name="number_reset_default">默认值</string>
     <string name="number_clear">清除</string>
     <string name="value_off">关闭</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto 已连接</string>
     <string name="status_aa_disconnected">Android Auto 未连接</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">启用自动调暗、锁定方向与夜间调暗</string>
     <string name="pref_write_settings_summary">启用平板模式（Android 16 及以上）的锁定方向</string>
     <string name="pref_accessibility_summary">Android Auto 触控可控制手机屏幕</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">“ScreenOnAuto”镜像</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">手机画面不是原本的形状</string>
     <string name="restore_notice_sub">不是原本的形状，重启后也会保留</string>
     <string name="action_restore">还原</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">实验性</string>
     <string name="tag_nav_mirror">ScreenOnAuto 镜像</string>
     <string name="tag_legacy_mirror">Legacy 镜像</string>
     <string name="pref_video_delay_summary">让画面配合延迟播放的声音</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">车机上显示“%1$s”</string>
     <string name="shortcut_car_icon_only">车机上只显示图标</string>
