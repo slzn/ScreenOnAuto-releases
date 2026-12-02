@@ -178,20 +178,24 @@ not by hand:
   workflow. Adding a target language or a large block of English strings eats into the limit;
   check Crowdin's usage bar first.
 
-**The repo and Crowdin must not drift.** "Always import new translations from the repository"
-is off (Crowdin's advice), so a translation edited only in the repo is unknown to Crowdin, and
-its next export puts the old text back — or, for a brand-new key that Crowdin has no approved
-translation for, leaves it out, which fails `check_strings.py`. So:
+**The repo and Crowdin must not drift.** Since 2026-12-02 the integration has "Always import new
+translations from the repository" on, with "Allow target translation to match source" and
+"Approve added translations": whenever a push to `main` changes a locale file, Crowdin imports
+it as an approved translation. So translations written in the repo (the usual app-repo flow:
+English + all 18 locales in one change) reach Crowdin on their own — no manual upload.
 
-- **Translation fixes** go in Crowdin (edit + approve), not in the XML here.
-- **New or changed English strings with translations written at the same time** (the usual
-  app-repo flow): merge any open Crowdin PR first; push the English change so Crowdin picks
-  up the new source; then upload the changed locale files in Crowdin → Translations → Upload
-  existing translations, with "Allow target translation to match source" and "Approve added
-  translations" ticked. `values-in` and `values-pt` are not auto-detected there — set them to
-  Indonesian and Portuguese, Brazilian by hand.
-- **A translation PR from GitHub** is still welcome: after merging, upload the files it touched
-  the same way.
+The price is that the repo now wins: a push carrying an older text overrides a translation that
+was approved in Crowdin but has not come back yet. Hence the one rule:
+
+- **Before pushing anything under `app-strings/`, merge the open Crowdin PR** (branch
+  `l10n_main`, if any — check with `gh pr list`), then run the app repo's string sync so the app
+  has it too. Only then sync the new change across and push. A push with an unmerged Crowdin
+  PR pending can silently undo a volunteer's approved fix.
+- **New or changed English strings**, the normal flow: app repo (English + 18 translations,
+  build) → merge any Crowdin PR → string sync → `check_strings.py` → push. Crowdin picks up the
+  new source and its translations by itself; the next Crowdin PR should change nothing.
+- **Translation fixes** can be made in either place. In Crowdin: edit + approve, then merge its
+  PR. In the repo or via a GitHub PR: just merge and push (after the rule above).
 - After merging a Crowdin PR, run the app repo's string sync as for any translation PR.
 
 ## Repository Structure
