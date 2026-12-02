@@ -1,0 +1,10 @@
+files:
+  - source: /app-strings/values/*.xml
+    translation: /app-strings/values-%two_letters_code%/%original_file_name%
+  - source: /docs/en/*.md
+    ignore:
+      - /docs/en/how-to-use.md
+      - /docs/en/join-the-beta-test.md
+      - /docs/en/grant-mirror-permission-via-adb.md
+      - /docs/en/control-mirroring-from-another-app.md
+    translation: /docs/%locale%/%original_file_name%
