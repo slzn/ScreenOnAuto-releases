@@ -149,7 +149,7 @@ ScreenOnAuto ให้บริการตามสภาพที่เป็�
 
 ## ช่วยแปล
 
-ข้อความในแอปอยู่ใน [`app-strings/`](../app-strings/) หากคำแปลในภาษาของคุณดูไม่ถูกต้อง ยินดีรับการแก้ไขผ่าน pull request ดู[วิธีแปล](../app-strings/README.md)
+ข้อความในแอปแปลกันบน [Crowdin](https://crowdin.com/project/screenonauto) หากคำแปลในภาษาของคุณดูไม่ถูกต้อง เข้าสู่ระบบที่นั่นแล้วเสนอคำแปลที่ดีกว่าได้เลยโดยไม่ต้องใช้ Git และยินดีรับการแก้ไขผ่าน pull request ที่ [`app-strings/`](../app-strings/) ด้วย ดู[วิธีแปล](../app-strings/README.md)
 
 ## ขอขอบคุณเป็นพิเศษ
 

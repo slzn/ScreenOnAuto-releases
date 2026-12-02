@@ -154,7 +154,7 @@ ScreenOnAuto is provided as is, without warranty, and you use it at your own ris
 
 ## Help Translate
 
-The app's text is in [`app-strings/`](app-strings/) — if a translation reads wrong in your language, corrections are welcome as pull requests. See [how to translate](app-strings/README.md).
+The app's text is translated on [Crowdin](https://crowdin.com/project/screenonauto) — if a translation reads wrong in your language, sign in there and suggest a better wording; no Git needed. Pull requests against [`app-strings/`](app-strings/) are welcome too. See [how to translate](app-strings/README.md).
 
 ## Special Thanks
 

@@ -154,7 +154,7 @@ ScreenOnAuto se ofrece tal cual, sin garantía, y lo usas bajo tu propia respons
 
 ## Ayuda a traducir
 
-Los textos de la app están en [`app-strings/`](../app-strings/): si una traducción suena mal en tu idioma, las correcciones son bienvenidas como pull request. Consulta [cómo traducir](../app-strings/README.md).
+Los textos de la app se traducen en [Crowdin](https://crowdin.com/project/screenonauto): si una traducción suena mal en tu idioma, inicia sesión allí y sugiere una redacción mejor, sin necesidad de Git. También son bienvenidas las correcciones como pull request sobre [`app-strings/`](../app-strings/). Consulta [cómo traducir](../app-strings/README.md).
 
 ## Agradecimientos especiales
 

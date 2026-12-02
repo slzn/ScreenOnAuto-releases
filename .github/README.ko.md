@@ -154,7 +154,7 @@ ScreenOnAuto는 "있는 그대로" 제공되며 어떠한 보증도 하지 않�
 
 ## 번역 돕기
 
-앱의 텍스트는 [`app-strings/`](../app-strings/)에 있습니다. 사용하는 언어의 번역이 어색하다면 pull request로 수정해 주세요. [번역 방법](../app-strings/README.md)을 참고하세요.
+앱의 텍스트는 [Crowdin](https://crowdin.com/project/screenonauto)에서 번역합니다. 사용하는 언어의 번역이 어색하다면 Crowdin에 로그인해 더 나은 표현을 제안해 주세요. Git은 필요 없습니다. [`app-strings/`](../app-strings/)에 pull request로 수정을 보내셔도 좋습니다. [번역 방법](../app-strings/README.md)을 참고하세요.
 
 ## 특별 감사
 

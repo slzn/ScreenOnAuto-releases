@@ -149,7 +149,7 @@ ScreenOnAuto 依現狀提供，不附任何保證，使用風險由你自行承�
 
 ## 協助翻譯
 
-App 的介面文字放在 [`app-strings/`](../app-strings/)，如果你的語言翻得不自然或有錯，歡迎直接發 pull request 修正。做法請見[翻譯說明](../app-strings/README.md)。
+App 的介面文字在 [Crowdin](https://crowdin.com/project/screenonauto) 上翻譯，如果你的語言翻得不自然或有錯，登入後直接提出更好的譯法即可，不需要用 Git。也歡迎對 [`app-strings/`](../app-strings/) 發 pull request 修正。做法請見[翻譯說明](../app-strings/README.md)。
 
 ## 特別感謝
 

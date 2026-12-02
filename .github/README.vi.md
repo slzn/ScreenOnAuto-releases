@@ -154,7 +154,7 @@ ScreenOnAuto được cung cấp nguyên trạng, không kèm bảo đảm, và 
 
 ## Giúp dịch
 
-Văn bản của ứng dụng nằm trong [`app-strings/`](../app-strings/) — nếu bản dịch ngôn ngữ của bạn chưa đúng, rất hoan nghênh bạn sửa qua pull request. Xem [cách dịch](../app-strings/README.md).
+Văn bản của ứng dụng được dịch trên [Crowdin](https://crowdin.com/project/screenonauto) — nếu bản dịch ngôn ngữ của bạn chưa đúng, hãy đăng nhập ở đó và đề xuất cách diễn đạt tốt hơn, không cần Git. Rất hoan nghênh cả việc sửa qua pull request vào [`app-strings/`](../app-strings/). Xem [cách dịch](../app-strings/README.md).
 
 ## Lời cảm ơn đặc biệt
 

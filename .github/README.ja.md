@@ -149,7 +149,7 @@ ScreenOnAuto は現状のまま提供され、いかなる保証もありませ�
 
 ## 翻訳に協力する
 
-アプリの文言は [`app-strings/`](../app-strings/) にあります。お使いの言語の訳がおかしい場合は、pull request で修正をお寄せください。[翻訳の手順](../app-strings/README.md)を参照してください。
+アプリの文言は [Crowdin](https://crowdin.com/project/screenonauto) で翻訳しています。お使いの言語の訳がおかしい場合は、Crowdin にログインしてより良い訳を提案してください（Git は不要です）。[`app-strings/`](../app-strings/) への pull request も歓迎します。[翻訳の手順](../app-strings/README.md)を参照してください。
 
 ## スペシャルサンクス
 

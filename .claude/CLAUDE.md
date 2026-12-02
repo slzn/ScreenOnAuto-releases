@@ -133,7 +133,8 @@ whichever side changed, and stops on a conflict). So:
   punctuation per language). Keep it in step with the app's own string conventions, minus
   internal implementation detail. Contributions are licensed under LICENSE.md's
   *Contributions* section.
-- Every README has a short "Help Translate" section (before Special Thanks) linking there.
+- Every README has a short "Help Translate" section (before Special Thanks): Crowdin first, then
+  pull requests against `app-strings/`, then a link to the guide there.
 
 ### Crowdin (since 2026-12-02)
 

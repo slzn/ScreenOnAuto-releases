@@ -154,7 +154,7 @@ ScreenOnAuto olduğu gibi, hiçbir garanti olmaksızın sunulur ve kullanım ris
 
 ## Çeviriye Yardım Edin
 
-Uygulamanın metinleri [`app-strings/`](../app-strings/) klasöründe — dilinizdeki bir çeviri yanlış geliyorsa düzeltmelerinizi pull request olarak gönderebilirsiniz. [Nasıl çeviri yapılır](../app-strings/README.md) bölümüne bakın.
+Uygulamanın metinleri [Crowdin](https://crowdin.com/project/screenonauto) üzerinde çevriliyor — dilinizdeki bir çeviri yanlış geliyorsa oraya giriş yapıp daha iyi bir ifade önerebilirsiniz, Git gerekmez. [`app-strings/`](../app-strings/) klasörüne pull request olarak düzeltme göndermeniz de memnuniyetle karşılanır. [Nasıl çeviri yapılır](../app-strings/README.md) bölümüne bakın.
 
 ## Özel Teşekkürler
 

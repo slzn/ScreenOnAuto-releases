@@ -154,7 +154,7 @@ ScreenOnAuto disediakan apa adanya, tanpa jaminan, dan Anda menggunakannya denga
 
 ## Bantu Menerjemahkan
 
-Teks aplikasi ada di [`app-strings/`](../app-strings/) — jika terjemahan dalam bahasa Anda terasa keliru, koreksi sangat diterima melalui pull request. Lihat [cara menerjemahkan](../app-strings/README.md).
+Teks aplikasi diterjemahkan di [Crowdin](https://crowdin.com/project/screenonauto) — jika terjemahan dalam bahasa Anda terasa keliru, masuk ke sana dan usulkan kata-kata yang lebih baik, tanpa perlu Git. Koreksi melalui pull request ke [`app-strings/`](../app-strings/) juga sangat diterima. Lihat [cara menerjemahkan](../app-strings/README.md).
 
 ## Terima kasih khusus
 
