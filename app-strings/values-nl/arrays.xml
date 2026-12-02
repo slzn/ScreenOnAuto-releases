@@ -6,4 +6,8 @@
         <item>60 seconden</item>
         <item>120 seconden</item>
     </string-array>
+    <!-- Labels come from strings.xml, so the locale files need no arrays of their own. -->
+    <!-- NightDim.TRIGGER_CAR / TRIGGER_ALWAYS -->
+    <!-- Lock Orientation's mode. Labels from strings.xml, like the night-dim trigger list. -->
+    <!-- OrientationController.MODE_AUTO / MODE_LANDSCAPE / MODE_PORTRAIT -->
 </resources>

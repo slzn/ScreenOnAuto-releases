@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto Mediensteuerung</string>
     <string name="stop_mirroring">Spiegelung stoppen</string>
     <string name="pref_auto_start_title">Automatisch starten</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">Der privilegierte Helfer stammt noch aus einer älteren App-Version – oben auf „Trennen“ tippen und erneut verbinden</string>
     <string name="pref_root_screen_off_probe_crashed">Die Prüfung dieser Funktion lässt den privilegierten Helfer auf diesem Telefon abstürzen, daher fragt die App nicht mehr danach – oben auf „Trennen“ tippen und erneut verbinden, um es noch einmal zu versuchen</string>
     <string name="root_screen_off_failed">Bildschirm konnte nicht ausgeschaltet werden – stattdessen wurde die Hintergrundbeleuchtung gedimmt</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">Verbinde dich zuerst mit Shizuku oder Root</string>
     <string name="pref_root_display_category">Bildschirmform</string>
     <string name="pref_root_display_override_title">Telefonbildschirm an das Auto anpassen</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">Das Autodisplay ist zu breit, um das Telefon so weit zu strecken – stattdessen wurde die kurze Seite verkleinert</string>
     <string name="pref_root_display_derived_active">Aktuell wirksam: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">Das System hat daraus %1$d×%2$d gemacht, die Formen stimmen also nicht exakt überein</string>
-    <string name="pref_root_display_value_out_of_range">Gib eine Zahl zwischen %1$d und %2$d ein</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">Gib eine Zahl zwischen %1$d und %2$d ein</string>
     <string name="pref_root_display_restore_done">Telefonbildschirm wiederhergestellt</string>
     <string name="pref_root_display_restore_failed">Konnte nicht wiederhergestellt werden. Verbinde dich mit Shizuku oder Root und versuche es erneut, oder führe an einem Computer aus: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">Wiederherstellen</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">Telefonbildschirm wird wiederhergestellt…</string>
     <string name="restore_shortcut_mirroring">Nicht während der Spiegelung – der Telefonbildschirm wird beim Beenden der Spiegelung automatisch wiederhergestellt</string>
     <string name="pref_display_override_takes_over">Wird nicht verwendet, solange „%1$s“ an ist</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">Echte Toucheingabe</string>
     <string name="pref_root_touch_injection_summary">Berührungen im Auto kommen als echte Fingerbewegungen an: langes Drücken, Ziehen und mehrere Finger</string>
     <string name="pref_root_virtual_touch_title">Virtueller Touchscreen</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">Datenschutzerklärung</string>
     <string name="about_link_terms">Nutzungsbedingungen</string>
     <string name="about_link_licenses">Lizenzen von Drittanbietern</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">Spiegelung auf dem Handy starten</string>
     <string name="mirror_wait_step_open">ScreenOnAuto öffnen und auf „%1$s“ tippen</string>
     <string name="mirror_wait_step_allow">Im eingeblendeten Fenster auf „%1$s“ tippen</string>
     <string name="mirror_wait_allow_button">Starten</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">Gib eine ganze Zahl ein</string>
     <string name="number_reset_default">Standard</string>
     <string name="number_clear">Löschen</string>
     <string name="value_off">Aus</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto verbunden</string>
     <string name="status_aa_disconnected">Android Auto nicht verbunden</string>
@@ -217,7 +226,6 @@
     <string name="pref_overlay_summary">Aktiviert Auto-Dimmen, Ausrichtungssperre und Nachtdimmen</string>
     <string name="pref_write_settings_summary">Aktiviert die Ausrichtungssperre im Tablet-Modus (Android 16 und höher)</string>
     <string name="pref_accessibility_summary">Android Auto-Berührungen steuern den Telefonbildschirm</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">Spiegelung „ScreenOnAuto“</string>
@@ -250,13 +258,11 @@
     <string name="restore_notice_title_plain">Der Telefonbildschirm hat nicht seine ursprüngliche Form</string>
     <string name="restore_notice_sub">Nicht seine ursprüngliche Form – sie bleibt auch nach einem Neustart</string>
     <string name="action_restore">Wiederherstellen</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Experimentell</string>
     <string name="tag_nav_mirror">Spiegelung ScreenOnAuto</string>
     <string name="tag_legacy_mirror">Spiegelung Legacy</string>
     <string name="pref_video_delay_summary">Passt das Bild an Ton an, der verspätet kommt</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Im Auto steht „%1$s“</string>
     <string name="shortcut_car_icon_only">Im Auto nur das Symbol</string>

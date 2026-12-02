@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto 미디어 컨트롤러</string>
     <string name="stop_mirroring">미러링 중지</string>
     <string name="pref_auto_start_title">자동 미러링 시작</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">특권 도우미가 이전 버전 그대로입니다. 위의 ‘연결 해제’를 누른 뒤 다시 연결해 주세요</string>
     <string name="pref_root_screen_off_probe_crashed">이 기능을 확인하면 이 휴대전화에서는 특권 도우미가 중단되어 더 이상 확인하지 않습니다. 위의 ‘연결 해제’를 누른 뒤 다시 연결하면 다시 시도합니다</string>
     <string name="root_screen_off_failed">화면을 끄지 못했습니다 — 대신 백라이트를 어둡게 했습니다</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">먼저 Shizuku 또는 Root에 연결하세요</string>
     <string name="pref_root_display_category">화면 형태</string>
     <string name="pref_root_display_override_title">휴대전화 화면을 차량 화면 비율에 맞추기</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">차량 화면이 너무 넓어 휴대전화를 그만큼 늘릴 수 없어, 짧은 쪽을 줄이는 방식으로 바꿨습니다</string>
     <string name="pref_root_display_derived_active">현재 적용 중: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">시스템이 %1$d×%2$d로 바꿨기 때문에 비율이 정확히 맞지는 않습니다</string>
-    <string name="pref_root_display_value_out_of_range">%1$d에서 %2$d 사이의 숫자를 입력하세요</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">%1$d에서 %2$d 사이의 숫자를 입력하세요</string>
     <string name="pref_root_display_restore_done">휴대전화 화면을 되돌렸습니다</string>
     <string name="pref_root_display_restore_failed">되돌리지 못했습니다. Shizuku 또는 Root에 연결한 뒤 다시 시도하거나, 컴퓨터에서 다음을 실행하세요: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">화면 되돌리기</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">휴대전화 화면을 되돌리는 중…</string>
     <string name="restore_shortcut_mirroring">미러링 중에는 되돌릴 수 없습니다. 미러링을 중지하면 휴대전화 화면이 자동으로 돌아옵니다</string>
     <string name="pref_display_override_takes_over">‘%1$s’이(가) 켜져 있는 동안에는 사용되지 않습니다</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">실제 터치 입력 주입</string>
     <string name="pref_root_touch_injection_summary">차량에서의 터치를 실제 손가락 움직임으로 전달해 길게 누르기, 드래그, 멀티 터치 지원</string>
     <string name="pref_root_virtual_touch_title">가상 터치스크린</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">개인정보처리방침</string>
     <string name="about_link_terms">이용약관</string>
     <string name="about_link_licenses">타사 라이선스</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">휴대폰에서 미러링 시작</string>
     <string name="mirror_wait_step_open">ScreenOnAuto를 열고 ‘%1$s’ 탭하기</string>
     <string name="mirror_wait_step_allow">표시되는 창에서 ‘%1$s’ 탭하기</string>
     <string name="mirror_wait_allow_button">시작</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">정수를 입력하세요</string>
     <string name="number_reset_default">기본값</string>
     <string name="number_clear">지우기</string>
     <string name="value_off">끔</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto 연결됨</string>
     <string name="status_aa_disconnected">Android Auto 연결 안 됨</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">자동 화면 어둡게, 화면 방향 고정, 야간 어둡게 사용</string>
     <string name="pref_write_settings_summary">태블릿 모드(Android 16 이상)에서 화면 방향 고정 사용</string>
     <string name="pref_accessibility_summary">Android Auto 터치로 휴대폰 화면 제어 가능</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">‘ScreenOnAuto’ 미러링</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">휴대폰 화면이 원래 모양이 아닙니다</string>
     <string name="restore_notice_sub">원래 모양이 아니며, 다시 시작해도 그대로 유지됩니다</string>
     <string name="action_restore">복원</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">실험적</string>
     <string name="tag_nav_mirror">ScreenOnAuto 미러링</string>
     <string name="tag_legacy_mirror">Legacy 미러링</string>
     <string name="pref_video_delay_summary">늦게 재생되는 소리에 화면을 맞춤</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">차량에 ‘%1$s’ 표시</string>
     <string name="shortcut_car_icon_only">차량에 아이콘만 표시</string>

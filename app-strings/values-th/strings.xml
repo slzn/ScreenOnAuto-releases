@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ตัวควบคุมสื่อ ScreenOnAuto</string>
     <string name="stop_mirroring">หยุดสะท้อนหน้าจอ</string>
     <string name="pref_auto_start_title">เริ่มสะท้อนหน้าจออัตโนมัติ</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">ตัวช่วยสิทธิ์พิเศษยังเป็นของแอปเวอร์ชันเก่า — แตะ “ยกเลิกการเชื่อมต่อ” ด้านบน แล้วเชื่อมต่อใหม่</string>
     <string name="pref_root_screen_off_probe_crashed">การตรวจสอบฟีเจอร์นี้ทำให้ตัวช่วยสิทธิ์พิเศษขัดข้องในโทรศัพท์เครื่องนี้ แอปจึงหยุดตรวจสอบ — แตะ “ยกเลิกการเชื่อมต่อ” ด้านบน แล้วเชื่อมต่อใหม่เพื่อลองอีกครั้ง</string>
     <string name="root_screen_off_failed">ปิดหน้าจอไม่ได้ — หรี่ไฟหน้าจอแทน</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">เชื่อมต่อ Shizuku หรือ root ก่อน</string>
     <string name="pref_root_display_category">รูปทรงหน้าจอ</string>
     <string name="pref_root_display_override_title">ปรับหน้าจอโทรศัพท์ให้เข้ากับรถ</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">รถกว้างเกินกว่าจะยืดโทรศัพท์ได้ขนาดนั้น จึงลดด้านสั้นลงแทน</string>
     <string name="pref_root_display_derived_active">ใช้งานอยู่: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">ระบบเปลี่ยนเป็น %1$d×%2$d รูปทรงจึงไม่ตรงกันพอดี</string>
-    <string name="pref_root_display_value_out_of_range">ป้อนตัวเลขระหว่าง %1$d ถึง %2$d</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">ป้อนตัวเลขระหว่าง %1$d ถึง %2$d</string>
     <string name="pref_root_display_restore_done">คืนค่าหน้าจอโทรศัพท์แล้ว</string>
     <string name="pref_root_display_restore_failed">คืนค่าไม่ได้ เชื่อมต่อ Shizuku หรือ root แล้วลองอีกครั้ง หรือเรียกใช้จากคอมพิวเตอร์: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">คืนค่าหน้าจอ</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">กำลังคืนค่าหน้าจอโทรศัพท์…</string>
     <string name="restore_shortcut_mirroring">ทำไม่ได้ขณะสะท้อนหน้าจอ — หน้าจอโทรศัพท์จะคืนค่าเองเมื่อหยุดสะท้อนหน้าจอ</string>
     <string name="pref_display_override_takes_over">ไม่ใช้ขณะเปิด “%1$s”</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">ส่งการสัมผัสจริง</string>
     <string name="pref_root_touch_injection_summary">การสัมผัสบนรถส่งถึงโทรศัพท์เหมือนนิ้วจริง: กดค้าง ลาก และหลายนิ้ว</string>
     <string name="pref_root_virtual_touch_title">หน้าจอสัมผัสเสมือน</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">นโยบายความเป็นส่วนตัว</string>
     <string name="about_link_terms">ข้อกำหนดการใช้งาน</string>
     <string name="about_link_licenses">สัญญาอนุญาตของบุคคลที่สาม</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">เริ่มสะท้อนหน้าจอบนโทรศัพท์</string>
     <string name="mirror_wait_step_open">เปิด ScreenOnAuto แล้วแตะ “%1$s”</string>
     <string name="mirror_wait_step_allow">แตะ “%1$s” ในหน้าต่างที่ปรากฏขึ้น</string>
     <string name="mirror_wait_allow_button">เริ่ม</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">ป้อนจำนวนเต็ม</string>
     <string name="number_reset_default">ค่าเริ่มต้น</string>
     <string name="number_clear">ล้าง</string>
     <string name="value_off">ปิด</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto เชื่อมต่อแล้ว</string>
     <string name="status_aa_disconnected">Android Auto ยังไม่เชื่อมต่อ</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">เปิดใช้หรี่อัตโนมัติ ล็อกการวางแนว และหรี่ตอนกลางคืน</string>
     <string name="pref_write_settings_summary">เปิดใช้ล็อกการวางแนวในโหมดแท็บเล็ต (Android 16 ขึ้นไป)</string>
     <string name="pref_accessibility_summary">การสัมผัสบน Android Auto ควบคุมหน้าจอโทรศัพท์</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">หน้าจอสะท้อน “ScreenOnAuto”</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">หน้าจอโทรศัพท์ไม่ใช่รูปทรงเดิม</string>
     <string name="restore_notice_sub">ไม่ใช่รูปทรงเดิม และจะคงไว้แม้รีสตาร์ท</string>
     <string name="action_restore">คืนค่า</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">ทดลอง</string>
     <string name="tag_nav_mirror">สะท้อนหน้าจอ ScreenOnAuto</string>
     <string name="tag_legacy_mirror">สะท้อนหน้าจอ Legacy</string>
     <string name="pref_video_delay_summary">ปรับภาพให้ตรงกับเสียงที่มาช้า</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">บนรถแสดง “%1$s”</string>
     <string name="shortcut_car_icon_only">บนรถแสดงเฉพาะไอคอน</string>

@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">Pengontrol Media ScreenOnAuto</string>
     <string name="stop_mirroring">Hentikan pencerminan</string>
     <string name="pref_auto_start_title">Mulai pencerminan otomatis</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">Helper istimewa masih berasal dari versi aplikasi yang lama — ketuk “Putuskan” di atas, lalu hubungkan lagi</string>
     <string name="pref_root_screen_off_probe_crashed">Memeriksa fitur ini membuat helper istimewa mogok di ponsel ini, jadi aplikasi berhenti menanyakannya — ketuk “Putuskan” di atas, lalu hubungkan lagi untuk mencoba ulang</string>
     <string name="root_screen_off_failed">Tidak dapat mematikan layar — lampu latar diredupkan sebagai gantinya</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">Hubungkan dulu ke Shizuku atau Root</string>
     <string name="pref_root_display_category">Bentuk layar</string>
     <string name="pref_root_display_override_title">Samakan layar ponsel dengan mobil</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">Layar mobil terlalu lebar untuk memanjangkan ponsel sejauh itu, jadi sisi pendeknya yang dikecilkan</string>
     <string name="pref_root_display_derived_active">Berlaku sekarang: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">Sistem mengubahnya menjadi %1$d×%2$d, jadi bentuknya tidak sama persis</string>
-    <string name="pref_root_display_value_out_of_range">Masukkan angka antara %1$d dan %2$d</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">Masukkan angka antara %1$d dan %2$d</string>
     <string name="pref_root_display_restore_done">Layar ponsel dipulihkan</string>
     <string name="pref_root_display_restore_failed">Tidak dapat memulihkan. Hubungkan ke Shizuku atau Root lalu coba lagi, atau dari komputer jalankan: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">Pulihkan layar</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">Memulihkan layar ponsel…</string>
     <string name="restore_shortcut_mirroring">Tidak saat pencerminan berjalan — layar ponsel pulih sendiri saat pencerminan berhenti</string>
     <string name="pref_display_override_takes_over">Tidak dipakai selama “%1$s” aktif</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">Injeksi sentuh nyata</string>
     <string name="pref_root_touch_injection_summary">Sentuhan di mobil sampai ke ponsel sebagai gerakan jari nyata: tekan lama, seret, dan multi-jari</string>
     <string name="pref_root_virtual_touch_title">Layar sentuh virtual</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">Kebijakan Privasi</string>
     <string name="about_link_terms">Ketentuan Penggunaan</string>
     <string name="about_link_licenses">Lisensi pihak ketiga</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">Mulai pencerminan di ponsel</string>
     <string name="mirror_wait_step_open">Buka ScreenOnAuto dan ketuk “%1$s”</string>
     <string name="mirror_wait_step_allow">Ketuk “%1$s” di jendela yang muncul</string>
     <string name="mirror_wait_allow_button">Mulai</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">Masukkan bilangan bulat</string>
     <string name="number_reset_default">Default</string>
     <string name="number_clear">Hapus</string>
     <string name="value_off">Mati</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto terhubung</string>
     <string name="status_aa_disconnected">Android Auto tidak terhubung</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">Mengaktifkan Peredupan otomatis, Kunci orientasi, dan Peredupan malam</string>
     <string name="pref_write_settings_summary">Mengaktifkan Kunci orientasi dalam mode tablet (Android 16 dan yang lebih baru)</string>
     <string name="pref_accessibility_summary">Sentuhan Android Auto mengendalikan layar ponsel</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">Pencerminan “ScreenOnAuto”</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">Layar ponsel tidak dalam bentuk aslinya</string>
     <string name="restore_notice_sub">Bukan bentuk aslinya, dan tetap begini setelah dimulai ulang</string>
     <string name="action_restore">Pulihkan</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Eksperimental</string>
     <string name="tag_nav_mirror">Pencerminan ScreenOnAuto</string>
     <string name="tag_legacy_mirror">Pencerminan Legacy</string>
     <string name="pref_video_delay_summary">Menyelaraskan gambar dengan suara yang terlambat</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Di mobil tampil “%1$s”</string>
     <string name="shortcut_car_icon_only">Di mobil hanya ikon</string>

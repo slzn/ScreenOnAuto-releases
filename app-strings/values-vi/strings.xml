@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">Trình điều khiển đa phương tiện ScreenOnAuto</string>
     <string name="stop_mirroring">Dừng phản chiếu</string>
     <string name="pref_auto_start_title">Tự động bắt đầu phản chiếu</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">Trình trợ giúp đặc quyền vẫn là của phiên bản ứng dụng cũ — hãy chạm vào “Ngắt kết nối” ở trên, rồi kết nối lại</string>
     <string name="pref_root_screen_off_probe_crashed">Việc kiểm tra tính năng này khiến trình trợ giúp đặc quyền bị dừng trên điện thoại này, nên ứng dụng không hỏi nữa — hãy chạm vào “Ngắt kết nối” ở trên, rồi kết nối lại để thử lại</string>
     <string name="root_screen_off_failed">Không thể tắt màn hình — đèn nền đã được làm tối thay thế</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">Hãy kết nối với Shizuku hoặc Root trước</string>
     <string name="pref_root_display_category">Hình dạng màn hình</string>
     <string name="pref_root_display_override_title">Khớp màn hình điện thoại với xe</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">Màn hình xe quá rộng để kéo dài điện thoại đến mức đó, nên cạnh ngắn đã được thu nhỏ thay thế</string>
     <string name="pref_root_display_derived_active">Đang áp dụng: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">Hệ thống đã đổi thành %1$d×%2$d, nên hình dạng không khớp chính xác</string>
-    <string name="pref_root_display_value_out_of_range">Hãy nhập một số từ %1$d đến %2$d</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">Hãy nhập một số từ %1$d đến %2$d</string>
     <string name="pref_root_display_restore_done">Đã khôi phục màn hình điện thoại</string>
     <string name="pref_root_display_restore_failed">Không thể khôi phục. Hãy kết nối Shizuku hoặc Root rồi thử lại, hoặc chạy trên máy tính: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">Khôi phục màn hình</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">Đang khôi phục màn hình điện thoại…</string>
     <string name="restore_shortcut_mirroring">Không thể khi đang phản chiếu — màn hình điện thoại sẽ tự khôi phục khi dừng phản chiếu</string>
     <string name="pref_display_override_takes_over">Không được dùng khi “%1$s” đang bật</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">Chèn chạm thật</string>
     <string name="pref_root_touch_injection_summary">Thao tác chạm trên xe đến điện thoại như cử động ngón tay thật: nhấn giữ, kéo và nhiều ngón</string>
     <string name="pref_root_virtual_touch_title">Màn hình cảm ứng ảo</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">Chính sách quyền riêng tư</string>
     <string name="about_link_terms">Điều khoản sử dụng</string>
     <string name="about_link_licenses">Giấy phép của bên thứ ba</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">Bắt đầu phản chiếu trên điện thoại</string>
     <string name="mirror_wait_step_open">Mở ScreenOnAuto và nhấn “%1$s”</string>
     <string name="mirror_wait_step_allow">Nhấn “%1$s” trong cửa sổ hiện ra</string>
     <string name="mirror_wait_allow_button">Bắt đầu</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">Nhập một số nguyên</string>
     <string name="number_reset_default">Mặc định</string>
     <string name="number_clear">Xóa</string>
     <string name="value_off">Tắt</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto đã kết nối</string>
     <string name="status_aa_disconnected">Android Auto chưa kết nối</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">Cho phép Tự động làm tối, Khóa hướng xoay và Làm tối ban đêm</string>
     <string name="pref_write_settings_summary">Cho phép Khóa hướng xoay ở chế độ máy tính bảng (Android 16 trở lên)</string>
     <string name="pref_accessibility_summary">Thao tác chạm trên Android Auto điều khiển màn hình điện thoại</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">Phản chiếu “ScreenOnAuto”</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">Màn hình điện thoại không ở hình dạng gốc</string>
     <string name="restore_notice_sub">Không phải hình dạng gốc và vẫn giữ nguyên sau khi khởi động lại</string>
     <string name="action_restore">Khôi phục</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Thử nghiệm</string>
     <string name="tag_nav_mirror">Phản chiếu ScreenOnAuto</string>
     <string name="tag_legacy_mirror">Phản chiếu Legacy</string>
     <string name="pref_video_delay_summary">Căn hình khớp với âm thanh phát trễ</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Trên xe hiển thị “%1$s”</string>
     <string name="shortcut_car_icon_only">Trên xe chỉ hiện biểu tượng</string>
