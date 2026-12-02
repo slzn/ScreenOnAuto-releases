@@ -161,10 +161,11 @@ not by hand:
 - **Export:** skip untranslated strings, export only approved translations, no context in files.
   Volunteers' suggestions reach the repo only after they are approved in Crowdin (the free
   plan cannot require approval to join, so the approval is the gate).
-- **Hidden strings:** `night_dim_trigger_entries`, `force_orientation_mode_entries` (`@string/…`
-  references) and `auto_dim_delay_values` (seconds) exist only in `values/arrays.xml` and must
-  not be translated, so they are hidden in Crowdin. The proper fix — `translatable="false"` on
-  those three arrays in the app repo — is still to do; then unhide nothing, Crowdin drops them.
+- **Non-translatable arrays:** `night_dim_trigger_entries`, `force_orientation_mode_entries`
+  (`@string/…` references) and `auto_dim_delay_values` (seconds) were first offered for
+  translation and had to be hidden by hand; since 2026-12-02 they carry `translatable="false"`,
+  so Crowdin skips them. Any new array or string that must read the same in every language
+  needs that flag too, or Crowdin lists it for translation.
 - **Export format:** Crowdin rebuilds each locale file on the English skeleton — XML declaration,
   `xmlns:tools`, the English comments, English order, no blank lines. That was normalized once
   (PR #111); don't "tidy" it back, or every Crowdin PR turns into a reformat. Its plural rules

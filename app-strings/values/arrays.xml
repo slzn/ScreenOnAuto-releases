@@ -7,7 +7,7 @@
         <item>120 seconds</item>
     </string-array>
     <!-- Labels come from strings.xml, so the locale files need no arrays of their own. -->
-    <string-array name="night_dim_trigger_entries">
+    <string-array name="night_dim_trigger_entries" translatable="false">
         <item>@string/night_dim_trigger_car</item>
         <item>@string/night_dim_trigger_always</item>
     </string-array>
@@ -17,7 +17,7 @@
         <item>always</item>
     </string-array>
     <!-- Lock Orientation's mode. Labels from strings.xml, like the night-dim trigger list. -->
-    <string-array name="force_orientation_mode_entries">
+    <string-array name="force_orientation_mode_entries" translatable="false">
         <item>@string/orientation_mode_auto</item>
         <item>@string/orientation_mode_landscape</item>
         <item>@string/orientation_mode_portrait</item>
@@ -28,7 +28,7 @@
         <item>landscape</item>
         <item>portrait</item>
     </string-array>
-    <string-array name="auto_dim_delay_values">
+    <string-array name="auto_dim_delay_values" translatable="false">
         <item>15</item>
         <item>30</item>
         <item>60</item>
