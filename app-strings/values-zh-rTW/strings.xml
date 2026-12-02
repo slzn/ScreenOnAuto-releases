@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto 媒體控制器</string>
     <string name="stop_mirroring">停止鏡像</string>
     <string name="pref_auto_start_title">自動開始鏡像</string>
@@ -20,6 +22,10 @@
     <string name="pref_screen_buttons_title">畫面按鈕</string>
     <string name="pref_screen_buttons_summary">Android Auto 畫面上的捷徑、按鈕與位置</string>
     <string name="launch_shortcut_slot">捷徑 %1$d</string>
+    <string name="launch_shortcut_not_set">未設定 — 點一下以選擇應用程式</string>
+    <string name="launch_shortcut_rename_title">車機上顯示的文字</string>
+    <string name="launch_shortcut_rename_message">留空時，「ScreenOnAuto (Legacy)」畫面只顯示圖示，其他畫面顯示應用程式名稱。</string>
+    <string name="launch_shortcut_rename_reset">使用應用程式名稱</string>
     <string name="pref_advanced_title">進階</string>
     <string name="pref_advanced_summary">微調鏡像畫面與其他進階選項</string>
     <string name="pref_single_app_title">只鏡像這個應用程式</string>
@@ -106,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">特權服務仍是舊版應用程式留下的 — 請點一下上方的「中斷連線」，再重新連線</string>
     <string name="pref_root_screen_off_probe_crashed">查詢這項功能會讓這支手機的特權服務中止，因此應用程式不再查詢 — 請點一下上方的「中斷連線」，再重新連線以重新嘗試</string>
     <string name="root_screen_off_failed">無法關閉螢幕 — 改為將背光調暗</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">請先連線至 Shizuku 或 Root</string>
     <string name="pref_root_display_category">畫面形狀</string>
     <string name="pref_root_display_override_title">讓手機畫面比例對齊車機</string>
@@ -120,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">車機畫面太寬，無法把手機拉那麼長，因此改為縮短邊</string>
     <string name="pref_root_display_derived_active">目前生效：%1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">系統把它改成了 %1$d×%2$d，因此形狀並未完全一致</string>
-    <string name="pref_root_display_value_out_of_range">請輸入 %1$d 到 %2$d 之間的數字</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">請輸入 %1$d 到 %2$d 之間的數字</string>
     <string name="pref_root_display_restore_done">已還原手機畫面</string>
     <string name="pref_root_display_restore_failed">無法還原。請連線至 Shizuku 或 Root 後再試一次，或在電腦上執行：adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">還原畫面</string>
@@ -131,6 +140,9 @@
     <string name="restore_shortcut_working">正在還原手機畫面…</string>
     <string name="restore_shortcut_mirroring">鏡像進行中無法還原 — 停止鏡像時手機畫面會自動還原</string>
     <string name="pref_display_override_takes_over">「%1$s」啟用中，此項目不生效</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">真實觸控注入</string>
     <string name="pref_root_touch_injection_summary">車機上的觸控以真實手指動作送到手機，支援長按、拖曳與多指手勢</string>
     <string name="pref_root_virtual_touch_title">虛擬觸控螢幕</string>
@@ -148,10 +160,6 @@
     <string name="pref_root_mirror_nav_mode_unavailable">這支手機不支援</string>
     <string name="pref_root_mirror_home_title">鏡像時的桌面</string>
     <string name="pref_root_virtual_touch_unsupported">這支手機不支援 — 系統不允許建立虛擬觸控螢幕 (%1$s)</string>
-    <string name="launch_shortcut_not_set">未設定 — 點一下以選擇應用程式</string>
-    <string name="launch_shortcut_rename_title">車機上顯示的文字</string>
-    <string name="launch_shortcut_rename_message">留空時，「ScreenOnAuto (Legacy)」畫面只顯示圖示，其他畫面顯示應用程式名稱。</string>
-    <string name="launch_shortcut_rename_reset">使用應用程式名稱</string>
     <string name="pref_stop_on_disconnect_title">斷線時停止</string>
     <string name="pref_stop_on_disconnect_summary">Android Auto 斷線時停止鏡像</string>
     <string name="pref_auto_launch_title">自動啟動應用程式</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">隱私權政策</string>
     <string name="about_link_terms">使用條款</string>
     <string name="about_link_licenses">第三方授權</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">在手機上開始鏡像</string>
     <string name="mirror_wait_step_open">開啟 ScreenOnAuto，點「%1$s」</string>
     <string name="mirror_wait_step_allow">在跳出的視窗點選「%1$s」</string>
     <string name="mirror_wait_allow_button">開始</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">請輸入整數</string>
     <string name="number_reset_default">預設值</string>
     <string name="number_clear">清除</string>
     <string name="value_off">關閉</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto 已連線</string>
     <string name="status_aa_disconnected">Android Auto 未連線</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">啟用自動調暗、鎖定方向與夜間調暗</string>
     <string name="pref_write_settings_summary">啟用平板模式（Android 16 以上）的鎖定方向</string>
     <string name="pref_accessibility_summary">Android Auto 觸控可控制手機螢幕</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">「ScreenOnAuto」鏡像</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">手機畫面不是原本的形狀</string>
     <string name="restore_notice_sub">不是原本的形狀，重新開機後也會保留</string>
     <string name="action_restore">還原</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">實驗性</string>
     <string name="tag_nav_mirror">ScreenOnAuto 鏡像</string>
     <string name="tag_legacy_mirror">Legacy 鏡像</string>
     <string name="pref_video_delay_summary">讓畫面配合延遲播放的聲音</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">車機上顯示「%1$s」</string>
     <string name="shortcut_car_icon_only">車機上只顯示圖示</string>
