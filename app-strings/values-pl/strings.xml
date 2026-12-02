@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">Kontroler multimediów ScreenOnAuto</string>
     <string name="stop_mirroring">Zatrzymaj dublowanie</string>
     <string name="pref_auto_start_title">Autostart dublowania</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">Uprzywilejowany pomocnik pochodzi jeszcze ze starszej wersji aplikacji – dotknij „Rozłącz” powyżej i połącz ponownie</string>
     <string name="pref_root_screen_off_probe_crashed">Sprawdzenie tej funkcji powoduje awarię uprzywilejowanego pomocnika na tym telefonie, więc aplikacja przestała o to pytać – dotknij „Rozłącz” powyżej i połącz ponownie, aby spróbować jeszcze raz</string>
     <string name="root_screen_off_failed">Nie udało się wyłączyć ekranu – zamiast tego przyciemniono podświetlenie</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">Najpierw połącz się z Shizuku lub Rootem</string>
     <string name="pref_root_display_category">Kształt ekranu</string>
     <string name="pref_root_display_override_title">Dopasuj ekran telefonu do samochodu</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">Ekran samochodu jest zbyt szeroki, by tak rozciągnąć telefon, więc zamiast tego skrócono krótszy bok</string>
     <string name="pref_root_display_derived_active">Obecnie obowiązuje: %1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">System zmienił to na %1$d×%2$d, więc kształty nie zgadzają się dokładnie</string>
-    <string name="pref_root_display_value_out_of_range">Wpisz liczbę od %1$d do %2$d</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">Wpisz liczbę od %1$d do %2$d</string>
     <string name="pref_root_display_restore_done">Przywrócono ekran telefonu</string>
     <string name="pref_root_display_restore_failed">Nie udało się przywrócić. Połącz się z Shizuku lub Rootem i spróbuj ponownie albo z komputera wykonaj: adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">Przywróć ekran</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">Przywracanie ekranu telefonu…</string>
     <string name="restore_shortcut_mirroring">Nie podczas dublowania – ekran telefonu wróci sam po zatrzymaniu dublowania</string>
     <string name="pref_display_override_takes_over">Nieużywane, gdy „%1$s” jest włączone</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">Wstrzykiwanie prawdziwego dotyku</string>
     <string name="pref_root_touch_injection_summary">Dotknięcia w samochodzie trafiają do telefonu jak prawdziwe ruchy palca: długie naciśnięcie, przeciąganie i wiele palców</string>
     <string name="pref_root_virtual_touch_title">Wirtualny ekran dotykowy</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">Polityka prywatności</string>
     <string name="about_link_terms">Warunki korzystania</string>
     <string name="about_link_licenses">Licencje stron trzecich</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">Uruchom dublowanie na telefonie</string>
     <string name="mirror_wait_step_open">Otwórz ScreenOnAuto i dotknij „%1$s”</string>
     <string name="mirror_wait_step_allow">W wyświetlonym oknie kliknij „%1$s”</string>
     <string name="mirror_wait_allow_button">Rozpocznij</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">Wpisz liczbę całkowitą</string>
     <string name="number_reset_default">Domyślne</string>
     <string name="number_clear">Wyczyść</string>
     <string name="value_off">Wył.</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto połączone</string>
     <string name="status_aa_disconnected">Android Auto niepołączone</string>
@@ -219,7 +228,6 @@
     <string name="pref_overlay_summary">Umożliwia automatyczne przyciemnianie, blokadę orientacji i przyciemnianie nocne</string>
     <string name="pref_write_settings_summary">Umożliwia blokadę orientacji w trybie tabletu (Android 16 i nowsze)</string>
     <string name="pref_accessibility_summary">Dotknięcia w Android Auto sterują ekranem telefonu</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">Dublowanie „ScreenOnAuto”</string>
@@ -252,13 +260,11 @@
     <string name="restore_notice_title_plain">Ekran telefonu nie ma pierwotnego kształtu</string>
     <string name="restore_notice_sub">To nie jest jego pierwotny kształt – zostaje tak po ponownym uruchomieniu</string>
     <string name="action_restore">Przywróć</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Eksperymentalne</string>
     <string name="tag_nav_mirror">Dublowanie ScreenOnAuto</string>
     <string name="tag_legacy_mirror">Dublowanie Legacy</string>
     <string name="pref_video_delay_summary">Wyrównuje obraz z dźwiękiem, który się spóźnia</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">W samochodzie widać „%1$s”</string>
     <string name="shortcut_car_icon_only">W samochodzie tylko ikona</string>
