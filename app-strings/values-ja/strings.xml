@@ -1,4 +1,6 @@
-<resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Backend names are product names; they read the same in every locale. -->
     <string name="media_service_name">ScreenOnAuto メディアコントローラー</string>
     <string name="stop_mirroring">ミラーリング停止</string>
     <string name="pref_auto_start_title">自動開始</string>
@@ -110,6 +112,9 @@
     <string name="pref_root_screen_off_stale_helper">特権ヘルパーが古いバージョンのままです。上の「切断」をタップしてから、もう一度接続してください</string>
     <string name="pref_root_screen_off_probe_crashed">この機能を確認すると、この端末では特権ヘルパーが停止してしまうため、確認を行わなくなりました。上の「切断」をタップしてから、もう一度接続すると再試行します</string>
     <string name="root_screen_off_failed">画面を消灯できませんでした — 代わりにバックライトを暗くしました</string>
+    <!-- Which resolution step failed for the privileged screen-off feature. Technical
+         identifiers on purpose: they exist to be pasted into a bug report and grep back to the
+         code, so they are the same in every language. -->
     <string name="pref_root_requires_connection">先に Shizuku または Root に接続してください</string>
     <string name="pref_root_display_category">画面の形状</string>
     <string name="pref_root_display_override_title">スマホの画面を車の画面比に合わせる</string>
@@ -124,7 +129,7 @@
     <string name="pref_root_display_derived_shrunk">車の画面が横に広すぎてスマホをそこまで伸ばせないため、短辺を縮める方式に切り替えました</string>
     <string name="pref_root_display_derived_active">現在の適用値：%1$d×%2$d</string>
     <string name="pref_root_display_derived_clamped">システムによって %1$d×%2$d に変更されたため、形状は完全には一致していません</string>
-    <string name="pref_root_display_value_out_of_range">%1$d 〜 %2$d の数値を入力してください</string>
+    <string name="pref_root_display_value_out_of_range" tools:ignore="PluralsCandidate">%1$d 〜 %2$d の数値を入力してください</string>
     <string name="pref_root_display_restore_done">スマホの画面を元に戻しました</string>
     <string name="pref_root_display_restore_failed">元に戻せませんでした。Shizuku または Root に接続してからもう一度お試しください。パソコンからは次のコマンドでも戻せます：adb shell wm size reset</string>
     <string name="shortcut_restore_display_short">画面を戻す</string>
@@ -135,6 +140,9 @@
     <string name="restore_shortcut_working">スマホの画面を元に戻しています…</string>
     <string name="restore_shortcut_mirroring">ミラーリング中は戻せません — ミラーリングを停止すると自動で元に戻ります</string>
     <string name="pref_display_override_takes_over">「%1$s」がオンの間は使われません</string>
+    <!-- Which resolution step failed for the privileged screen-shape feature. Technical
+         identifiers on purpose, exactly like the screen-off ones above: they exist to be pasted
+         into a bug report and grep back to the code, so they are the same in every language. -->
     <string name="pref_root_touch_injection_title">実タッチ入力の注入</string>
     <string name="pref_root_touch_injection_summary">車でのタッチを実際の指の動きとして送り、長押し・ドラッグ・マルチタッチが使えます</string>
     <string name="pref_root_virtual_touch_title">仮想タッチスクリーン</string>
@@ -185,17 +193,18 @@
     <string name="about_link_privacy">プライバシーポリシー</string>
     <string name="about_link_terms">利用規約</string>
     <string name="about_link_licenses">サードパーティライセンス</string>
+    <!-- The car's waiting screen (mirror_waiting.xml), shown until the projection arrives.
+         step_open quotes action_start_mirroring and step_allow quotes mirror_wait_allow_button, both
+         filled in at runtime. allow_button is the system consent dialog's confirm button. -->
     <string name="mirror_wait_title">スマホでミラーリングを開始</string>
     <string name="mirror_wait_step_open">ScreenOnAuto を開いて「%1$s」をタップ</string>
     <string name="mirror_wait_step_allow">表示された画面で「%1$s」をタップ</string>
     <string name="mirror_wait_allow_button">開始</string>
-
     <!-- Number and value rows (NumberPreference, ValueRow). -->
     <string name="number_invalid">整数を入力してください</string>
     <string name="number_reset_default">デフォルト</string>
     <string name="number_clear">クリア</string>
     <string name="value_off">オフ</string>
-
     <!-- Main screen: the mirroring status panel (MirrorStatusPreference) and the permission rows. -->
     <string name="status_aa_connected">Android Auto 接続中</string>
     <string name="status_aa_disconnected">Android Auto 未接続</string>
@@ -216,7 +225,6 @@
     <string name="pref_overlay_summary">自動減光、画面の向きの固定、夜間減光を有効化</string>
     <string name="pref_write_settings_summary">タブレットモード（Android 16 以上）で画面の向きの固定を有効化</string>
     <string name="pref_accessibility_summary">Android Auto のタッチでスマホの画面を操作可能</string>
-
     <!-- Privileged screen: the connection box, the car-size dialog, the per-mirror sub-headings,
          the density dialog and the restore notice. -->
     <string name="subhead_nav_mirror">「ScreenOnAuto」ミラー</string>
@@ -249,13 +257,11 @@
     <string name="restore_notice_title_plain">スマホの画面が本来の形ではありません</string>
     <string name="restore_notice_sub">本来の形ではありません。再起動後もこのままです</string>
     <string name="action_restore">元に戻す</string>
-
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">実験的</string>
     <string name="tag_nav_mirror">ScreenOnAuto ミラー</string>
     <string name="tag_legacy_mirror">Legacy ミラー</string>
     <string name="pref_video_delay_summary">遅れて再生される音に映像を合わせます</string>
-
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">車には「%1$s」と表示</string>
     <string name="shortcut_car_icon_only">車にはアイコンのみ表示</string>
