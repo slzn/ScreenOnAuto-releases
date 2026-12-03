@@ -256,6 +256,9 @@
     <string name="restore_notice_title">スマホの画面は現在 %1$d × %2$d です</string>
     <string name="restore_notice_title_plain">スマホの画面が本来の形ではありません</string>
     <string name="restore_notice_sub">本来の形ではありません。再起動後もこのままです</string>
+    <string name="restore_notice_title_density">スマホの表示密度は現在 %1$d dpi です</string>
+    <string name="restore_notice_title_density_plain">スマホの表示密度が本来の値ではありません</string>
+    <string name="restore_notice_sub_density">本来の表示密度ではありません。再起動後もこのままです</string>
     <string name="action_restore">元に戻す</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">実験的</string>
