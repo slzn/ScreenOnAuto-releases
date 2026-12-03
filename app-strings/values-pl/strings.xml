@@ -259,6 +259,9 @@
     <string name="restore_notice_title">Ekran telefonu ma teraz %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Ekran telefonu nie ma pierwotnego kształtu</string>
     <string name="restore_notice_sub">To nie jest jego pierwotny kształt – zostaje tak po ponownym uruchomieniu</string>
+    <string name="restore_notice_title_density">Gęstość telefonu to teraz %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">Gęstość telefonu nie jest pierwotna</string>
+    <string name="restore_notice_sub_density">To nie jest jego pierwotna gęstość – zostaje tak po ponownym uruchomieniu</string>
     <string name="action_restore">Przywróć</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Eksperymentalne</string>

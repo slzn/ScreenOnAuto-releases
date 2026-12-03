@@ -261,6 +261,9 @@
     <string name="restore_notice_title">شاشة الهاتف الآن %1$d × %2$d</string>
     <string name="restore_notice_title_plain">شاشة الهاتف ليست بشكلها الأصلي</string>
     <string name="restore_notice_sub">ليس شكلها الأصلي، ويبقى كذلك بعد إعادة التشغيل</string>
+    <string name="restore_notice_title_density">كثافة عرض الهاتف الآن %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">كثافة عرض الهاتف ليست الأصلية</string>
+    <string name="restore_notice_sub_density">ليست كثافتها الأصلية، وتبقى كذلك بعد إعادة التشغيل</string>
     <string name="action_restore">استعادة</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">تجريبي</string>

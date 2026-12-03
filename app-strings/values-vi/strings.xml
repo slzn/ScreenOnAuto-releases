@@ -256,6 +256,9 @@
     <string name="restore_notice_title">Màn hình điện thoại hiện là %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Màn hình điện thoại không ở hình dạng gốc</string>
     <string name="restore_notice_sub">Không phải hình dạng gốc và vẫn giữ nguyên sau khi khởi động lại</string>
+    <string name="restore_notice_title_density">Mật độ màn hình điện thoại hiện là %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">Mật độ màn hình điện thoại không ở giá trị gốc</string>
+    <string name="restore_notice_sub_density">Không phải mật độ gốc và vẫn giữ nguyên sau khi khởi động lại</string>
     <string name="action_restore">Khôi phục</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Thử nghiệm</string>

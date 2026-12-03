@@ -259,6 +259,9 @@
     <string name="restore_notice_title">Екран телефона зараз %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Екран телефона не в початковій формі</string>
     <string name="restore_notice_sub">Це не початкова форма, і вона збережеться після перезапуску</string>
+    <string name="restore_notice_title_density">Щільність телефона зараз %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">Щільність телефона не початкова</string>
+    <string name="restore_notice_sub_density">Це не початкова щільність, і вона збережеться після перезапуску</string>
     <string name="action_restore">Відновити</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Експериментально</string>

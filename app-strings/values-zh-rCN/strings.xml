@@ -256,6 +256,9 @@
     <string name="restore_notice_title">手机画面当前是 %1$d × %2$d</string>
     <string name="restore_notice_title_plain">手机画面不是原本的形状</string>
     <string name="restore_notice_sub">不是原本的形状，重启后也会保留</string>
+    <string name="restore_notice_title_density">手机显示密度当前是 %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">手机显示密度不是原本的数值</string>
+    <string name="restore_notice_sub_density">不是原本的显示密度，重启后也会保留</string>
     <string name="action_restore">还原</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">实验性</string>

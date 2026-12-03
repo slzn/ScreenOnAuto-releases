@@ -257,6 +257,9 @@
     <string name="restore_notice_title">Telefon ekranı şu an %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Telefon ekranı özgün şeklinde değil</string>
     <string name="restore_notice_sub">Özgün şekli değil ve yeniden başlattıktan sonra da böyle kalır</string>
+    <string name="restore_notice_title_density">Telefon ekran yoğunluğu şu an %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">Telefon ekran yoğunluğu özgün değerinde değil</string>
+    <string name="restore_notice_sub_density">Özgün yoğunluğu değil ve yeniden başlattıktan sonra da böyle kalır</string>
     <string name="action_restore">Geri yükle</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Deneysel</string>

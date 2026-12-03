@@ -285,6 +285,9 @@
     <string name="restore_notice_title">The phone\'s screen is %1$d × %2$d</string>
     <string name="restore_notice_title_plain">The phone\'s screen is not its original shape</string>
     <string name="restore_notice_sub">Not its original shape — it stays this way after a restart</string>
+    <string name="restore_notice_title_density">The phone\'s density is %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">The phone\'s density is not its original one</string>
+    <string name="restore_notice_sub_density">Not its original density — it stays this way after a restart</string>
     <string name="action_restore">Restore</string>
 
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->

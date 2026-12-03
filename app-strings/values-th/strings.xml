@@ -256,6 +256,9 @@
     <string name="restore_notice_title">หน้าจอโทรศัพท์ตอนนี้เป็น %1$d × %2$d</string>
     <string name="restore_notice_title_plain">หน้าจอโทรศัพท์ไม่ใช่รูปทรงเดิม</string>
     <string name="restore_notice_sub">ไม่ใช่รูปทรงเดิม และจะคงไว้แม้รีสตาร์ท</string>
+    <string name="restore_notice_title_density">ความหนาแน่นของโทรศัพท์ตอนนี้เป็น %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">ความหนาแน่นของโทรศัพท์ไม่ใช่ค่าเดิม</string>
+    <string name="restore_notice_sub_density">ไม่ใช่ความหนาแน่นเดิม และจะคงไว้แม้รีสตาร์ท</string>
     <string name="action_restore">คืนค่า</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">ทดลอง</string>
