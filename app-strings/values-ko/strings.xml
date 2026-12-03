@@ -256,6 +256,9 @@
     <string name="restore_notice_title">휴대폰 화면이 현재 %1$d × %2$d입니다</string>
     <string name="restore_notice_title_plain">휴대폰 화면이 원래 모양이 아닙니다</string>
     <string name="restore_notice_sub">원래 모양이 아니며, 다시 시작해도 그대로 유지됩니다</string>
+    <string name="restore_notice_title_density">휴대폰 표시 밀도가 현재 %1$d dpi입니다</string>
+    <string name="restore_notice_title_density_plain">휴대폰 표시 밀도가 원래 값이 아닙니다</string>
+    <string name="restore_notice_sub_density">원래 표시 밀도가 아니며, 다시 시작해도 그대로 유지됩니다</string>
     <string name="action_restore">복원</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">실험적</string>
