@@ -257,6 +257,9 @@
     <string name="restore_notice_title">La pantalla del teléfono mide %1$d × %2$d</string>
     <string name="restore_notice_title_plain">La pantalla del teléfono no tiene su forma original</string>
     <string name="restore_notice_sub">No es su forma original y se mantiene así tras reiniciar</string>
+    <string name="restore_notice_title_density">La densidad del teléfono es de %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">La densidad del teléfono no es la original</string>
+    <string name="restore_notice_sub_density">No es su densidad original y se mantiene así tras reiniciar</string>
     <string name="action_restore">Restaurar</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Experimental</string>
