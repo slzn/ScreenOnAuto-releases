@@ -257,6 +257,9 @@
     <string name="restore_notice_title">Der Telefonbildschirm ist %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Der Telefonbildschirm hat nicht seine ursprüngliche Form</string>
     <string name="restore_notice_sub">Nicht seine ursprüngliche Form – sie bleibt auch nach einem Neustart</string>
+    <string name="restore_notice_title_density">Die Anzeigedichte des Telefons ist %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">Die Anzeigedichte des Telefons ist nicht die ursprüngliche</string>
+    <string name="restore_notice_sub_density">Nicht die ursprüngliche Dichte – sie bleibt auch nach einem Neustart</string>
     <string name="action_restore">Wiederherstellen</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Experimentell</string>
