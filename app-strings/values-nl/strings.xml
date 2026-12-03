@@ -257,6 +257,9 @@
     <string name="restore_notice_title">Het telefoonscherm is %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Het telefoonscherm heeft niet zijn oorspronkelijke vorm</string>
     <string name="restore_notice_sub">Niet de oorspronkelijke vorm — blijft zo na opnieuw opstarten</string>
+    <string name="restore_notice_title_density">De dichtheid van de telefoon is %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">De dichtheid van de telefoon is niet de oorspronkelijke</string>
+    <string name="restore_notice_sub_density">Niet de oorspronkelijke dichtheid — blijft zo na opnieuw opstarten</string>
     <string name="action_restore">Herstellen</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Experimenteel</string>
