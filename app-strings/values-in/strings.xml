@@ -256,6 +256,9 @@
     <string name="restore_notice_title">Layar ponsel sekarang %1$d × %2$d</string>
     <string name="restore_notice_title_plain">Layar ponsel tidak dalam bentuk aslinya</string>
     <string name="restore_notice_sub">Bukan bentuk aslinya, dan tetap begini setelah dimulai ulang</string>
+    <string name="restore_notice_title_density">Kepadatan layar ponsel sekarang %1$d dpi</string>
+    <string name="restore_notice_title_density_plain">Kepadatan layar ponsel tidak dalam nilai aslinya</string>
+    <string name="restore_notice_sub_density">Bukan kepadatan aslinya, dan tetap begini setelah dimulai ulang</string>
     <string name="action_restore">Pulihkan</string>
     <!-- Title tags (TagSpan): maturity in amber, which mirror a row applies to in grey. -->
     <string name="tag_experimental">Eksperimental</string>
