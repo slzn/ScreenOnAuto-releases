@@ -9,7 +9,6 @@
  },
  "p": {
   "status_permissions_missing": {
-   "many": "%d autorizzazioni non concesse: alcune funzioni non funzioneranno",
    "one": "%d autorizzazione non concessa: alcune funzioni non funzioneranno",
    "other": "%d autorizzazioni non concesse: alcune funzioni non funzioneranno"
   }
@@ -158,7 +157,7 @@
   "value_off": "Disattivato"
  },
  "version": {
-  "code": 56,
-  "name": "1.11.3"
+  "code": 57,
+  "name": "1.11.4"
  }
 }
