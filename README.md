@@ -12,7 +12,7 @@
 
 > [!IMPORTANT]
 > **How to install:**
-> - **Recommended — Google Play**, on any Android version: sign up for a half-hourly round, then install within 25 minutes (the app is **not searchable** on the Play Store). Android Auto accepts it with no extra setup. [Sign up →](https://screenonauto.lzn.idv.tw/join/?lang=en)
+> - **Recommended — Google Play**, on any Android version: sign up for a half-hourly round, then install within 25 minutes (the app is **not searchable** on the Play Store). Android Auto accepts it with no extra setup. [Sign up →](https://screenonauto.lzn.idv.tw/join/)
 > - **Android 13 and below** — you can also sideload the APK with KingInstaller ([steps below](#alternative--android-13-and-below-sideload-with-kinginstaller)).
 > - **Have an AAWireless dongle?** — you can also install the APK directly, on any Android version ([steps below](#alternative--with-an-aawireless-dongle)).
 
@@ -68,7 +68,7 @@ Shizuku stops each time you plug the phone into the car or unplug it — [Shizuk
 
 ### Google Play (recommended)
 
-Works on every Android version, and Android Auto accepts it with no extra setup (Android Auto only runs apps installed from the Play Store, and Android 14+ blocks the KingInstaller workaround). It's Google Play's internal testing — the same full app as on GitHub, but it isn't searchable on the Play Store: [**sign up on the install page**](https://screenonauto.lzn.idv.tw/join/?lang=en). A new round opens every 30 minutes, and your install link appears a few minutes after your round's sign-ups close. Full steps: [**Install via the Google Play Testing Program**](https://github.com/slzn/ScreenOnAuto-releases/wiki/Install-via-the-Google-Play-Testing-Program).
+Works on every Android version, and Android Auto accepts it with no extra setup (Android Auto only runs apps installed from the Play Store, and Android 14+ blocks the KingInstaller workaround). It's Google Play's internal testing — the same full app as on GitHub, but it isn't searchable on the Play Store: [**sign up on the install page**](https://screenonauto.lzn.idv.tw/join/). A new round opens every 30 minutes, and your install link appears a few minutes after your round's sign-ups close. Full steps: [**Install via the Google Play Testing Program**](https://github.com/slzn/ScreenOnAuto-releases/wiki/Install-via-the-Google-Play-Testing-Program).
 
 ### Alternative — Android 13 and below: sideload with KingInstaller
 
@@ -133,7 +133,7 @@ Ready to go? See **[How to Use](https://github.com/slzn/ScreenOnAuto-releases/wi
 - **ScreenOnAuto has no internet permission**, so it cannot send anything off your phone. The mirrored screen, touches and media info travel only between your phone and the car, over the Android Auto connection.
 - No ads, no analytics, no account.
 - The Notification Listener is used only to read what's playing (media sessions), not your notifications. The Accessibility Service only sends taps and the Back / Home / Recent apps actions; it does not read what's on the screen.
-- The [install page](https://screenonauto.lzn.idv.tw/join/?lang=en) uses only your Google account's email address, to add you to that round's Play tester list. The list is deleted when the round's install window ends.
+- The [install page](https://screenonauto.lzn.idv.tw/join/) uses only your Google account's email address, to add you to that round's Play tester list. The list is deleted when the round's install window ends.
 
 Full details: [Privacy Policy](https://screenonauto.lzn.idv.tw/docs/en/privacy-policy/)
 
