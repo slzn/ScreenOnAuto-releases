@@ -63,7 +63,7 @@
   // ---- state ----
   var token = loadToken();
   var email = token ? tokenEmail(token) : null;
-  var slots = null, taken = 0, installable = 0;  // null until the backend first answers — show "…", not a made-up count
+  var slots = null, taken = 0;  // null until the backend first answers — show "…", not a made-up count
   var me = null;           // {state, from?, until?} from the backend; null when signed out
   var busy = false;        // a join request is in flight
   var notice = "";         // one-line error under the action card
@@ -128,7 +128,7 @@
         promptSignIn();
       } else if (data.ok) {
         if (data.slots !== slots) { slots = data.slots; applyStaticText(); }
-        taken = data.taken; installable = data.installable || 0;
+        taken = data.taken;
         me = data.me || null;
         if (notice === t("errNetwork")) notice = "";
       }
@@ -178,7 +178,7 @@
     call({ action: action, idToken: token }).then(function (data) {
       if (data.ok) {
         if (data.slots !== slots) { slots = data.slots; applyStaticText(); }
-        taken = data.taken; installable = data.installable || 0; me = data.me;
+        taken = data.taken; me = data.me;
       } else if (data.error === "auth") {
         saveToken(null); me = null; notice = t("errSignin"); promptSignIn();
       } else if (data.error === "busy") {
@@ -299,8 +299,7 @@
     // happening, so the line is left empty rather than saying it a third time.
     document.getElementById("spots").textContent = !open ? ""
       : slots === null ? "…"
-      : t("spots", { taken: taken, slots: slots }) +
-        (installable > 0 ? " · " + t("spotsInstallable", { n: installable }) : "");
+      : t("spots", { taken: taken, slots: slots });
     renderFlow(n, rs, open);
   }
 
@@ -309,6 +308,7 @@
     flowCapOpen: ["signup", "signup", "install"],   // sign up now → closes at … → install from …
     flowCapIn: ["signup", "swap", "install"],       // you're in → the list updates at … → install from …
     flowCapSwap: ["swap", "install"],               // the list is updating → installing opens at …
+    flowCapSwapNext: ["swap", "signup"],            // the list is updating → the next round opens at …
     flowCapInstall: ["install"]
   };
 
@@ -347,7 +347,8 @@
     if (mine) { cap = "flowCapInstall"; vars.until = clockTime(windowEnd()); }
     else if (sync) cap = "";
     else if (me && me.state === "waiting") { cap = open ? "flowCapIn" : "flowCapSwap"; vars.open = clockTime(me.from); }
-    else if (!open) cap = "flowCapSwap";
+    // Not in the batch being installed: :30 is only the next round's sign-up for them.
+    else if (!open) cap = "flowCapSwapNext";
     else if (slots === null || taken < slots) cap = "flowCapOpen";
     var text = cap ? t(cap) : "";
     var box = document.getElementById("flow-caption");
