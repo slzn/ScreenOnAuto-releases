@@ -63,6 +63,10 @@
 .flow-caption { font-size: 0.8rem; margin: 10px 0 0; }
 .flow-caption:empty { display: none; }
 .flow-caption b { color: #e9eff5; font-weight: 500; }
+.flow-caption .cap-signup { color: #4cb578; }
+.flow-caption .cap-swap { color: #d9a441; }
+.flow-caption .cap-install { color: #5aa9e6; }
+.flow-caption .cap-arrow { color: var(--panel-text); }
 
 /* ============ account + action card ============ */
 .card {

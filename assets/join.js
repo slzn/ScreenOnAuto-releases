@@ -280,16 +280,20 @@
     // Someone in their install window counts down to the end of *their* window — which an
     // extension moves into the next round, through the :25–:30 swap — not to the round's
     // next boundary, and the phase line says so too.
-    var mine = installing();
+    // Signed up and waiting: the round's countdowns (to :25, then "until the next round") are
+    // for everyone else, so the clock counts to their own install window instead — the one wait
+    // the card and the caption talk about too (#124/#125: two countdowns read as "stuck").
+    // While the list updates the phase line still says so; only the label changes.
+    var mine = installing(), wait = !mine && !!me && me.state === "waiting" && me.from > n;
     document.getElementById("phase").textContent =
-      mine ? t("phaseInstalling") : open ? t("phaseCollecting") : t("phaseSwapping");
+      mine ? t("phaseInstalling") : wait && open ? t("phaseSignedUp") : open ? t("phaseCollecting") : t("phaseSwapping");
     var clock = document.querySelector(".clock");
     clock.classList.toggle("installing", mine);
     clock.classList.toggle("swapping", !mine && !open);
-    var end = mine ? windowEnd() : open ? rs + COLLECT_MS : rs + ROUND_MS;
+    var end = mine ? windowEnd() : wait ? me.from : open ? rs + COLLECT_MS : rs + ROUND_MS;
     document.getElementById("digits").textContent = mmss(end - n);
     document.getElementById("digits-label").textContent =
-      mine ? t("installClosesIn") : open ? t("closesIn") : t("opensIn");
+      mine ? t("installClosesIn") : wait ? t("installOpensIn") : open ? t("closesIn") : t("opensIn");
     // While the list is being swapped, this round's count is gone from the backend (and would
     // read as "your sign-up vanished"). The phase line and the caption already say what is
     // happening, so the line is left empty rather than saying it a third time.
@@ -299,6 +303,14 @@
         (installable > 0 ? " · " + t("spotsInstallable", { n: installable }) : "");
     renderFlow(n, rs, open);
   }
+
+  // Which step of the strip each arrow-separated part of a caption belongs to.
+  var CAP_STAGES = {
+    flowCapOpen: ["signup", "signup", "install"],   // sign up now → closes at … → install from …
+    flowCapIn: ["signup", "swap", "install"],       // you're in → the list updates at … → install from …
+    flowCapSwap: ["swap", "install"],               // the list is updating → installing opens at …
+    flowCapInstall: ["install"]
+  };
 
   // The strip under the clock: which step of a round is happening now. It follows this
   // round, except while the visitor's own install window is open (or about to be).
@@ -315,6 +327,8 @@
     } else if (sync) {
       steps.signup[1] = "done";
       steps.swap = [1, "on"];
+    } else if (open && me && me.state === "waiting") {
+      steps.signup[1] = "done";   // their part is done; nothing to do until the list updates
     } else if (open) {
       steps.signup = [(n - rs) / COLLECT_MS, "on"];
     } else {
@@ -341,11 +355,20 @@
     if (box.getAttribute("data-key") === key) return;   // rebuilt only when it changes
     box.setAttribute("data-key", key);
     box.textContent = "";
-    // The times are bold; everything else is plain text.
-    text.split(/(\{close\}|\{open\}|\{until\})/).forEach(function (part) {
-      var m = /^\{(close|open|until)\}$/.exec(part);
-      if (m) box.appendChild(el("b", null, vars[m[1]]));
-      else if (part) box.appendChild(document.createTextNode(part));
+    // Each arrow-separated part takes the colour of its step in the strip above (sign-up green,
+    // list update amber, install blue), so "when do I install" stands out from the rest; the
+    // arrows stay plain. Every language keeps the parts in this order (Arabic writes ← but
+    // the parts are still in reading order). The times are bold.
+    var stages = CAP_STAGES[cap] || [];
+    text.split(/(\s*[→←]\s*)/).forEach(function (seg, i) {
+      if (i % 2) { box.appendChild(el("span", { "class": "cap-arrow" }, seg)); return; }
+      var span = el("span", { "class": "cap-" + (stages[i / 2] || "plain") });
+      seg.split(/(\{close\}|\{open\}|\{until\})/).forEach(function (part) {
+        var m = /^\{(close|open|until)\}$/.exec(part);
+        if (m) span.appendChild(el("b", null, vars[m[1]]));
+        else if (part) span.appendChild(document.createTextNode(part));
+      });
+      box.appendChild(span);
     });
   }
 
