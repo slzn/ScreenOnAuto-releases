@@ -112,7 +112,9 @@ Nur ab **Android 16** sichtbar. Ist das Telefon im Tablet-Modus (kürzeste Seite
 
 #### Touch-Weiterleitung {#accessibility_access}
 
-Gibt Tippen, Wischen und Zoomgesten auf dem Autobildschirm über einen Android-Bedienungshilfendienst an das Telefon weiter. Beide Spiegelungen unterstützen hier dieselben Gesten: Tippen, Scrollen (durch eine Liste wischen), schnelles Wischen und Zoomen mit zwei Fingern.
+Gibt Tippen, Wischen und Zoomgesten auf dem Autobildschirm über einen Android-Bedienungshilfendienst an das Telefon weiter. Beide Spiegelungen unterstützen Tippen, Scrollen (durch eine Liste wischen), schnelles Wischen und Zoomen mit zwei Fingern.
+
+In der <span class="sp-mirror nav">Spiegelung „ScreenOnAuto“</span> beginnt ein Ziehen **dort, wo du zuletzt getippt hast**, denn Android Auto teilt der App nur mit, wie weit sich ein Ziehen bewegt hat, nicht wo es begann: Tippe auf die Stelle, warte etwa eine halbe Sekunde und ziehe dann. Ziehst du direkt nach dem Tippen, verwirft Android Auto das Ziehen; wartest du länger als etwa anderthalb Sekunden oder tippst vorher nicht, beginnt das Ziehen in der Bildschirmmitte. Das Tippen ist ein echtes Tippen auf dem Telefon – reagiert das, was du ziehen willst, auf Tippen, reagiert es also auch darauf; verwende dafür [Echte Toucheingabe](#root_touch_injection) in der <span class="sp-mirror legacy">Spiegelung „ScreenOnAuto (Legacy)“</span>. Doppeltippen auf dem Autobildschirm kommt am Telefon als Doppeltippen an.
 
 Mit Shizuku oder Root kannst du stattdessen [Echte Toucheingabe](#root_touch_injection) verwenden: Berührungen auf dem Autobildschirm kommen am Telefon als echte Fingerbewegungen an, es fühlt sich also an, als würdest du das Telefon direkt bedienen. **Langes Drücken**, **Drücken und Ziehen** (etwa ein Symbol auf dem Startbildschirm verschieben) und **Gesten mit mehreren Fingern**, die der Bedienungshilfendienst nicht kann, funktionieren dann auch – allerdings nur in der <span class="sp-mirror legacy">Spiegelung „ScreenOnAuto (Legacy)“</span>.
 

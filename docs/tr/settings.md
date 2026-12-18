@@ -112,7 +112,9 @@ Yalnızca **Android 16 ve üzerinde** gösterilir. Telefon tablet modundayken (e
 
 #### Dokunma Aktarımı {#accessibility_access}
 
-Araç ekranındaki dokunma, kaydırma ve sıkıştırma hareketlerini bir Android erişilebilirlik hizmeti aracılığıyla telefona aktarır. Burada iki yansıtma da aynı hareketleri destekler: dokunma, kaydırma (bir listede ilerlemek), hızlı kaydırma ve iki parmakla yakınlaştırma.
+Araç ekranındaki dokunma, kaydırma ve sıkıştırma hareketlerini bir Android erişilebilirlik hizmeti aracılığıyla telefona aktarır. İki yansıtma da dokunma, kaydırma (bir listede ilerlemek), hızlı kaydırma ve iki parmakla yakınlaştırmayı destekler.
+
+<span class="sp-mirror nav">“ScreenOnAuto” yansıtmasında</span> sürükleme **en son dokunduğunuz yerden** başlar, çünkü Android Auto uygulamaya sürüklemenin nereden başladığını değil, yalnızca ne kadar ilerlediğini bildirir: önce noktaya dokunun, yaklaşık yarım saniye bekleyin, sonra sürükleyin. Dokunduktan hemen sonra sürüklerseniz Android Auto sürüklemeyi iletmez; bir buçuk saniyeden uzun beklerseniz ya da önce dokunmazsanız sürükleme ekranın ortasından başlar. Bu dokunuş telefonda gerçek bir dokunuştur; sürüklemek istediğiniz şey dokunmaya tepki veriyorsa buna da tepki verir. Bu durumda <span class="sp-mirror legacy">“ScreenOnAuto (Legacy)” yansıtmasında</span> [Gerçek dokunma enjeksiyonu](#root_touch_injection) kullanın. Araç ekranında çift dokunma telefona çift dokunma olarak ulaşır.
 
 Shizuku veya root ile bunun yerine [Gerçek dokunma enjeksiyonu](#root_touch_injection) kullanabilirsiniz: araç ekranındaki dokunuşlar telefona gerçek parmak hareketleri olarak ulaşır, böylece telefonu doğrudan kullanıyormuş gibi hissedersiniz. Erişilebilirlik hizmetinin yapamadığı **uzun basma**, **basılı tutup sürükleme** (örneğin bir ana ekran simgesini taşımak) ve **çok parmaklı hareketler** de çalışır — ancak yalnızca <span class="sp-mirror legacy">“ScreenOnAuto (Legacy)” yansıtmasında</span>.
 

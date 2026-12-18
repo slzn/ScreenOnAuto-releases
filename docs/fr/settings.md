@@ -112,7 +112,9 @@ Affiché uniquement sur **Android 16 et versions ultérieures**. Quand le télé
 
 #### Transfert tactile {#accessibility_access}
 
-Transmet au téléphone les appuis, balayages et pincements effectués sur l'écran de la voiture, via un service d'accessibilité Android. Les deux duplications prennent en charge les mêmes gestes ici : appui, défilement (balayer une liste), lancer rapide et pincer pour zoomer.
+Transmet au téléphone les appuis, balayages et pincements effectués sur l'écran de la voiture, via un service d'accessibilité Android. Les deux duplications prennent en charge l'appui, le défilement (balayer une liste), le lancer rapide et le pincement pour zoomer.
+
+Dans la <span class="sp-mirror nav">duplication « ScreenOnAuto »</span>, un glisser commence **là où vous avez appuyé en dernier**, car Android Auto indique seulement à l'app de combien le glisser s'est déplacé, pas où il a commencé : appuyez sur l'endroit, attendez environ une demi-seconde, puis faites glisser. Si vous faites glisser juste après l'appui, Android Auto ignore le glisser ; si vous attendez plus d'une seconde et demie environ, ou sans appui préalable, le glisser part du centre de l'écran. L'appui est un vrai appui sur le téléphone : si ce que vous voulez faire glisser réagit à un appui, il réagira aussi à celui-ci ; dans ce cas, utilisez [Injection tactile réelle](#root_touch_injection) dans la <span class="sp-mirror legacy">duplication « ScreenOnAuto (Legacy) »</span>. Un double appui sur l'écran de la voiture arrive au téléphone comme un double appui.
 
 Avec Shizuku ou root, vous pouvez utiliser [Injection tactile réelle](#root_touch_injection) à la place : les touchers sur l'écran de la voiture arrivent au téléphone comme de vrais gestes du doigt, et l'on a l'impression d'utiliser directement le téléphone. **L'appui long**, **l'appui-glisser** (déplacer une icône de l'écran d'accueil, par exemple) et **les gestes à plusieurs doigts**, dont le service d'accessibilité est incapable, fonctionnent aussi — dans la <span class="sp-mirror legacy">duplication « ScreenOnAuto (Legacy) »</span> uniquement.
 

@@ -112,7 +112,9 @@ Shown on **Android 16 and above** only. When the phone is in tablet mode (shorte
 
 #### Touch Forwarding {#accessibility_access}
 
-Passes taps, swipes and pinches on the car screen on to the phone, through an Android accessibility service. Both mirrors support the same gestures here: tap, scroll (swiping through a list), fling and pinch to zoom.
+Passes taps, swipes and pinches on the car screen on to the phone, through an Android accessibility service. Both mirrors support tap, scroll (swiping through a list), fling and pinch to zoom.
+
+In the <span class="sp-mirror nav">**ScreenOnAuto** mirror</span>, a drag starts **where you last tapped**, because Android Auto only tells the app how far a drag moved, not where it began: tap the spot, wait about half a second, then drag. Drag straight after the tap and Android Auto drops the drag; wait longer than about a second and a half, or skip the tap, and the drag starts from the middle of the screen. The tap is a real tap on the phone, so if what you want to drag reacts to a tap, it will react to this one too; for that, use [Real touch injection](#root_touch_injection) in the <span class="sp-mirror legacy">**ScreenOnAuto (Legacy)** mirror</span>. A double tap on the car screen reaches the phone as a double tap.
 
 With Shizuku or root you can use [Real touch injection](#root_touch_injection) instead: touches on the car screen reach the phone as real finger movements, so it feels like using the phone directly. **Long-press**, **press-and-drag** (moving a home-screen icon, say) and **multi-finger gestures**, which the accessibility service cannot do, work too — in the <span class="sp-mirror legacy">**ScreenOnAuto (Legacy)** mirror</span> only.
 

@@ -112,7 +112,9 @@ Android Auto 斷線時自動停止鏡像（預設開啟）。關閉的話，下�
 
 #### 觸控轉發 {#accessibility_access}
 
-讓你在車機螢幕上點、滑、捏合縮放時，動作會轉送到手機上，透過 Android 的無障礙服務完成。兩種鏡像能用的手勢相同：點一下、捲動（滑動列表）、快滑和捏合縮放。
+讓你在車機螢幕上點、滑、捏合縮放時，動作會轉送到手機上，透過 Android 的無障礙服務完成。兩種鏡像都能點一下、捲動（滑動列表）、快滑和捏合縮放。
+
+在<span class="sp-mirror nav">「ScreenOnAuto」鏡像</span>中，拖曳會從**你上一次點的位置**開始，因為 Android Auto 只告訴 app 拖曳移動了多少，不會告訴它從哪裡開始：先點一下要拖的地方，停大約半秒，再開始拖曳。點完馬上拖，Android Auto 會把這次拖曳丟掉；停超過大約一秒半，或沒有先點，拖曳就會從畫面中央開始。這一下是真的點在手機上，如果要拖的東西點了會有反應，它也會被觸發；這種情況請在<span class="sp-mirror legacy">「ScreenOnAuto (Legacy)」鏡像</span>使用[真實觸控注入](#root_touch_injection)。在車機上點兩下，手機也會收到雙擊。
 
 有 Shizuku 或 Root 時，可以改用[真實觸控注入](#root_touch_injection)：車機上的觸控會以真實的手指動作送到手機，操作起來就像直接在操作手機一樣。**長按**、**按住拖曳**（例如移動桌面圖示）和**多指手勢**這些無障礙服務做不到的操作也都能用，只是要在<span class="sp-mirror legacy">「ScreenOnAuto (Legacy)」鏡像</span>才有效。
 

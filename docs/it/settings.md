@@ -112,7 +112,9 @@ Compare solo su **Android 16 e versioni successive**. Quando il telefono è in m
 
 #### Inoltro tocco {#accessibility_access}
 
-Passa al telefono tocchi, scorrimenti e pizzichi fatti sullo schermo dell'auto, tramite un servizio di accessibilità di Android. Qui entrambi i mirroring supportano gli stessi gesti: tocco, scorrimento (in un elenco), scorrimento rapido e pizzico per lo zoom.
+Passa al telefono tocchi, scorrimenti e pizzichi fatti sullo schermo dell'auto, tramite un servizio di accessibilità di Android. Entrambi i mirroring supportano tocco, scorrimento (in un elenco), scorrimento rapido e pizzico per lo zoom.
+
+Nel <span class="sp-mirror nav">mirroring «ScreenOnAuto»</span> un trascinamento parte **dal punto in cui hai toccato l'ultima volta**, perché Android Auto comunica all'app solo di quanto si è spostato il trascinamento, non dove è iniziato: tocca il punto, aspetta circa mezzo secondo e poi trascina. Se trascini subito dopo il tocco, Android Auto scarta il trascinamento; se aspetti più di un secondo e mezzo circa, o non tocchi prima, il trascinamento parte dal centro dello schermo. Il tocco è un vero tocco sul telefono, quindi se ciò che vuoi trascinare reagisce a un tocco, reagirà anche a questo; in quel caso usa [Iniezione tocco reale](#root_touch_injection) nel <span class="sp-mirror legacy">mirroring «ScreenOnAuto (Legacy)»</span>. Un doppio tocco sullo schermo dell'auto arriva al telefono come doppio tocco.
 
 Con Shizuku o root puoi usare invece [Iniezione tocco reale](#root_touch_injection): i tocchi sullo schermo dell'auto arrivano al telefono come veri movimenti del dito, e sembra di usare direttamente il telefono. Funzionano anche **pressione prolungata**, **tieni premuto e trascina** (per spostare un'icona della schermata Home, per esempio) e **gesti con più dita**, che il servizio di accessibilità non sa fare — solo nel <span class="sp-mirror legacy">mirroring «ScreenOnAuto (Legacy)»</span>.
 

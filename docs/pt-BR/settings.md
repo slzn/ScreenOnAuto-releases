@@ -112,7 +112,9 @@ Aparece só no **Android 16 e mais recentes**. Quando o celular está no modo ta
 
 #### Encaminhamento de toque {#accessibility_access}
 
-Repassa ao celular os toques, deslizes e gestos de pinça feitos na tela do carro, por meio de um serviço de acessibilidade do Android. Os dois espelhamentos aceitam os mesmos gestos aqui: toque, rolagem (deslizar por uma lista), deslize rápido e pinça para zoom.
+Repassa ao celular os toques, deslizes e gestos de pinça feitos na tela do carro, por meio de um serviço de acessibilidade do Android. Os dois espelhamentos aceitam toque, rolagem (deslizar por uma lista), deslize rápido e pinça para zoom.
+
+No <span class="sp-mirror nav">espelhamento “ScreenOnAuto”</span>, um arrasto começa **onde você tocou por último**, porque o Android Auto só informa ao app quanto o arrasto se moveu, não onde ele começou: toque no ponto, espere cerca de meio segundo e então arraste. Se arrastar logo após o toque, o Android Auto descarta o arrasto; se esperar mais de um segundo e meio, ou não tocar antes, o arrasto começa no meio da tela. O toque é um toque real no celular, então se o que você quer arrastar reage a um toque, vai reagir a este também; nesse caso, use a [Injeção de toque real](#root_touch_injection) no <span class="sp-mirror legacy">espelhamento “ScreenOnAuto (Legacy)”</span>. Um toque duplo na tela do carro chega ao celular como toque duplo.
 
 Com Shizuku ou root, você pode usar [Injeção de toque real](#root_touch_injection) no lugar: os toques na tela do carro chegam ao celular como movimentos reais do dedo, e a sensação é de usar o celular diretamente. **Toque longo**, **tocar e arrastar** (mover um ícone da tela inicial, por exemplo) e **gestos com vários dedos**, que o serviço de acessibilidade não consegue fazer, também funcionam — apenas no <span class="sp-mirror legacy">espelhamento “ScreenOnAuto (Legacy)”</span>.
 

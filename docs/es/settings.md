@@ -112,7 +112,9 @@ Solo aparece en **Android 16 y posteriores**. Cuando el teléfono está en modo 
 
 #### Reenvío táctil {#accessibility_access}
 
-Pasa al teléfono los toques, deslizamientos y pellizcos en la pantalla del coche, mediante un servicio de accesibilidad de Android. Las dos duplicaciones admiten aquí los mismos gestos: tocar, desplazar (deslizar por una lista), deslizar rápido y pellizcar para hacer zoom.
+Pasa al teléfono los toques, deslizamientos y pellizcos en la pantalla del coche, mediante un servicio de accesibilidad de Android. Las dos duplicaciones admiten tocar, desplazar (deslizar por una lista), deslizar rápido y pellizcar para hacer zoom.
+
+En la <span class="sp-mirror nav">duplicación «ScreenOnAuto»</span>, un arrastre empieza **donde tocaste por última vez**, porque Android Auto solo le dice a la app cuánto se movió el arrastre, no dónde empezó: toca el punto, espera alrededor de medio segundo y luego arrastra. Si arrastras justo después del toque, Android Auto descarta el arrastre; si esperas más de un segundo y medio, o no tocas antes, el arrastre empieza en el centro de la pantalla. El toque es un toque real en el teléfono, así que si lo que quieres arrastrar reacciona a un toque, también reaccionará a este; para eso, usa [Inyección táctil real](#root_touch_injection) en la <span class="sp-mirror legacy">duplicación «ScreenOnAuto (Legacy)»</span>. Un doble toque en la pantalla del coche llega al teléfono como doble toque.
 
 Con Shizuku o root puedes usar [Inyección táctil real](#root_touch_injection) en su lugar: los toques en la pantalla del coche llegan al teléfono como movimientos reales del dedo, así que se siente como usar el teléfono directamente. **Mantener pulsado**, **pulsar y arrastrar** (mover un icono de la pantalla de inicio, por ejemplo) y los **gestos con varios dedos**, que el servicio de accesibilidad no puede hacer, también funcionan, pero solo en la <span class="sp-mirror legacy">duplicación «ScreenOnAuto (Legacy)»</span>.
 

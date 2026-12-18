@@ -112,7 +112,9 @@ Chỉ hiển thị trên **Android 16 trở lên**. Khi điện thoại ở ch�
 
 #### Chuyển tiếp cảm ứng {#accessibility_access}
 
-Chuyển các thao tác nhấn, vuốt và chụm trên màn hình xe sang điện thoại, thông qua một dịch vụ hỗ trợ tiếp cận của Android. Ở đây cả hai kiểu phản chiếu hỗ trợ cùng các cử chỉ: nhấn, cuộn (vuốt qua danh sách), vuốt nhanh và chụm để thu phóng.
+Chuyển các thao tác nhấn, vuốt và chụm trên màn hình xe sang điện thoại, thông qua một dịch vụ hỗ trợ tiếp cận của Android. Cả hai kiểu phản chiếu đều hỗ trợ nhấn, cuộn (vuốt qua danh sách), vuốt nhanh và chụm để thu phóng.
+
+Trong <span class="sp-mirror nav">phản chiếu “ScreenOnAuto”</span>, thao tác kéo bắt đầu **từ chỗ bạn nhấn lần cuối**, vì Android Auto chỉ cho ứng dụng biết thao tác kéo đã di chuyển bao xa, không cho biết nó bắt đầu từ đâu: nhấn vào vị trí cần kéo, đợi khoảng nửa giây rồi kéo. Nếu kéo ngay sau khi nhấn, Android Auto sẽ bỏ qua thao tác kéo; nếu đợi lâu hơn khoảng một giây rưỡi, hoặc không nhấn trước, thao tác kéo sẽ bắt đầu từ giữa màn hình. Lần nhấn này là một lần nhấn thật trên điện thoại, nên nếu thứ bạn muốn kéo phản ứng khi được nhấn thì nó cũng sẽ phản ứng; khi đó hãy dùng [Chèn chạm thật](#root_touch_injection) trong <span class="sp-mirror legacy">phản chiếu “ScreenOnAuto (Legacy)”</span>. Nhấn đúp trên màn hình xe sẽ đến điện thoại dưới dạng nhấn đúp.
 
 Với Shizuku hoặc root, bạn có thể dùng [Chèn chạm thật](#root_touch_injection) thay thế: thao tác chạm trên màn hình xe đến điện thoại như cử động ngón tay thật, nên cảm giác như đang dùng trực tiếp điện thoại. **Nhấn giữ**, **nhấn và kéo** (chẳng hạn di chuyển một biểu tượng trên màn hình chính) và **cử chỉ nhiều ngón**, những thứ dịch vụ hỗ trợ tiếp cận không làm được, cũng hoạt động — nhưng chỉ trong <span class="sp-mirror legacy">phản chiếu “ScreenOnAuto (Legacy)”</span>.
 

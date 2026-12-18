@@ -112,7 +112,9 @@ Hanya ditampilkan di **Android 16 dan yang lebih baru**. Saat ponsel dalam mode 
 
 #### Penerusan Sentuhan {#accessibility_access}
 
-Meneruskan ketukan, usapan, dan cubitan di layar mobil ke ponsel, melalui layanan aksesibilitas Android. Kedua pencerminan mendukung gestur yang sama di sini: ketuk, gulir (mengusap daftar), usap cepat, dan cubit untuk zoom.
+Meneruskan ketukan, usapan, dan cubitan di layar mobil ke ponsel, melalui layanan aksesibilitas Android. Kedua pencerminan mendukung ketuk, gulir (mengusap daftar), usap cepat, dan cubit untuk zoom.
+
+Di <span class="sp-mirror nav">pencerminan “ScreenOnAuto”</span>, seretan dimulai **dari tempat terakhir Anda mengetuk**, karena Android Auto hanya memberi tahu aplikasi seberapa jauh seretan bergerak, bukan dari mana seretan dimulai: ketuk titiknya, tunggu sekitar setengah detik, lalu seret. Jika Anda menyeret tepat setelah mengetuk, Android Auto membuang seretan itu; jika menunggu lebih dari sekitar satu setengah detik, atau tidak mengetuk dulu, seretan dimulai dari tengah layar. Ketukan ini adalah ketukan nyata di ponsel, jadi jika yang ingin Anda seret bereaksi terhadap ketukan, ia juga akan bereaksi terhadap ketukan ini; untuk itu, gunakan [Injeksi sentuh nyata](#root_touch_injection) di <span class="sp-mirror legacy">pencerminan “ScreenOnAuto (Legacy)”</span>. Ketuk dua kali di layar mobil sampai ke ponsel sebagai ketuk dua kali.
 
 Dengan Shizuku atau root, Anda bisa memakai [Injeksi sentuh nyata](#root_touch_injection) sebagai gantinya: sentuhan di layar mobil sampai ke ponsel sebagai gerakan jari nyata, jadi terasa seperti memakai ponsel secara langsung. **Tekan lama**, **tekan dan seret** (misalnya memindahkan ikon di layar utama), dan **gestur multi-jari**, yang tidak bisa dilakukan layanan aksesibilitas, juga berfungsi — tetapi hanya di <span class="sp-mirror legacy">pencerminan “ScreenOnAuto (Legacy)”</span>.
 
