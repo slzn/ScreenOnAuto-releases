@@ -209,6 +209,24 @@ Cuando la imagen va por delante del sonido (por ejemplo, en una unidad principal
 - Retener fotogramas usa memoria y GPU adicionales. Si el audio y el vídeo se desfasan porque el teléfono o la unidad principal ya van justos de recursos, puede empeorar las cosas.
 - Los toques siguen actuando sobre la pantalla del teléfono tal como está **ahora**, no sobre la imagen retrasada.
 
+#### Recortar la duplicación {#mirror_crop}
+
+Recorta los bordes de la imagen del teléfono, como la barra de estado o la de navegación, y amplía el resto de forma uniforme para ajustarlo a la pantalla del coche. Necesita [Duplicación dibujada por la app](#self_draw); los cambios se aplican al instante, también durante la duplicación.
+
+- Arrastra el marco en la vista previa (un borde, una esquina o el centro para moverlo entero) o indica cada borde en píxeles debajo. **Elegir una captura** muestra exactamente lo que se recorta.
+- Horizontal y vertical tienen sus propios valores. También cada forma de pantalla ajustada mientras [Ajustar la pantalla del teléfono a la del coche](#root_display_override) está activado.
+- Lo que queda conserva sus proporciones, así que siguen quedando franjas negras si no coinciden con las de la pantalla del coche.
+- Lo recortado no se puede tocar desde el coche.
+
+#### Duplicación en el cuadro de instrumentos {#cluster_page}
+
+Muestra el teléfono también en el cuadro de instrumentos (la pantalla detrás del volante), además de en la pantalla principal. El coche tiene que ofrecer a Android Auto una pantalla en el cuadro. Necesita [Duplicación dibujada por la app](#self_draw).
+
+- El cuadro muestra el teléfono después de abrir la <span class="sp-mirror nav">duplicación «ScreenOnAuto»</span> en el coche. Sigue ahí aunque otra app ocupe la pantalla principal.
+- Si abres Google Maps en Android Auto, pasa a ocupar el cuadro. Vuelve a abrir la <span class="sp-mirror nav">duplicación «ScreenOnAuto»</span> para recuperarlo.
+- Toca el texto para definir un recorte solo para el cuadro, separado de [Recortar la duplicación](#mirror_crop); el interruptor tras el separador activa o desactiva la duplicación en el cuadro.
+- Para saber si tu coche lo permite: si Google Maps en Android Auto muestra un mapa completo en el cuadro, lo permite. Si solo ves flechas de giro, no.
+
 #### Tamaño fijo de la duplicación {#nav_fixed_size}
 
 Solo en la <span class="sp-mirror nav">duplicación «ScreenOnAuto»</span>. La duplicación mantiene su tamaño cuando el coche pasa a pantalla dividida, así que no se deforma, aunque parte de ella puede quedar recortada. Lo mejor es configurarlo antes de conectar.

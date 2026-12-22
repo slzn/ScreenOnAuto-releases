@@ -209,6 +209,24 @@ Jika gambar mendahului suara (misalnya pada head unit Android yang memutar Andro
 - Menahan frame memakai memori dan GPU tambahan. Jika audio dan video tidak sinkron karena ponsel atau head unit sudah kewalahan, hal ini bisa memperburuknya.
 - Ketukan tetap berlaku pada layar ponsel **saat ini**, bukan pada gambar yang ditunda.
 
+#### Pangkas pencerminan {#mirror_crop}
+
+Memotong tepi gambar ponsel, seperti bilah status atau bilah navigasi, lalu memperbesar sisanya secara merata agar pas di layar mobil. Memerlukan [Pencerminan digambar aplikasi](#self_draw); perubahan langsung berlaku, juga saat pencerminan berjalan.
+
+- Seret bingkai di pratinjau (satu tepi, satu sudut, atau bagian tengah untuk memindahkan semuanya), atau atur tiap tepi dalam piksel di bawahnya. **Pilih screenshot** menunjukkan persis bagian yang terpotong.
+- Lanskap dan potret punya nilai sendiri. Begitu juga setiap bentuk layar yang disamakan selama [Samakan layar ponsel dengan mobil](#root_display_override) aktif.
+- Bagian yang tersisa mempertahankan proporsinya, jadi bilah hitam tetap ada jika proporsinya berbeda dari layar mobil.
+- Bagian yang terpotong tidak bisa diketuk dari mobil.
+
+#### Pencerminan di panel instrumen {#cluster_page}
+
+Menampilkan ponsel di panel instrumen (layar di belakang setir) selain di layar utama. Mobil harus menyediakan layar panel instrumen untuk Android Auto. Memerlukan [Pencerminan digambar aplikasi](#self_draw).
+
+- Panel instrumen menampilkan ponsel setelah <span class="sp-mirror nav">pencerminan “ScreenOnAuto”</span> dibuka di mobil. Tampilannya tetap ada meskipun aplikasi lain memenuhi layar utama.
+- Jika Anda membuka Google Maps di Android Auto, panel instrumen akan dipakai olehnya. Buka lagi <span class="sp-mirror nav">pencerminan “ScreenOnAuto”</span> untuk mengambilnya kembali.
+- Ketuk teksnya untuk mengatur pangkasan khusus panel instrumen, terpisah dari [Pangkas pencerminan](#mirror_crop); sakelar setelah garis pemisah mengaktifkan atau menonaktifkan pencerminan di panel instrumen.
+- Untuk memeriksa mobil Anda: jika Google Maps di Android Auto menampilkan peta penuh di panel instrumen, mobil Anda mendukungnya. Jika hanya terlihat panah belokan, tidak.
+
 #### Ukuran pencerminan tetap {#nav_fixed_size}
 
 Hanya untuk <span class="sp-mirror nav">pencerminan “ScreenOnAuto”</span>. Pencerminan mempertahankan ukurannya saat mobil beralih ke tampilan terpisah, sehingga tidak terdistorsi — tetapi sebagian mungkin terpotong. Sebaiknya diatur sebelum terhubung.

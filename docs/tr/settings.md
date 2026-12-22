@@ -209,6 +209,24 @@ Görüntü sesin önüne geçtiğinde (örneğin Android Auto'yu bir alıcı uyg
 - Kareleri bekletmek ek bellek ve GPU işi gerektirir. Ses ve görüntü, telefon veya multimedya ünitesi zaten zorlandığı için kayıyorsa durumu daha da kötüleştirebilir.
 - Dokunuşlar yine gecikmeli görüntüye değil, telefon ekranının **şu anki** hâline etki eder.
 
+#### Yansıtmayı kırp {#mirror_crop}
+
+Telefon görüntüsünün durum çubuğu veya gezinme çubuğu gibi kenarlarını keser ve kalanını araç ekranına sığacak şekilde orantılı olarak büyütür. [Uygulamanın çizdiği yansıtma](#self_draw) gerekir; değişiklik yansıtma sırasında da hemen uygulanır.
+
+- Önizlemedeki çerçeveyi sürükleyin (kenarından, köşesinden veya tamamını taşımak için ortasından) ya da altında her kenarı piksel olarak ayarlayın. **Ekran görüntüsü seç**, tam olarak neyin kesildiğini gösterir.
+- Yatay ve dikey için ayrı değerler vardır. [Telefon ekranını araca uydur](#root_display_override) açıkken uyarlanan her ekran şeklinin de kendi değerleri olur.
+- Kalan kısım oranlarını korur; bu oranlar araç ekranınınkinden farklıysa siyah şeritler kalır.
+- Kesilen kısma araçtan dokunulamaz.
+
+#### Gösterge paneline yansıtma {#cluster_page}
+
+Telefonu ana ekranın yanı sıra gösterge panelinde de (direksiyonun arkasındaki ekran) gösterir. Aracın Android Auto'ya bir gösterge paneli ekranı sunması gerekir. [Uygulamanın çizdiği yansıtma](#self_draw) gerekir.
+
+- Gösterge paneli, araçta <span class="sp-mirror nav">“ScreenOnAuto” yansıtması</span> açıldıktan sonra telefonu gösterir. Ana ekranı başka bir uygulama kaplasa bile orada kalır.
+- Android Auto'da Google Haritalar'ı açarsanız gösterge panelini o kullanır. Geri almak için <span class="sp-mirror nav">“ScreenOnAuto” yansıtması</span> ekranını yeniden açın.
+- Yalnızca gösterge paneli için, [Yansıtmayı kırp](#mirror_crop) ayarından ayrı bir kırpma belirlemek üzere metne dokunun; ayırıcının ötesindeki anahtar gösterge paneline yansıtmayı açar veya kapatır.
+- Aracınızı kontrol etmek için: Android Auto'daki Google Haritalar gösterge panelinde tam harita gösteriyorsa araç bunu destekler. Yalnızca dönüş okları görüyorsanız desteklemez.
+
 #### Sabit yansıtma boyutu {#nav_fixed_size}
 
 Yalnızca <span class="sp-mirror nav">“ScreenOnAuto” yansıtması</span>. Araç bölünmüş görünüme geçtiğinde yansıtma boyutunu korur, bu yüzden bozulmaz — ancak bir kısmı kesilebilir. En iyisi bağlanmadan önce ayarlamaktır.

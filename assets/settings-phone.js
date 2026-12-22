@@ -1,4 +1,4 @@
-/* The settings manual's phone: a replica of the app's four settings screens (v1.11.0 layout).
+/* The settings manual's phone: a replica of the app's four settings screens (v1.12.0 layout).
    Tapping a row scrolls to its section in the manual; switches toggle, but only on this page.
 
    Every word on the phone comes from the app's own string resources: str(name) / fmt(name,
@@ -41,7 +41,7 @@
       map_action_force_landscape: true, map_action_auto_dim: false, map_action_night_dim: false,
       map_action_back: false, map_action_home: false, map_action_recents: false,
       legacy_buttons_left: false, legacy_buttons_dodge_nav: false,
-      force_landscape: false, force_landscape_reverse: false, self_draw: false, nav_fixed_size: false, nav_ignore_strip: true,
+      force_landscape: false, force_landscape_reverse: false, self_draw: false, cluster_mirror: false, nav_fixed_size: false, nav_ignore_strip: true,
       vd_width_gap: false, vd_height_gap: false, night_dim: false, silent_car_start: false, full_screen_share_only: false,
       root_screen_off: false, root_touch_injection: false, root_virtual_touch: false, root_follow_car_night: false,
       root_car_night_from_aa: false, root_display_override: false,
@@ -120,8 +120,10 @@
         { doc: "force_orientation_mode", title: str("pref_force_orientation_mode_title"), value: str("orientation_mode_landscape") },
         { key: "force_landscape_reverse", title: str("pref_force_landscape_reverse_title"), sum: str("pref_force_landscape_reverse_summary") },
         { type: "cat", doc: "category_display_adjust", title: str("pref_advanced_display_category") },
-        { key: "self_draw", title: str("pref_self_draw_title"), sum: str("pref_self_draw_summary"), tags: ["exp"] },
+        { key: "self_draw", title: str("pref_self_draw_title"), sum: str("pref_self_draw_summary") },
         { doc: "video_delay", title: str("pref_video_delay_title"), sum: str("pref_video_delay_summary"), value: str("value_off"), off: !on("self_draw") },
+        { doc: "mirror_crop", title: str("pref_mirror_crop_title"), sum: str("pref_mirror_crop_summary"), chev: true, off: !on("self_draw") },
+        { key: "cluster_mirror", doc: "cluster_page", split: true, title: str("pref_cluster_mirror_title"), sum: str("pref_cluster_mirror_summary"), off: !on("self_draw") },
         { key: "nav_fixed_size", title: str("pref_nav_fixed_size_title"), sum: str("pref_nav_fixed_size_summary"), tags: ["nav"] },
         { key: "nav_ignore_strip", title: str("pref_nav_ignore_strip_title"), sum: str("pref_nav_ignore_strip_summary"), tags: ["nav"], off: on("nav_fixed_size") },
         { key: "vd_width_gap", doc: "vd_gap", split: true, title: str("pref_vd_width_gap_switch_title"), sum: str("pref_vd_width_gap_switch_summary") },

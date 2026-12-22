@@ -209,6 +209,24 @@ Khi hình chạy trước tiếng (ví dụ trên đầu xe Android phát Androi
 - Việc giữ lại khung hình tốn thêm bộ nhớ và GPU. Nếu âm thanh và hình ảnh lệch nhau vì điện thoại hoặc đầu xe vốn đã quá tải, nó có thể khiến tình trạng tệ hơn.
 - Thao tác chạm vẫn tác động lên màn hình điện thoại **hiện tại**, không phải lên hình bị trễ.
 
+#### Cắt hình phản chiếu {#mirror_crop}
+
+Cắt bỏ các cạnh của hình điện thoại, như thanh trạng thái hoặc thanh điều hướng, rồi phóng to đều phần còn lại cho vừa màn hình xe. Cần [Tự vẽ hình phản chiếu](#self_draw); thay đổi có hiệu lực ngay, kể cả khi đang phản chiếu.
+
+- Kéo khung trên bản xem trước (một cạnh, một góc, hoặc phần giữa để di chuyển cả khung), hoặc đặt từng cạnh theo pixel ở bên dưới. **Chọn ảnh chụp màn hình** cho thấy chính xác phần bị cắt.
+- Ngang và dọc có giá trị riêng. Mỗi hình dạng màn hình đã khớp cũng vậy khi [Khớp màn hình điện thoại với xe](#root_display_override) đang bật.
+- Phần còn lại giữ nguyên tỷ lệ, nên vẫn còn dải đen nếu tỷ lệ đó khác với màn hình xe.
+- Không thể chạm từ xe vào phần đã bị cắt.
+
+#### Phản chiếu lên cụm đồng hồ {#cluster_page}
+
+Hiển thị điện thoại trên cụm đồng hồ (màn hình phía sau vô lăng) cùng với màn hình chính. Xe phải cung cấp cho Android Auto một màn hình trên cụm đồng hồ. Cần [Tự vẽ hình phản chiếu](#self_draw).
+
+- Cụm đồng hồ hiển thị điện thoại sau khi mở <span class="sp-mirror nav">phản chiếu “ScreenOnAuto”</span> trên xe. Hình vẫn ở đó ngay cả khi ứng dụng khác chiếm màn hình chính.
+- Nếu bạn mở Google Maps trong Android Auto, ứng dụng này sẽ dùng cụm đồng hồ. Mở lại <span class="sp-mirror nav">phản chiếu “ScreenOnAuto”</span> để lấy lại.
+- Nhấn vào phần chữ để đặt phần cắt riêng cho cụm đồng hồ, tách biệt với [Cắt hình phản chiếu](#mirror_crop); công tắc sau vạch ngăn dùng để bật hoặc tắt phản chiếu lên cụm đồng hồ.
+- Để kiểm tra xe của bạn: nếu Google Maps trong Android Auto hiển thị bản đồ đầy đủ trên cụm đồng hồ thì xe có hỗ trợ. Nếu chỉ thấy mũi tên rẽ thì không.
+
 #### Cố định kích thước phản chiếu {#nav_fixed_size}
 
 Chỉ dành cho <span class="sp-mirror nav">phản chiếu “ScreenOnAuto”</span>. Hình phản chiếu giữ nguyên kích thước khi xe chuyển sang chia đôi màn hình, nên không bị méo — nhưng một phần có thể bị cắt mất. Tốt nhất nên đặt trước khi kết nối.

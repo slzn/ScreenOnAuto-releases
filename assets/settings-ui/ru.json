@@ -43,6 +43,8 @@
   "pref_auto_start_title": "Автозапуск дублирования",
   "pref_car_start_category": "Запуск с экрана автомобиля",
   "pref_category_permissions": "Разрешения",
+  "pref_cluster_mirror_summary": "Показывает экран телефона и на приборной панели",
+  "pref_cluster_mirror_title": "Дублирование на приборной панели",
   "pref_control_buttons_category": "Функциональные кнопки",
   "pref_control_buttons_category_summary": "Показываются на экране Android Auto; включить можно не более 4",
   "pref_force_landscape_reverse_summary": "Повернуть телефон в другую сторону",
@@ -76,6 +78,8 @@
   "pref_mapstrip_night_dim_title": "Кнопка ночного затемнения",
   "pref_mapstrip_recents_summary": "Кнопка, работающая как кнопка недавних приложений телефона",
   "pref_mapstrip_recents_title": "Кнопка недавних приложений",
+  "pref_mirror_crop_summary": "Обрезает края изображения с телефона и увеличивает остальное",
+  "pref_mirror_crop_title": "Обрезка изображения",
   "pref_nav_fixed_size_summary": "Сохраняет размер дублирования при разделённом экране, без искажений",
   "pref_nav_fixed_size_title": "Фиксированный размер дублирования",
   "pref_nav_ignore_strip_summary": "Не двигает изображение, когда появляются кнопки машины",
@@ -159,7 +163,7 @@
   "value_off": "Выкл."
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

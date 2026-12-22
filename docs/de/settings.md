@@ -209,6 +209,24 @@ Wenn das Bild dem Ton vorauseilt (etwa bei einer Android-Headunit, die Android A
 - Das Zurückhalten von Bildern kostet zusätzlich Speicher und GPU-Leistung. Laufen Ton und Bild auseinander, weil Telefon oder Headunit ohnehin an ihre Grenzen kommen, kann es das verschlimmern.
 - Berührungen wirken weiterhin auf den Telefonbildschirm, wie er **jetzt** ist, nicht auf das verzögerte Bild.
 
+#### Spiegelung zuschneiden {#mirror_crop}
+
+Schneidet die Ränder des Telefonbilds ab, etwa die Status- oder Navigationsleiste, und vergrößert den Rest gleichmäßig passend zum Autobildschirm. Benötigt [Selbstgezeichnete Spiegelung](#self_draw); eine Änderung gilt sofort, auch während der Spiegelung.
+
+- Ziehe den Rahmen in der Vorschau (an einer Kante, einer Ecke oder in der Mitte, um ihn ganz zu verschieben) oder stelle darunter jede Kante in Pixeln ein. **Screenshot auswählen** zeigt genau, was abgeschnitten wird.
+- Quer- und Hochformat haben eigene Werte. Ebenso jede angepasste Bildschirmform, solange [Telefonbildschirm an das Auto anpassen](#root_display_override) eingeschaltet ist.
+- Der Rest behält sein Seitenverhältnis. Weicht es von dem des Autobildschirms ab, bleiben schwarze Balken.
+- Was abgeschnitten ist, lässt sich vom Auto aus nicht antippen.
+
+#### Spiegelung im Kombiinstrument {#cluster_page}
+
+Zeigt das Telefon zusätzlich zum Hauptbildschirm auf dem Kombiinstrument (dem Display hinter dem Lenkrad). Das Auto muss Android Auto dort eine Anzeige bereitstellen. Benötigt [Selbstgezeichnete Spiegelung](#self_draw).
+
+- Das Kombiinstrument zeigt das Telefon, sobald die <span class="sp-mirror nav">Spiegelung „ScreenOnAuto“</span> im Auto geöffnet wurde. Es bleibt dort, auch wenn eine andere App den Hauptbildschirm füllt.
+- Öffnest du Google Maps in Android Auto, übernimmt es das Kombiinstrument. Öffne die <span class="sp-mirror nav">Spiegelung „ScreenOnAuto“</span> erneut, um es zurückzuholen.
+- Tippe auf den Text, um einen eigenen Zuschnitt nur für das Kombiinstrument festzulegen, getrennt von [Spiegelung zuschneiden](#mirror_crop); der Schalter hinter der Trennlinie schaltet die Spiegelung im Kombiinstrument ein oder aus.
+- So prüfst du dein Auto: Zeigt Google Maps in Android Auto eine vollständige Karte auf dem Kombiinstrument, wird es unterstützt. Siehst du nur Abbiegepfeile, nicht.
+
 #### Feste Spiegelungsgröße {#nav_fixed_size}
 
 Nur <span class="sp-mirror nav">Spiegelung „ScreenOnAuto“</span>. Die Spiegelung behält ihre Größe, wenn das Auto in die geteilte Ansicht wechselt, und verzerrt daher nicht – ein Teil davon kann aber abgeschnitten werden. Am besten vor dem Verbinden einstellen.

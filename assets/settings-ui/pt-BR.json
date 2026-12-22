@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Início automático",
   "pref_car_start_category": "Início pelo carro",
   "pref_category_permissions": "Permissões",
+  "pref_cluster_mirror_summary": "Mostra o telefone também no painel de instrumentos",
+  "pref_cluster_mirror_title": "Espelhamento no painel de instrumentos",
   "pref_control_buttons_category": "Botões de função",
   "pref_control_buttons_category_summary": "Aparecem na tela do Android Auto; até 4 podem ser ativados",
   "pref_force_landscape_reverse_summary": "Virar o telefone para o outro lado",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Botão Escurecimento noturno",
   "pref_mapstrip_recents_summary": "Botão que funciona como o botão de apps recentes do telefone",
   "pref_mapstrip_recents_title": "Botão Apps recentes",
+  "pref_mirror_crop_summary": "Corta as bordas da imagem do telefone e amplia o restante",
+  "pref_mirror_crop_title": "Cortar o espelhamento",
   "pref_nav_fixed_size_summary": "Mantém o tamanho do espelhamento na tela dividida, sem distorcer",
   "pref_nav_fixed_size_title": "Tamanho fixo do espelhamento",
   "pref_nav_ignore_strip_summary": "Mantém o espelhamento parado quando os botões do carro aparecem",
@@ -157,7 +161,7 @@
   "value_off": "Desativado"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

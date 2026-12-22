@@ -40,6 +40,8 @@
   "pref_auto_start_title": "自動開始鏡像",
   "pref_car_start_category": "從車機啟動",
   "pref_category_permissions": "權限",
+  "pref_cluster_mirror_summary": "在儀表板多顯示一份手機畫面",
+  "pref_cluster_mirror_title": "儀表板鏡像",
   "pref_control_buttons_category": "功能按鈕",
   "pref_control_buttons_category_summary": "顯示在 Android Auto 畫面上，最多可開啟 4 個",
   "pref_force_landscape_reverse_summary": "手機朝另一個方向擺放",
@@ -73,6 +75,8 @@
   "pref_mapstrip_night_dim_title": "夜間調暗按鈕",
   "pref_mapstrip_recents_summary": "等同手機「最近使用的應用程式」鍵的按鈕",
   "pref_mapstrip_recents_title": "最近使用的應用程式按鈕",
+  "pref_mirror_crop_summary": "切掉手機畫面的邊緣，其餘部分放大",
+  "pref_mirror_crop_title": "裁切鏡像畫面",
   "pref_nav_fixed_size_summary": "分割畫面時不調整鏡像尺寸，避免變形",
   "pref_nav_fixed_size_title": "固定鏡像尺寸",
   "pref_nav_ignore_strip_summary": "車機按鈕出現時保持鏡像不動",
@@ -156,7 +160,7 @@
   "value_off": "關閉"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

@@ -209,6 +209,24 @@ Quando a imagem está adiantada em relação ao som (por exemplo, numa central m
 - Segurar quadros usa memória e GPU extras. Se o áudio e o vídeo se desencontram porque o celular ou a central multimídia já estão no limite, isso pode piorar as coisas.
 - Os toques continuam agindo na tela do celular como ela está **agora**, não na imagem atrasada.
 
+#### Cortar o espelhamento {#mirror_crop}
+
+Corta as bordas da imagem do celular, como a barra de status ou a barra de navegação, e amplia o restante por igual para caber na tela do carro. Precisa de [Espelhamento desenhado pelo app](#self_draw); uma mudança vale na hora, mesmo durante o espelhamento.
+
+- Arraste a moldura na prévia (uma borda, um canto ou o meio, para mover tudo) ou defina cada borda em pixels logo abaixo. **Escolher uma captura** mostra exatamente o que é cortado.
+- Paisagem e retrato têm valores próprios. Cada formato de tela ajustado também, enquanto [Ajustar a tela do telefone à do carro](#root_display_override) estiver ativado.
+- O que sobra mantém as proporções, então ainda há barras pretas quando elas são diferentes das da tela do carro.
+- O que foi cortado não pode ser tocado pelo carro.
+
+#### Espelhamento no painel de instrumentos {#cluster_page}
+
+Mostra o celular também no painel de instrumentos (a tela atrás do volante), além da tela principal. O carro precisa oferecer ao Android Auto uma tela no painel. Precisa de [Espelhamento desenhado pelo app](#self_draw).
+
+- O painel mostra o celular depois que o <span class="sp-mirror nav">espelhamento “ScreenOnAuto”</span> é aberto no carro. Ele continua lá mesmo quando outro app ocupa a tela principal.
+- Se você abrir o Google Maps no Android Auto, ele assume o painel. Abra de novo o <span class="sp-mirror nav">espelhamento “ScreenOnAuto”</span> para recuperá-lo.
+- Toque no texto para definir um corte só para o painel, separado de [Cortar o espelhamento](#mirror_crop); a chave depois do divisor liga ou desliga o espelhamento no painel.
+- Para saber se o seu carro permite: se o Google Maps no Android Auto mostra um mapa completo no painel, ele permite. Se só aparecem setas de direção, não.
+
 #### Tamanho fixo do espelhamento {#nav_fixed_size}
 
 Só no <span class="sp-mirror nav">espelhamento “ScreenOnAuto”</span>. O espelhamento mantém o tamanho quando o carro muda para a tela dividida, então não distorce — mas parte dele pode ficar cortada. O ideal é definir antes de conectar.

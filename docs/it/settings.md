@@ -209,6 +209,24 @@ Quando l'immagine è in anticipo sul suono (per esempio su un autoradio Android 
 - Trattenere i fotogrammi richiede memoria e GPU in più. Se audio e video si sfasano perché il telefono o l'autoradio sono già al limite, può peggiorare la situazione.
 - I tocchi agiscono sempre sullo schermo del telefono così com'è **adesso**, non sull'immagine ritardata.
 
+#### Ritagliare il mirroring {#mirror_crop}
+
+Taglia i bordi dell'immagine del telefono, come la barra di stato o quella di navigazione, e ingrandisce il resto in modo uniforme per adattarlo allo schermo dell'auto. Richiede [Immagine del mirroring disegnata dall'app](#self_draw); una modifica ha effetto subito, anche durante il mirroring.
+
+- Trascina la cornice sull'anteprima (un bordo, un angolo o il centro per spostarla tutta) oppure imposta ogni bordo in pixel qui sotto. **Scegli uno screenshot** mostra esattamente cosa viene tagliato.
+- Orizzontale e verticale hanno valori propri. Lo stesso vale per ogni forma dello schermo adattata mentre [Adattare lo schermo del telefono a quello dell'auto](#root_display_override) è attivo.
+- Ciò che resta mantiene le proporzioni, quindi rimangono bande nere se sono diverse da quelle dello schermo dell'auto.
+- Ciò che è tagliato non si può toccare dall'auto.
+
+#### Mirroring sul quadro strumenti {#cluster_page}
+
+Mostra il telefono anche sul quadro strumenti (lo schermo dietro il volante), oltre che sullo schermo principale. L'auto deve offrire ad Android Auto uno schermo sul quadro. Richiede [Immagine del mirroring disegnata dall'app](#self_draw).
+
+- Il quadro mostra il telefono dopo aver aperto il <span class="sp-mirror nav">mirroring «ScreenOnAuto»</span> in auto. Resta lì anche quando un'altra app occupa lo schermo principale.
+- Se apri Google Maps in Android Auto, sarà lui a occupare il quadro. Riapri il <span class="sp-mirror nav">mirroring «ScreenOnAuto»</span> per riaverlo.
+- Tocca il testo per impostare un ritaglio solo per il quadro, separato da [Ritagliare il mirroring](#mirror_crop); l'interruttore oltre il separatore attiva o disattiva il mirroring sul quadro.
+- Per verificare la tua auto: se Google Maps in Android Auto mostra una mappa completa sul quadro, è supportato. Se vedi solo frecce di svolta, no.
+
 #### Dimensione fissa del mirroring {#nav_fixed_size}
 
 Solo per il <span class="sp-mirror nav">mirroring «ScreenOnAuto»</span>. Il mirroring mantiene le sue dimensioni quando l'auto passa allo schermo diviso, quindi non si deforma — ma una parte può risultare tagliata. Meglio impostarla prima di collegarsi.

@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Démarrage automatique",
   "pref_car_start_category": "Démarrage depuis la voiture",
   "pref_category_permissions": "Autorisations",
+  "pref_cluster_mirror_summary": "Affiche aussi le téléphone sur le combiné d'instruments",
+  "pref_cluster_mirror_title": "Duplication sur le combiné d'instruments",
   "pref_control_buttons_category": "Boutons de fonction",
   "pref_control_buttons_category_summary": "Affichés sur l'écran Android Auto ; 4 au maximum peuvent être activés",
   "pref_force_landscape_reverse_summary": "Tourner le téléphone dans l'autre sens",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Bouton Atténuation de nuit",
   "pref_mapstrip_recents_summary": "Bouton qui fait office de bouton Applis récentes du téléphone",
   "pref_mapstrip_recents_title": "Bouton Applis récentes",
+  "pref_mirror_crop_summary": "Coupe les bords de l'image du téléphone et agrandit le reste",
+  "pref_mirror_crop_title": "Rogner la duplication",
   "pref_nav_fixed_size_summary": "Garde la taille de la duplication en écran partagé pour éviter la déformation",
   "pref_nav_fixed_size_title": "Taille fixe de la duplication",
   "pref_nav_ignore_strip_summary": "Garde la duplication immobile quand les boutons de la voiture apparaissent",
@@ -157,7 +161,7 @@
   "value_off": "Désactivé"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

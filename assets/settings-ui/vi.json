@@ -40,6 +40,8 @@
   "pref_auto_start_title": "Tự động bắt đầu phản chiếu",
   "pref_car_start_category": "Khởi động từ xe",
   "pref_category_permissions": "Quyền",
+  "pref_cluster_mirror_summary": "Hiển thị điện thoại cả trên cụm đồng hồ",
+  "pref_cluster_mirror_title": "Phản chiếu lên cụm đồng hồ",
   "pref_control_buttons_category": "Nút chức năng",
   "pref_control_buttons_category_summary": "Hiển thị trên màn hình Android Auto; bật được tối đa 4 nút",
   "pref_force_landscape_reverse_summary": "Xoay điện thoại theo hướng ngược lại",
@@ -73,6 +75,8 @@
   "pref_mapstrip_night_dim_title": "Nút Làm tối ban đêm",
   "pref_mapstrip_recents_summary": "Nút có tác dụng như nút Ứng dụng gần đây của điện thoại",
   "pref_mapstrip_recents_title": "Nút Ứng dụng gần đây",
+  "pref_mirror_crop_summary": "Cắt bỏ các cạnh của hình điện thoại và phóng to phần còn lại",
+  "pref_mirror_crop_title": "Cắt hình phản chiếu",
   "pref_nav_fixed_size_summary": "Giữ nguyên kích thước phản chiếu khi chia đôi màn hình để không bị méo",
   "pref_nav_fixed_size_title": "Cố định kích thước phản chiếu",
   "pref_nav_ignore_strip_summary": "Giữ yên phản chiếu khi các nút trên xe xuất hiện",
@@ -156,7 +160,7 @@
   "value_off": "Tắt"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

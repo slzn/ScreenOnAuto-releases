@@ -40,6 +40,8 @@
   "pref_auto_start_title": "Mulai pencerminan otomatis",
   "pref_car_start_category": "Memulai dari mobil",
   "pref_category_permissions": "Izin",
+  "pref_cluster_mirror_summary": "Menampilkan ponsel juga di panel instrumen",
+  "pref_cluster_mirror_title": "Pencerminan di panel instrumen",
   "pref_control_buttons_category": "Tombol fungsi",
   "pref_control_buttons_category_summary": "Ditampilkan di layar Android Auto; maksimal 4 dapat diaktifkan",
   "pref_force_landscape_reverse_summary": "Putar ponsel ke arah sebaliknya",
@@ -73,6 +75,8 @@
   "pref_mapstrip_night_dim_title": "Tombol Peredupan malam",
   "pref_mapstrip_recents_summary": "Tombol yang berfungsi sebagai tombol Aplikasi terbaru ponsel",
   "pref_mapstrip_recents_title": "Tombol Aplikasi terbaru",
+  "pref_mirror_crop_summary": "Memotong tepi gambar ponsel dan memperbesar sisanya",
+  "pref_mirror_crop_title": "Pangkas pencerminan",
   "pref_nav_fixed_size_summary": "Menjaga ukuran pencerminan di layar terpisah agar tidak terdistorsi",
   "pref_nav_fixed_size_title": "Ukuran pencerminan tetap",
   "pref_nav_ignore_strip_summary": "Menjaga pencerminan diam saat tombol mobil muncul",
@@ -156,7 +160,7 @@
   "value_off": "Mati"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

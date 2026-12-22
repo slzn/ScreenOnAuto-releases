@@ -45,6 +45,8 @@
   "pref_auto_start_title": "بدء النسخ المطابق تلقائيًا",
   "pref_car_start_category": "البدء من السيارة",
   "pref_category_permissions": "الأذونات",
+  "pref_cluster_mirror_summary": "عرض شاشة الهاتف على لوحة العدادات أيضًا",
+  "pref_cluster_mirror_title": "النسخ المطابق على لوحة العدادات",
   "pref_control_buttons_category": "أزرار الوظائف",
   "pref_control_buttons_category_summary": "تظهر على شاشة Android Auto، ويمكن تفعيل 4 منها كحد أقصى",
   "pref_force_landscape_reverse_summary": "تدوير الهاتف في الاتجاه الآخر",
@@ -78,6 +80,8 @@
   "pref_mapstrip_night_dim_title": "زر التعتيم الليلي",
   "pref_mapstrip_recents_summary": "زر يعمل مثل زر التطبيقات الأخيرة في الهاتف",
   "pref_mapstrip_recents_title": "زر التطبيقات الأخيرة",
+  "pref_mirror_crop_summary": "يقص حواف صورة الهاتف ويكبّر الباقي",
+  "pref_mirror_crop_title": "اقتصاص النسخ المطابق",
   "pref_nav_fixed_size_summary": "يحافظ على حجم النسخ المطابق عند تقسيم الشاشة فلا يتشوه",
   "pref_nav_fixed_size_title": "حجم صورة ثابت",
   "pref_nav_ignore_strip_summary": "يُبقي النسخ المطابق ثابتًا عند ظهور أزرار السيارة",
@@ -161,7 +165,7 @@
   "value_off": "إيقاف"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

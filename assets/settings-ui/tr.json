@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Yansıtmayı otomatik başlat",
   "pref_car_start_category": "Araçtan başlatma",
   "pref_category_permissions": "İzinler",
+  "pref_cluster_mirror_summary": "Telefonu gösterge panelinde de gösterir",
+  "pref_cluster_mirror_title": "Gösterge paneline yansıtma",
   "pref_control_buttons_category": "İşlev düğmeleri",
   "pref_control_buttons_category_summary": "Android Auto ekranında gösterilir; en fazla 4 tanesi açılabilir",
   "pref_force_landscape_reverse_summary": "Telefonu ters yöne çevir",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Gece karartması düğmesi",
   "pref_mapstrip_recents_summary": "Telefonun Son uygulamalar düğmesi gibi çalışan düğme",
   "pref_mapstrip_recents_title": "Son uygulamalar düğmesi",
+  "pref_mirror_crop_summary": "Telefon görüntüsünün kenarlarını keser, kalanını büyütür",
+  "pref_mirror_crop_title": "Yansıtmayı kırp",
   "pref_nav_fixed_size_summary": "Bölünmüş ekranda yansıtma boyutunu korur, bozulma olmaz",
   "pref_nav_fixed_size_title": "Sabit yansıtma boyutu",
   "pref_nav_ignore_strip_summary": "Araç düğmeleri göründüğünde yansıtmayı yerinde tutar",
@@ -157,7 +161,7 @@
   "value_off": "Kapalı"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

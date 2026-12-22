@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Automatisch starten",
   "pref_car_start_category": "Start vom Auto aus",
   "pref_category_permissions": "Berechtigungen",
+  "pref_cluster_mirror_summary": "Zeigt das Telefon zusätzlich im Kombiinstrument",
+  "pref_cluster_mirror_title": "Spiegelung im Kombiinstrument",
   "pref_control_buttons_category": "Funktionsschaltflächen",
   "pref_control_buttons_category_summary": "Werden auf dem Android-Auto-Bildschirm angezeigt; höchstens 4 lassen sich einschalten",
   "pref_force_landscape_reverse_summary": "Telefon andersherum drehen",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Nachtdimmen-Schaltfläche",
   "pref_mapstrip_recents_summary": "Schaltfläche, die wie die Letzte-Apps-Schaltfläche des Telefons wirkt",
   "pref_mapstrip_recents_title": "Letzte-Apps-Schaltfläche",
+  "pref_mirror_crop_summary": "Schneidet die Ränder des Telefonbilds ab und vergrößert den Rest",
+  "pref_mirror_crop_title": "Spiegelung zuschneiden",
   "pref_nav_fixed_size_summary": "Behält die Spiegelungsgröße in der geteilten Ansicht, damit nichts verzerrt",
   "pref_nav_fixed_size_title": "Feste Spiegelungsgröße",
   "pref_nav_ignore_strip_summary": "Hält die Spiegelung still, wenn die Schaltflächen im Auto erscheinen",
@@ -157,7 +161,7 @@
   "value_off": "Aus"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

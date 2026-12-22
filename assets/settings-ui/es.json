@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Inicio automático",
   "pref_car_start_category": "Inicio desde el coche",
   "pref_category_permissions": "Permisos",
+  "pref_cluster_mirror_summary": "Muestra el teléfono también en el cuadro de instrumentos",
+  "pref_cluster_mirror_title": "Duplicación en el cuadro de instrumentos",
   "pref_control_buttons_category": "Botones de función",
   "pref_control_buttons_category_summary": "Se muestran en la pantalla de Android Auto; se pueden activar hasta 4",
   "pref_force_landscape_reverse_summary": "Gira el teléfono al otro lado",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Botón Atenuación nocturna",
   "pref_mapstrip_recents_summary": "Botón que funciona como el botón de apps recientes del teléfono",
   "pref_mapstrip_recents_title": "Botón Apps recientes",
+  "pref_mirror_crop_summary": "Corta los bordes de la imagen del teléfono y amplía el resto",
+  "pref_mirror_crop_title": "Recortar la duplicación",
   "pref_nav_fixed_size_summary": "Mantiene el tamaño de la duplicación en pantalla dividida para que no se deforme",
   "pref_nav_fixed_size_title": "Tamaño fijo de la duplicación",
   "pref_nav_ignore_strip_summary": "Mantiene la duplicación quieta cuando aparecen los botones del coche",
@@ -157,7 +161,7 @@
   "value_off": "Desactivado"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

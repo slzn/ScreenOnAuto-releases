@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Auto Start Mirror",
   "pref_car_start_category": "Starting from the car",
   "pref_category_permissions": "Permissions",
+  "pref_cluster_mirror_summary": "Shows the phone on the instrument cluster as well",
+  "pref_cluster_mirror_title": "Instrument cluster mirror",
   "pref_control_buttons_category": "Control buttons",
   "pref_control_buttons_category_summary": "Shown on the Android Auto screen; up to 4 can be turned on",
   "pref_force_landscape_reverse_summary": "Turn the phone the other way round",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Night Dim button",
   "pref_mapstrip_recents_summary": "A button that works as the phone's Recent apps button",
   "pref_mapstrip_recents_title": "Recent apps button",
+  "pref_mirror_crop_summary": "Cuts off the edges of the phone's picture and enlarges the rest",
+  "pref_mirror_crop_title": "Crop the mirror",
   "pref_nav_fixed_size_summary": "Keeps the mirror's size in split view, so it doesn't distort",
   "pref_nav_fixed_size_title": "Fixed mirror size",
   "pref_nav_ignore_strip_summary": "Keeps the mirror still when the car's buttons appear",
@@ -157,7 +161,7 @@
   "value_off": "Off"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

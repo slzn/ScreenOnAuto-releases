@@ -41,6 +41,8 @@
   "pref_auto_start_title": "Avvio automatico",
   "pref_car_start_category": "Avvio dall'auto",
   "pref_category_permissions": "Autorizzazioni",
+  "pref_cluster_mirror_summary": "Mostra il telefono anche sul quadro strumenti",
+  "pref_cluster_mirror_title": "Mirroring sul quadro strumenti",
   "pref_control_buttons_category": "Pulsanti funzione",
   "pref_control_buttons_category_summary": "Compaiono nella schermata di Android Auto; se ne possono attivare al massimo 4",
   "pref_force_landscape_reverse_summary": "Girare il telefono dall'altro lato",
@@ -74,6 +76,8 @@
   "pref_mapstrip_night_dim_title": "Pulsante Oscuramento notturno",
   "pref_mapstrip_recents_summary": "Pulsante che funziona come il pulsante App recenti del telefono",
   "pref_mapstrip_recents_title": "Pulsante App recenti",
+  "pref_mirror_crop_summary": "Taglia i bordi dell'immagine del telefono e ingrandisce il resto",
+  "pref_mirror_crop_title": "Ritagliare il mirroring",
   "pref_nav_fixed_size_summary": "Mantiene le dimensioni del mirroring nello schermo diviso, senza deformarlo",
   "pref_nav_fixed_size_title": "Dimensione fissa del mirroring",
   "pref_nav_ignore_strip_summary": "Tiene fermo il mirroring quando compaiono i pulsanti dell'auto",
@@ -157,7 +161,7 @@
   "value_off": "Disattivato"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

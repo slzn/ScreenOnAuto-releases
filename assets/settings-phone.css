@@ -64,14 +64,14 @@
 .sp-t { flex: 1; min-width: 0; }
 .sp-ti { font-size: 16px; line-height: 1.35; }
 .sp-su { color: var(--muted); margin-top: 2px; }
-.sp-row.off .sp-t, .sp-row.off .sp-val, .sp-row.off .sp-ic { opacity: .4; }
+.sp-row.off .sp-t, .sp-row.off .sp-val, .sp-row.off .sp-ic, .sp-row.off .sp-chev { opacity: .4; }
 .sp-ic { flex: none; width: 24px; height: 24px; margin-inline-end: 2px; color: var(--muted); }
 .sp-ic svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .sp-val { flex: none; max-width: 45%; text-align: end; color: var(--muted); }
 .sp-val.num { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
 .sp-row.tv .sp-val { padding-top: 2px; }
 .sp-auto { margin-inline-end: 6px; font-family: Roboto, system-ui, sans-serif; font-size: 12px; }
-.sp-chev { flex: none; color: var(--muted); font-size: 18px; }
+.sp-chev { flex: none; color: var(--text); font-size: 24px; line-height: 1; }
 .sp-vdiv { flex: none; width: 1px; align-self: stretch; margin: -4px 0; background: var(--border); }
 .sp-chip { flex: none; font-size: 12px; font-weight: 500; padding: 2px 9px; border-radius: 999px; border: 1px solid currentColor; color: var(--amber); }
 .sp-tag { display: inline-block; vertical-align: 2px; margin-inline-start: 6px; padding: 0 6px; font-size: 11px; font-weight: 400; line-height: 16px;

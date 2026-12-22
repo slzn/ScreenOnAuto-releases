@@ -209,6 +209,24 @@ Quand l'image est en avance sur le son (par exemple sur un autoradio Android qui
 - Retenir les images consomme de la mémoire et du GPU en plus. Si l'audio et la vidéo se décalent parce que le téléphone ou l'autoradio est déjà à la peine, cela peut aggraver les choses.
 - Les appuis agissent toujours sur l'écran du téléphone tel qu'il est **maintenant**, pas sur l'image retardée.
 
+#### Rogner la duplication {#mirror_crop}
+
+Coupe les bords de l'image du téléphone, comme la barre d'état ou la barre de navigation, et agrandit le reste uniformément pour l'adapter à l'écran de la voiture. Nécessite [Duplication dessinée par l'application](#self_draw) ; une modification s'applique immédiatement, même pendant la duplication.
+
+- Faites glisser le cadre sur l'aperçu (un bord, un coin, ou le milieu pour le déplacer en entier), ou réglez chaque bord en pixels en dessous. **Choisir une capture** montre exactement ce qui est coupé.
+- Le paysage et le portrait ont chacun leurs valeurs. Chaque forme d'écran adaptée aussi, tant que [Adapter l'écran du téléphone à celui de la voiture](#root_display_override) est activé.
+- Ce qui reste garde ses proportions : des bandes noires subsistent si elles diffèrent de celles de l'écran de la voiture.
+- Ce qui est coupé ne peut pas être touché depuis la voiture.
+
+#### Duplication sur le combiné d'instruments {#cluster_page}
+
+Affiche le téléphone sur le combiné d'instruments (l'écran derrière le volant) en plus de l'écran principal. La voiture doit proposer à Android Auto un affichage sur le combiné. Nécessite [Duplication dessinée par l'application](#self_draw).
+
+- Le combiné affiche le téléphone une fois la <span class="sp-mirror nav">duplication « ScreenOnAuto »</span> ouverte dans la voiture. Il y reste même quand une autre app occupe l'écran principal.
+- Si vous ouvrez Google Maps dans Android Auto, il prend le combiné. Rouvrez la <span class="sp-mirror nav">duplication « ScreenOnAuto »</span> pour le récupérer.
+- Touchez le texte pour définir un rognage propre au combiné, distinct de [Rogner la duplication](#mirror_crop) ; l'interrupteur après le séparateur active ou désactive la duplication sur le combiné.
+- Pour vérifier votre voiture : si Google Maps dans Android Auto affiche une carte complète sur le combiné, elle le permet. Si vous ne voyez que des flèches de direction, non.
+
 #### Taille fixe de la duplication {#nav_fixed_size}
 
 <span class="sp-mirror nav">Duplication « ScreenOnAuto »</span> uniquement. La duplication garde sa taille quand la voiture passe en écran partagé, elle n'est donc pas déformée — mais une partie peut être coupée. À régler de préférence avant la connexion.

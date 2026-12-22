@@ -40,6 +40,8 @@
   "pref_auto_start_title": "자동 미러링 시작",
   "pref_car_start_category": "차량 화면에서 시작",
   "pref_category_permissions": "권한",
+  "pref_cluster_mirror_summary": "휴대폰 화면을 계기판에도 표시",
+  "pref_cluster_mirror_title": "계기판 미러링",
   "pref_control_buttons_category": "기능 버튼",
   "pref_control_buttons_category_summary": "Android Auto 화면에 표시됩니다(최대 4개까지 켤 수 있음)",
   "pref_force_landscape_reverse_summary": "휴대폰을 반대 방향으로 두기",
@@ -73,6 +75,8 @@
   "pref_mapstrip_night_dim_title": "야간 어둡게 버튼",
   "pref_mapstrip_recents_summary": "휴대전화의 최근 앱 버튼과 같은 역할을 하는 버튼",
   "pref_mapstrip_recents_title": "최근 앱 버튼",
+  "pref_mirror_crop_summary": "휴대전화 화면의 가장자리를 잘라내고 나머지를 확대",
+  "pref_mirror_crop_title": "미러링 화면 자르기",
   "pref_nav_fixed_size_summary": "분할 화면에서도 미러 크기를 유지해 왜곡 방지",
   "pref_nav_fixed_size_title": "미러링 크기 고정",
   "pref_nav_ignore_strip_summary": "차량 버튼이 나타나도 미러를 그대로 유지",
@@ -156,7 +160,7 @@
   "value_off": "끔"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }

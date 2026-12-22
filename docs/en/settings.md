@@ -209,6 +209,24 @@ When the picture runs ahead of the sound (for example on an Android head unit th
 - Holding frames back takes extra memory and GPU work. If audio and video drift apart because the phone or head unit is already struggling, it can make things worse.
 - Taps still act on the phone's screen as it is **now**, not on the delayed picture.
 
+#### Crop the mirror {#mirror_crop}
+
+Cuts off the edges of the phone's picture, such as the status bar or the navigation bar, and enlarges the rest evenly to fit the car screen. Needs [Self-drawn mirror](#self_draw); a change applies immediately, also while mirroring.
+
+- Drag the frame on the preview (an edge, a corner, or the middle to move all of it), or set each edge in pixels below it. **Choose a screenshot** shows exactly what is cut off.
+- Landscape and portrait have their own values. So does each matched screen shape while [Match the phone screen to the car](#root_display_override) is on.
+- What is left keeps its proportions, so black bars remain where they differ from the car screen's.
+- What is cut off can't be tapped from the car.
+
+#### Instrument cluster mirror {#cluster_page}
+
+Shows the phone on the instrument cluster (the display behind the steering wheel) as well as on the main screen. The car has to offer Android Auto a cluster display. Needs [Self-drawn mirror](#self_draw).
+
+- The cluster shows the phone once the <span class="sp-mirror nav">**ScreenOnAuto** mirror</span> has been opened on the car. It then stays there even when another app fills the main screen.
+- If you open Google Maps in Android Auto, it takes over the cluster. Open the <span class="sp-mirror nav">**ScreenOnAuto** mirror</span> again to get it back.
+- Tap the text to set a crop for the cluster only, separate from [Crop the mirror](#mirror_crop); the switch beyond the divider turns the cluster mirror on or off.
+- To check your car: if Google Maps in Android Auto shows a full map on the cluster, the car offers one. If you only see turn arrows, it does not.
+
 #### Fixed mirror size {#nav_fixed_size}
 
 <span class="sp-mirror nav">**ScreenOnAuto** mirror</span> only. The mirror keeps its size when the car switches to split view, so it does not distort — but part of it may be cut off. Best set before connecting.

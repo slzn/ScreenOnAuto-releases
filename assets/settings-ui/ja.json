@@ -40,6 +40,8 @@
   "pref_auto_start_title": "自動開始",
   "pref_car_start_category": "車の画面から開始",
   "pref_category_permissions": "権限",
+  "pref_cluster_mirror_summary": "スマホの画面をメーターパネルにも表示",
+  "pref_cluster_mirror_title": "メーターパネルのミラー",
   "pref_control_buttons_category": "機能ボタン",
   "pref_control_buttons_category_summary": "Android Auto 画面に表示されます（オンにできるのは最大 4 個）",
   "pref_force_landscape_reverse_summary": "スマホを逆向きに置く",
@@ -73,6 +75,8 @@
   "pref_mapstrip_night_dim_title": "夜間減光ボタン",
   "pref_mapstrip_recents_summary": "スマホの最近のアプリボタンと同じ働きをするボタン",
   "pref_mapstrip_recents_title": "最近のアプリボタン",
+  "pref_mirror_crop_summary": "スマホ画面の端を切り取り、残りを拡大します",
+  "pref_mirror_crop_title": "ミラーの切り抜き",
   "pref_nav_fixed_size_summary": "分割画面でもミラーのサイズを変えず、歪みを防ぎます",
   "pref_nav_fixed_size_title": "ミラーサイズを固定",
   "pref_nav_ignore_strip_summary": "車のボタンが表示されてもミラーを動かしません",
@@ -156,7 +160,7 @@
   "value_off": "オフ"
  },
  "version": {
-  "code": 59,
-  "name": "1.11.6"
+  "code": 60,
+  "name": "1.12.0"
  }
 }
