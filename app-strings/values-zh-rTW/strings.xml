@@ -268,4 +268,36 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">車機上顯示「%1$s」</string>
     <string name="shortcut_car_icon_only">車機上只顯示圖示</string>
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">裁切鏡像畫面</string>
+    <string name="pref_mirror_crop_summary">切掉手機畫面的邊緣，其餘部分放大</string>
+    <string name="crop_enable">使用裁切</string>
+    <string name="crop_shape_title">螢幕形狀</string>
+    <string name="crop_shape_original">手機原本的形狀</string>
+    <string name="crop_shape_nav">配合車機：ScreenOnAuto 鏡像</string>
+    <string name="crop_shape_legacy">配合車機：Legacy 鏡像</string>
+    <string name="crop_edge_top">上</string>
+    <string name="crop_edge_bottom">下</string>
+    <string name="crop_edge_left">左</string>
+    <string name="crop_edge_right">右</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s：減少裁切</string>
+    <string name="crop_more">%1$s：增加裁切</string>
+    <string name="crop_pick_screenshot">選擇截圖</string>
+    <string name="crop_pick_hint">選擇一張截圖，就能看到實際切掉的部分。截圖不會儲存</string>
+    <string name="crop_pick_hint_matched">請選擇鏡像時、手機已變成這個形狀後拍的截圖。截圖不會儲存</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">這張截圖（%1$d×%2$d）不是在目前的螢幕形狀和方向下拍的</string>
+    <string name="crop_shot_failed">無法開啟圖片</string>
+    <string name="crop_size_unknown">還不知道車機的螢幕大小。請先在車機上開啟一次這個鏡像，或在「%1$s」輸入大小</string>
+    <string name="crop_copy_original">複製手機原本形狀的設定</string>
+    <string name="crop_clear_all">全部清除</string>
+    <string name="crop_next_start">自繪鏡像尚未啟用，裁切會在下次開始鏡像時生效</string>
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">儀表板鏡像</string>
+    <string name="pref_cluster_mirror_summary">在儀表板多顯示一份手機畫面</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
+    <string name="pref_cluster_mirror_seen">儀表板 %1$d×%2$d</string>
+    <string name="cluster_hint">在車機上開啟 ScreenOnAuto（不是 Legacy）後，儀表板才會顯示手機畫面</string>
+    <string name="cluster_preview_label">儀表板上的樣子</string>
 </resources>
