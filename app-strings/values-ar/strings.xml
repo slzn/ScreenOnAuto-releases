@@ -273,7 +273,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">يظهر في السيارة «%1$s»</string>
     <string name="shortcut_car_icon_only">في السيارة الأيقونة فقط</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">اقتصاص النسخ المطابق</string>
     <string name="pref_mirror_crop_summary">يقص حواف صورة الهاتف ويكبّر الباقي</string>
@@ -299,10 +298,10 @@
     <string name="crop_copy_original">نسخ من شكل الهاتف الأصلي</string>
     <string name="crop_clear_all">مسح الكل</string>
     <string name="crop_next_start">النسخ المطابق المرسوم داخل التطبيق غير مستخدم بعد. يسري الاقتصاص عند بدء النسخ المطابق التالي</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">النسخ المطابق على لوحة العدادات</string>
     <string name="pref_cluster_mirror_summary">عرض شاشة الهاتف على لوحة العدادات أيضًا</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">لوحة العدادات %1$d×%2$d</string>
     <string name="cluster_hint">تعرض لوحة العدادات شاشة الهاتف بعد فتح ScreenOnAuto (وليس Legacy) في السيارة</string>
     <string name="cluster_preview_label">على لوحة العدادات</string>

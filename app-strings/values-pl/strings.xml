@@ -271,7 +271,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">W samochodzie widać „%1$s”</string>
     <string name="shortcut_car_icon_only">W samochodzie tylko ikona</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Przytnij dublowanie</string>
     <string name="pref_mirror_crop_summary">Odcina krawędzie obrazu telefonu i powiększa resztę</string>
@@ -297,10 +296,10 @@
     <string name="crop_copy_original">Kopiuj z własnego kształtu telefonu</string>
     <string name="crop_clear_all">Wyczyść wszystko</string>
     <string name="crop_next_start">Rysowanie dublowania w aplikacji nie jest jeszcze używane. Przycięcie zadziała od następnego uruchomienia dublowania</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Dublowanie na zestawie wskaźników</string>
     <string name="pref_cluster_mirror_summary">Pokazuje telefon także na zestawie wskaźników</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Zestaw wskaźników %1$d×%2$d</string>
     <string name="cluster_hint">Zestaw wskaźników pokazuje telefon po otwarciu ScreenOnAuto (nie Legacy) w samochodzie</string>
     <string name="cluster_preview_label">Na zestawie wskaźników</string>

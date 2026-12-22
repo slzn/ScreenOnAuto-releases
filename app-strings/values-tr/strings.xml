@@ -269,7 +269,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Araçta “%1$s” görünür</string>
     <string name="shortcut_car_icon_only">Araçta yalnızca simge</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Yansıtmayı kırp</string>
     <string name="pref_mirror_crop_summary">Telefon görüntüsünün kenarlarını keser, kalanını büyütür</string>
@@ -295,10 +294,10 @@
     <string name="crop_copy_original">Telefonun kendi şeklinden kopyala</string>
     <string name="crop_clear_all">Tümünü temizle</string>
     <string name="crop_next_start">Uygulamanın çizdiği yansıtma henüz kullanılmıyor. Kırpma, bir sonraki yansıtma başlangıcında geçerli olur</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Gösterge paneline yansıtma</string>
     <string name="pref_cluster_mirror_summary">Telefonu gösterge panelinde de gösterir</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Gösterge paneli %1$d×%2$d</string>
     <string name="cluster_hint">Gösterge paneli, araçta ScreenOnAuto (Legacy değil) açıldıktan sonra telefonu gösterir</string>
     <string name="cluster_preview_label">Gösterge panelindeki görünüm</string>

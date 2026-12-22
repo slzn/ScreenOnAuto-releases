@@ -268,7 +268,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">車機上顯示「%1$s」</string>
     <string name="shortcut_car_icon_only">車機上只顯示圖示</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">裁切鏡像畫面</string>
     <string name="pref_mirror_crop_summary">切掉手機畫面的邊緣，其餘部分放大</string>
@@ -294,10 +293,10 @@
     <string name="crop_copy_original">複製手機原本形狀的設定</string>
     <string name="crop_clear_all">全部清除</string>
     <string name="crop_next_start">自繪鏡像尚未啟用，裁切會在下次開始鏡像時生效</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">儀表板鏡像</string>
     <string name="pref_cluster_mirror_summary">在儀表板多顯示一份手機畫面</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">儀表板 %1$d×%2$d</string>
     <string name="cluster_hint">在車機上開啟 ScreenOnAuto（不是 Legacy）後，儀表板才會顯示手機畫面</string>
     <string name="cluster_preview_label">儀表板上的樣子</string>

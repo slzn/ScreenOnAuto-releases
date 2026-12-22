@@ -269,7 +269,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">In auto compare «%1$s»</string>
     <string name="shortcut_car_icon_only">In auto solo l\'icona</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Ritagliare il mirroring</string>
     <string name="pref_mirror_crop_summary">Taglia i bordi dell\'immagine del telefono e ingrandisce il resto</string>
@@ -295,10 +294,10 @@
     <string name="crop_copy_original">Copia dalla forma del telefono</string>
     <string name="crop_clear_all">Cancella tutto</string>
     <string name="crop_next_start">Il mirroring disegnato dall\'app non è ancora in uso. Il ritaglio si applica al prossimo avvio del mirroring</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Mirroring sul quadro strumenti</string>
     <string name="pref_cluster_mirror_summary">Mostra il telefono anche sul quadro strumenti</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Quadro strumenti %1$d×%2$d</string>
     <string name="cluster_hint">Il quadro strumenti mostra il telefono dopo aver aperto ScreenOnAuto (non Legacy) in auto</string>
     <string name="cluster_preview_label">Sul quadro strumenti</string>

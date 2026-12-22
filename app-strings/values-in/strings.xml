@@ -268,7 +268,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Di mobil tampil “%1$s”</string>
     <string name="shortcut_car_icon_only">Di mobil hanya ikon</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Pangkas pencerminan</string>
     <string name="pref_mirror_crop_summary">Memotong tepi gambar ponsel dan memperbesar sisanya</string>
@@ -294,10 +293,10 @@
     <string name="crop_copy_original">Salin dari bentuk asli ponsel</string>
     <string name="crop_clear_all">Hapus semua</string>
     <string name="crop_next_start">Pencerminan yang digambar aplikasi belum digunakan. Pangkasan berlaku saat pencerminan berikutnya dimulai</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Pencerminan di panel instrumen</string>
     <string name="pref_cluster_mirror_summary">Menampilkan ponsel juga di panel instrumen</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Panel instrumen %1$d×%2$d</string>
     <string name="cluster_hint">Panel instrumen menampilkan ponsel setelah ScreenOnAuto (bukan Legacy) dibuka di mobil</string>
     <string name="cluster_preview_label">Di panel instrumen</string>

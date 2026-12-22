@@ -268,7 +268,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">บนรถแสดง “%1$s”</string>
     <string name="shortcut_car_icon_only">บนรถแสดงเฉพาะไอคอน</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">ครอบตัดภาพสะท้อนหน้าจอ</string>
     <string name="pref_mirror_crop_summary">ตัดขอบภาพโทรศัพท์ออกแล้วขยายส่วนที่เหลือ</string>
@@ -294,10 +293,10 @@
     <string name="crop_copy_original">คัดลอกจากรูปทรงเดิมของโทรศัพท์</string>
     <string name="crop_clear_all">ล้างทั้งหมด</string>
     <string name="crop_next_start">ยังไม่ได้ใช้การวาดภาพเอง การครอบตัดจะมีผลเมื่อเริ่มสะท้อนหน้าจอครั้งถัดไป</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">สะท้อนหน้าจอบนแผงหน้าปัด</string>
     <string name="pref_cluster_mirror_summary">แสดงหน้าจอโทรศัพท์บนแผงหน้าปัดด้วย</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">แผงหน้าปัด %1$d×%2$d</string>
     <string name="cluster_hint">แผงหน้าปัดจะแสดงหน้าจอโทรศัพท์หลังจากเปิด ScreenOnAuto (ไม่ใช่ Legacy) บนจอรถ</string>
     <string name="cluster_preview_label">ภาพบนแผงหน้าปัด</string>

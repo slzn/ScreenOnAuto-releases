@@ -269,7 +269,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">In de auto staat “%1$s”</string>
     <string name="shortcut_car_icon_only">In de auto alleen het pictogram</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Spiegelbeeld bijsnijden</string>
     <string name="pref_mirror_crop_summary">Snijdt de randen van het telefoonbeeld af en vergroot de rest</string>
@@ -295,10 +294,10 @@
     <string name="crop_copy_original">Kopiëren van de vorm van de telefoon</string>
     <string name="crop_clear_all">Alles wissen</string>
     <string name="crop_next_start">Het zelfgetekende spiegelbeeld is nog niet in gebruik. Bijsnijden geldt vanaf de volgende keer spiegelen</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Spiegelen op het instrumentenpaneel</string>
     <string name="pref_cluster_mirror_summary">Toont de telefoon ook op het instrumentenpaneel</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Instrumentenpaneel %1$d×%2$d</string>
     <string name="cluster_hint">Het instrumentenpaneel toont de telefoon zodra ScreenOnAuto (niet Legacy) in de auto is geopend</string>
     <string name="cluster_preview_label">Op het instrumentenpaneel</string>

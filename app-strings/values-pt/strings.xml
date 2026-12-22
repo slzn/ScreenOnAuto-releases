@@ -269,7 +269,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">No carro aparece “%1$s”</string>
     <string name="shortcut_car_icon_only">No carro aparece só o ícone</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Cortar o espelhamento</string>
     <string name="pref_mirror_crop_summary">Corta as bordas da imagem do telefone e amplia o restante</string>
@@ -295,10 +294,10 @@
     <string name="crop_copy_original">Copiar do formato do próprio telefone</string>
     <string name="crop_clear_all">Limpar tudo</string>
     <string name="crop_next_start">O espelhamento desenhado pelo app ainda não está em uso. O corte vale a partir do próximo início do espelhamento</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Espelhamento no painel de instrumentos</string>
     <string name="pref_cluster_mirror_summary">Mostra o telefone também no painel de instrumentos</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Painel de instrumentos %1$d×%2$d</string>
     <string name="cluster_hint">O painel mostra o telefone depois que o ScreenOnAuto (não o Legacy) é aberto no carro</string>
     <string name="cluster_preview_label">No painel de instrumentos</string>

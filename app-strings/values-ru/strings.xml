@@ -271,7 +271,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">В машине: «%1$s»</string>
     <string name="shortcut_car_icon_only">В машине только значок</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Обрезка изображения</string>
     <string name="pref_mirror_crop_summary">Обрезает края изображения с телефона и увеличивает остальное</string>
@@ -297,10 +296,10 @@
     <string name="crop_copy_original">Скопировать из собственной формы телефона</string>
     <string name="crop_clear_all">Очистить всё</string>
     <string name="crop_next_start">Собственная отрисовка дублирования ещё не используется. Обрезка начнёт действовать со следующего запуска дублирования</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Дублирование на приборной панели</string>
     <string name="pref_cluster_mirror_summary">Показывает экран телефона и на приборной панели</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Приборная панель %1$d×%2$d</string>
     <string name="cluster_hint">Экран телефона появится на приборной панели после открытия ScreenOnAuto (не Legacy) в машине</string>
     <string name="cluster_preview_label">На приборной панели</string>

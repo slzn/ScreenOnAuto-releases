@@ -268,7 +268,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Trên xe hiển thị “%1$s”</string>
     <string name="shortcut_car_icon_only">Trên xe chỉ hiện biểu tượng</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Cắt hình phản chiếu</string>
     <string name="pref_mirror_crop_summary">Cắt bỏ các cạnh của hình điện thoại và phóng to phần còn lại</string>
@@ -294,10 +293,10 @@
     <string name="crop_copy_original">Sao chép từ hình dạng gốc của điện thoại</string>
     <string name="crop_clear_all">Xóa tất cả</string>
     <string name="crop_next_start">Chế độ tự vẽ hình phản chiếu chưa được sử dụng. Phần cắt có hiệu lực từ lần phản chiếu tiếp theo</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Phản chiếu lên cụm đồng hồ</string>
     <string name="pref_cluster_mirror_summary">Hiển thị điện thoại cả trên cụm đồng hồ</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Cụm đồng hồ %1$d×%2$d</string>
     <string name="cluster_hint">Cụm đồng hồ hiển thị điện thoại sau khi mở ScreenOnAuto (không phải Legacy) trên xe</string>
     <string name="cluster_preview_label">Trên cụm đồng hồ</string>

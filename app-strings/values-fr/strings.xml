@@ -269,7 +269,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Affiche «&#160;%1$s&#160;» dans la voiture</string>
     <string name="shortcut_car_icon_only">Icône seule dans la voiture</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">Rogner la duplication</string>
     <string name="pref_mirror_crop_summary">Coupe les bords de l\'image du téléphone et agrandit le reste</string>
@@ -295,10 +294,10 @@
     <string name="crop_copy_original">Copier depuis la forme du téléphone</string>
     <string name="crop_clear_all">Tout effacer</string>
     <string name="crop_next_start">La duplication dessinée par l\'application n\'est pas encore active. Le rognage prendra effet au prochain démarrage de la duplication</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">Duplication sur le combiné d\'instruments</string>
     <string name="pref_cluster_mirror_summary">Affiche aussi le téléphone sur le combiné d\'instruments</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">Combiné d\'instruments %1$d×%2$d</string>
     <string name="cluster_hint">Le combiné affiche le téléphone une fois ScreenOnAuto (pas Legacy) ouvert dans la voiture</string>
     <string name="cluster_preview_label">Sur le combiné d\'instruments</string>

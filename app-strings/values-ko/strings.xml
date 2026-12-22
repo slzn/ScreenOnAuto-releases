@@ -268,7 +268,6 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">차량에 ‘%1$s’ 표시</string>
     <string name="shortcut_car_icon_only">차량에 아이콘만 표시</string>
-
     <!-- The crop page (MirrorCropActivity). -->
     <string name="pref_mirror_crop_title">미러링 화면 자르기</string>
     <string name="pref_mirror_crop_summary">휴대전화 화면의 가장자리를 잘라내고 나머지를 확대</string>
@@ -294,10 +293,10 @@
     <string name="crop_copy_original">휴대전화 원래 모양의 설정 복사</string>
     <string name="crop_clear_all">모두 지우기</string>
     <string name="crop_next_start">직접 그리기 미러링이 아직 사용 중이 아닙니다. 자르기는 다음 미러링 시작 시 적용됩니다</string>
-
     <!-- The instrument cluster: its row on the Advanced page, and its page. -->
     <string name="pref_cluster_mirror_title">계기판 미러링</string>
     <string name="pref_cluster_mirror_summary">휴대폰 화면을 계기판에도 표시</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
     <string name="pref_cluster_mirror_seen">계기판 %1$d×%2$d</string>
     <string name="cluster_hint">차량 화면에서 ScreenOnAuto(Legacy 아님)를 열어야 계기판에 휴대폰 화면이 표시됩니다</string>
     <string name="cluster_preview_label">계기판에 보이는 모습</string>
