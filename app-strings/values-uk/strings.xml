@@ -271,4 +271,36 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">В автомобілі: «%1$s»</string>
     <string name="shortcut_car_icon_only">В автомобілі лише значок</string>
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Обрізання зображення</string>
+    <string name="pref_mirror_crop_summary">Обрізає краї зображення з телефона й збільшує решту</string>
+    <string name="crop_enable">Використовувати обрізання</string>
+    <string name="crop_shape_title">Форма екрана</string>
+    <string name="crop_shape_original">Власна форма телефона</string>
+    <string name="crop_shape_nav">Під автомобіль: дублювання ScreenOnAuto</string>
+    <string name="crop_shape_legacy">Під автомобіль: дублювання Legacy</string>
+    <string name="crop_edge_top">Згори</string>
+    <string name="crop_edge_bottom">Знизу</string>
+    <string name="crop_edge_left">Ліворуч</string>
+    <string name="crop_edge_right">Праворуч</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: обрізати менше</string>
+    <string name="crop_more">%1$s: обрізати більше</string>
+    <string name="crop_pick_screenshot">Вибрати знімок екрана</string>
+    <string name="crop_pick_hint">Виберіть знімок екрана, щоб точно побачити, що обрізається. Він не зберігається</string>
+    <string name="crop_pick_hint_matched">Виберіть знімок екрана, зроблений під час дублювання, коли телефон має цю форму. Він не зберігається</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">Знімок екрана (%1$d×%2$d) зроблено за іншої форми або орієнтації екрана</string>
+    <string name="crop_shot_failed">Не вдалося відкрити зображення</string>
+    <string name="crop_size_unknown">Розмір екрана автомобіля ще невідомий. Відкрийте це дублювання в автомобілі один раз або введіть розмір у розділі «%1$s»</string>
+    <string name="crop_copy_original">Скопіювати з власної форми телефона</string>
+    <string name="crop_clear_all">Очистити все</string>
+    <string name="crop_next_start">Власне відмальовування ще не використовується. Обрізання почне діяти з наступного запуску дублювання</string>
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Дублювання на панелі приладів</string>
+    <string name="pref_cluster_mirror_summary">Показує екран телефона й на панелі приладів</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
+    <string name="pref_cluster_mirror_seen">Панель приладів %1$d×%2$d</string>
+    <string name="cluster_hint">Екран телефона з’явиться на панелі приладів після відкриття ScreenOnAuto (не Legacy) в автомобілі</string>
+    <string name="cluster_preview_label">На панелі приладів</string>
 </resources>
