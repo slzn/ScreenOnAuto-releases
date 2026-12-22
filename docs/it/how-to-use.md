@@ -5,7 +5,7 @@ lang: it
 slug: how-to-use
 permalink: /docs/it/how-to-use/
 date: 2026-07-17
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-22
 ---
 
 # Come si usa
