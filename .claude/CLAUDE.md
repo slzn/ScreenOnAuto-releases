@@ -197,6 +197,11 @@ was approved in Crowdin but has not come back yet. Hence the one rule:
 - **Translation fixes** can be made in either place. In Crowdin: edit + approve, then merge its
   PR. In the repo or via a GitHub PR: just merge and push (after the rule above).
 - After merging a Crowdin PR, run the app repo's string sync as for any translation PR.
+- **Closing a Crowdin PR without merging it: delete the `l10n_main` branch too.** Crowdin keeps
+  committing to a branch that still exists, on its old base, so the next strings added on both
+  sides conflict (#116 was closed on 2026-12-03 with the branch left behind; #141 conflicted on
+  2026-12-22 with every translation identical to `main`). Before closing, compare the strings with
+  `main` so no approved translation is lost.
 
 ## Repository Structure
 
