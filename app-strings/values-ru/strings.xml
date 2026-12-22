@@ -271,4 +271,36 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">В машине: «%1$s»</string>
     <string name="shortcut_car_icon_only">В машине только значок</string>
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Обрезка изображения</string>
+    <string name="pref_mirror_crop_summary">Обрезает края изображения с телефона и увеличивает остальное</string>
+    <string name="crop_enable">Использовать обрезку</string>
+    <string name="crop_shape_title">Форма экрана</string>
+    <string name="crop_shape_original">Собственная форма телефона</string>
+    <string name="crop_shape_nav">Под автомобиль: дублирование ScreenOnAuto</string>
+    <string name="crop_shape_legacy">Под автомобиль: дублирование Legacy</string>
+    <string name="crop_edge_top">Сверху</string>
+    <string name="crop_edge_bottom">Снизу</string>
+    <string name="crop_edge_left">Слева</string>
+    <string name="crop_edge_right">Справа</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: обрезать меньше</string>
+    <string name="crop_more">%1$s: обрезать больше</string>
+    <string name="crop_pick_screenshot">Выбрать снимок экрана</string>
+    <string name="crop_pick_hint">Выберите снимок экрана, чтобы точно увидеть, что обрезается. Он не сохраняется</string>
+    <string name="crop_pick_hint_matched">Выберите снимок экрана, сделанный во время дублирования, когда у телефона эта форма. Он не сохраняется</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">Снимок экрана (%1$d×%2$d) сделан при другой форме или ориентации экрана</string>
+    <string name="crop_shot_failed">Не удалось открыть изображение</string>
+    <string name="crop_size_unknown">Размер экрана автомобиля пока неизвестен. Откройте это дублирование в автомобиле один раз или введите размер в разделе «%1$s»</string>
+    <string name="crop_copy_original">Скопировать из собственной формы телефона</string>
+    <string name="crop_clear_all">Очистить всё</string>
+    <string name="crop_next_start">Собственная отрисовка дублирования ещё не используется. Обрезка начнёт действовать со следующего запуска дублирования</string>
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Дублирование на приборной панели</string>
+    <string name="pref_cluster_mirror_summary">Показывает экран телефона и на приборной панели</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
+    <string name="pref_cluster_mirror_seen">Приборная панель %1$d×%2$d</string>
+    <string name="cluster_hint">Экран телефона появится на приборной панели после открытия ScreenOnAuto (не Legacy) в машине</string>
+    <string name="cluster_preview_label">На приборной панели</string>
 </resources>
