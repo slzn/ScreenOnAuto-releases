@@ -129,10 +129,26 @@ fix it:
 - Turn on [**Settings → Advanced → Fixed mirror size**](/docs/en/settings/#nav_fixed_size). The mirror then keeps its size
   instead of distorting (part of it may be hidden). Applies only to the full-screen
   <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span> entry.
-- Turn on [**Settings → Advanced → Self-drawn mirror (experimental)**](/docs/en/settings/#self_draw). The app then draws
+- Turn on [**Settings → Advanced → Self-drawn mirror**](/docs/en/settings/#self_draw). The app then draws
   the mirror image itself instead of letting the system scale it, so the image no longer
   distorts in split view. It uses slightly more battery and takes effect
   the next time mirroring starts. [**Match the phone screen to the car**](/docs/en/settings/#root_display_override) (Privileged Features) fixes the same problem a different way, and the two can be on together.
+
+#### White bars beside the image in day mode
+
+In the **ScreenOnAuto** entry, the space the image doesn't fill shows Android Auto's own background, which is light in day mode. Turn on [**Self-drawn mirror**](/docs/en/settings/#self_draw) and the bars are black instead, from the next time mirroring starts.
+
+#### One app has a black bar on the side in landscape
+
+If other apps fill the screen, the bar is usually the phone's camera cutout: Android keeps that strip black for apps that don't draw into it. On Samsung phones, open the camera cutout setting under **Settings → Display** and set that app to full screen.
+
+#### The sound lags behind the picture
+
+Turn on [**Self-drawn mirror**](/docs/en/settings/#self_draw), then hold the picture back with [**Video delay**](/docs/en/settings/#video_delay) until the two line up.
+
+#### Drags do nothing, or start from the middle of the screen
+
+In the **ScreenOnAuto** entry, Android Auto tells the app how far a drag moved but not where it began. Tap the spot first, wait about half a second, then drag; or use **ScreenOnAuto (Legacy)**, where a swipe starts under your finger. Details: [**Touch Forwarding**](/docs/en/settings/#accessibility_access).
 
 #### Android Auto's Google Maps turns black while mirroring
 

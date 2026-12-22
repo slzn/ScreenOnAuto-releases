@@ -122,9 +122,25 @@ có thể khắc phục:
 
 - Bật [**Cài đặt → Nâng cao → Cố định kích thước phản chiếu**](/docs/vi/settings/#nav_fixed_size). Hình phản chiếu sẽ giữ nguyên kích thước
   thay vì bị méo (một phần có thể bị che khuất). Chỉ áp dụng cho mục toàn màn hình <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Bật [**Cài đặt → Nâng cao → Tự vẽ hình phản chiếu (thử nghiệm)**](/docs/vi/settings/#self_draw). Ứng dụng sẽ tự vẽ
+- Bật [**Cài đặt → Nâng cao → Tự vẽ hình phản chiếu**](/docs/vi/settings/#self_draw). Ứng dụng sẽ tự vẽ
   hình phản chiếu thay vì để hệ thống co giãn, nên hình không còn bị méo khi chia đôi màn hình. Tính năng này tốn pin hơn một chút và có hiệu lực
   vào lần bắt đầu phản chiếu tiếp theo. [**Khớp màn hình điện thoại với xe**](/docs/vi/settings/#root_display_override) (Tính năng đặc quyền) khắc phục cùng vấn đề này theo cách khác, và có thể bật cả hai cùng lúc.
+
+#### Dải trắng cạnh hình ảnh ở chế độ ban ngày
+
+Ở mục **ScreenOnAuto**, phần mà hình ảnh không lấp đầy sẽ để lộ nền của chính Android Auto, vốn có màu sáng ở chế độ ban ngày. Hãy bật [**Tự vẽ hình phản chiếu**](/docs/vi/settings/#self_draw), các dải này sẽ chuyển sang màu đen kể từ lần bắt đầu phản chiếu tiếp theo.
+
+#### Một ứng dụng có dải đen ở cạnh bên khi xoay ngang
+
+Nếu các ứng dụng khác lấp đầy màn hình thì dải đen thường là phần khuyết camera của điện thoại: Android để đen dải này với những ứng dụng không dùng đến nó. Trên điện thoại Samsung, hãy mở cài đặt phần khuyết camera trong **Cài đặt → Màn hình** và chọn toàn màn hình cho ứng dụng đó.
+
+#### Âm thanh chậm hơn hình ảnh
+
+Bật [**Tự vẽ hình phản chiếu**](/docs/vi/settings/#self_draw), sau đó dùng [**Độ trễ hình ảnh**](/docs/vi/settings/#video_delay) để làm chậm hình ảnh cho đến khi khớp với âm thanh.
+
+#### Kéo không có tác dụng hoặc bắt đầu từ giữa màn hình
+
+Ở mục **ScreenOnAuto**, Android Auto chỉ cho ứng dụng biết ngón tay đã di chuyển bao xa, không cho biết bắt đầu từ đâu. Hãy nhấn vào vị trí đó trước, đợi khoảng nửa giây rồi kéo; hoặc dùng **ScreenOnAuto (Legacy)**, nơi thao tác vuốt bắt đầu ngay dưới ngón tay. Chi tiết: [**Chuyển tiếp cảm ứng**](/docs/vi/settings/#accessibility_access).
 
 #### Google Maps của Android Auto bị đen khi đang phản chiếu
 

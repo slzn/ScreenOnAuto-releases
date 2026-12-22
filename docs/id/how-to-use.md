@@ -125,10 +125,26 @@ juga bisa memperbaikinya:
 
 - Aktifkan [**Pengaturan → Lanjutan → Ukuran pencerminan tetap**](/docs/id/settings/#nav_fixed_size). Pencerminan kemudian
   mempertahankan ukurannya alih-alih terdistorsi (sebagian mungkin tersembunyi). Hanya berlaku untuk entri layar penuh <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Aktifkan [**Pengaturan → Lanjutan → Pencerminan digambar aplikasi (eksperimental)**](/docs/id/settings/#self_draw). Aplikasi
+- Aktifkan [**Pengaturan → Lanjutan → Pencerminan digambar aplikasi**](/docs/id/settings/#self_draw). Aplikasi
   kemudian menggambar sendiri gambar pencerminan alih-alih menyerahkan penskalaan ke sistem,
   sehingga gambar tidak lagi terdistorsi dalam tampilan terpisah. Fitur ini memakai sedikit
   lebih banyak baterai dan berlaku saat pencerminan dimulai berikutnya. [**Samakan layar ponsel dengan mobil**](/docs/id/settings/#root_display_override) (Fitur istimewa) memperbaiki masalah yang sama dengan cara lain, dan keduanya bisa aktif bersamaan.
+
+#### Bilah putih di samping gambar dalam mode siang
+
+Di entri **ScreenOnAuto**, ruang yang tidak terisi gambar memperlihatkan latar belakang Android Auto sendiri, yang berwarna terang dalam mode siang. Aktifkan [**Pencerminan digambar aplikasi**](/docs/id/settings/#self_draw), dan bilah itu menjadi hitam mulai saat pencerminan dimulai berikutnya.
+
+#### Satu aplikasi memiliki bilah hitam di samping dalam mode lanskap
+
+Jika aplikasi lain memenuhi layar, bilah itu biasanya adalah lubang kamera ponsel: Android membiarkan bagian itu hitam untuk aplikasi yang tidak memakainya. Di ponsel Samsung, buka setelan lubang kamera di **Pengaturan → Tampilan**, lalu atur aplikasi itu ke layar penuh.
+
+#### Suara tertinggal dari gambar
+
+Aktifkan [**Pencerminan digambar aplikasi**](/docs/id/settings/#self_draw), lalu tunda gambar dengan [**Penundaan video**](/docs/id/settings/#video_delay) sampai keduanya cocok.
+
+#### Menyeret tidak berpengaruh atau dimulai dari tengah layar
+
+Di entri **ScreenOnAuto**, Android Auto memberi tahu aplikasi seberapa jauh jari bergerak, tetapi tidak dari mana mulainya. Ketuk dulu titiknya, tunggu sekitar setengah detik, lalu seret; atau gunakan **ScreenOnAuto (Legacy)**, tempat usapan dimulai di bawah jari Anda. Selengkapnya: [**Penerusan Sentuhan**](/docs/id/settings/#accessibility_access).
 
 #### Google Maps di Android Auto menjadi hitam selama pencerminan
 

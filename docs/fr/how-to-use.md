@@ -129,10 +129,26 @@ peuvent aussi corriger cela :
 
 - Activez [**Réglages → Avancé → Taille fixe de la duplication**](/docs/fr/settings/#nav_fixed_size). La duplication garde
   alors sa taille au lieu de se déformer (une partie peut être masquée). S'applique uniquement à l'entrée plein écran <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Activez [**Réglages → Avancé → Duplication dessinée par l'application (expérimental)**](/docs/fr/settings/#self_draw).
+- Activez [**Réglages → Avancé → Duplication dessinée par l'application**](/docs/fr/settings/#self_draw).
   L'application dessine alors elle-même l'image de la duplication au lieu de laisser le
   système la redimensionner : elle ne se déforme plus en vue partagée. Cela consomme un peu plus de batterie et prend effet au prochain démarrage
   de la duplication. [**Adapter l'écran du téléphone à celui de la voiture**](/docs/fr/settings/#root_display_override) (Fonctions privilégiées) résout le même problème autrement, et les deux peuvent être activées en même temps.
+
+#### Bandes blanches à côté de l'image en mode jour
+
+Avec l'entrée **ScreenOnAuto**, l'espace que l'image ne remplit pas laisse voir le fond d'Android Auto, clair en mode jour. Activez [**Duplication dessinée par l'application**](/docs/fr/settings/#self_draw) : les bandes seront noires à partir du prochain démarrage de la duplication.
+
+#### Une app affiche une bande noire sur le côté en paysage
+
+Si les autres apps remplissent l'écran, la bande vient en général de la découpe de l'appareil photo du téléphone : Android laisse cette zone noire pour les apps qui n'y dessinent pas. Sur un téléphone Samsung, ouvrez le réglage de la découpe de l'appareil photo dans **Paramètres → Affichage** et passez cette app en plein écran.
+
+#### Le son est en retard sur l'image
+
+Activez [**Duplication dessinée par l'application**](/docs/fr/settings/#self_draw), puis retardez l'image avec [**Délai vidéo**](/docs/fr/settings/#video_delay) jusqu'à ce que les deux coïncident.
+
+#### Faire glisser ne fait rien ou part du milieu de l'écran
+
+Avec l'entrée **ScreenOnAuto**, Android Auto indique à l'app de combien le doigt a bougé, mais pas d'où il est parti. Touchez d'abord l'endroit voulu, attendez environ une demi-seconde, puis faites glisser ; ou utilisez **ScreenOnAuto (Legacy)**, où le balayage part de votre doigt. Détails : [**Transfert tactile**](/docs/fr/settings/#accessibility_access).
 
 #### Google Maps dans Android Auto devient noir pendant la duplication
 

@@ -103,7 +103,23 @@ Android Auto 的 app 啟動器中有**兩個**鏡像入口：<span class="icon-n
 分割檢視中可視區域變大或變小時就會發生。旋轉手機、讓畫面在直式與橫式之間切換一次，就能恢復正常（若開著**鎖定方向**，請先用畫面上的按鈕解除）。另外也有兩個設定可以改善：
 
 - 開啟[**設定 → 進階 → 固定鏡像尺寸**](/docs/zh-TW/settings/#nav_fixed_size)，鏡像會維持原尺寸不變形（可能被部分遮住）。只適用於全螢幕的 <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span> 入口。
-- 開啟[**設定 → 進階 → 自繪鏡像（實驗性）**](/docs/zh-TW/settings/#self_draw)。鏡像畫面改由 app 自行繪製，不再交給系統縮放，分割檢視時就不會變形。耗電略增，切換後於下次開始鏡像時生效。[**讓手機畫面比例對齊車機**](/docs/zh-TW/settings/#root_display_override)（特權功能）以另一種方式解決同一個問題，兩者可以同時開啟。
+- 開啟[**設定 → 進階 → 自繪鏡像**](/docs/zh-TW/settings/#self_draw)。鏡像畫面改由 app 自行繪製，不再交給系統縮放，分割檢視時就不會變形。耗電略增，切換後於下次開始鏡像時生效。[**讓手機畫面比例對齊車機**](/docs/zh-TW/settings/#root_display_override)（特權功能）以另一種方式解決同一個問題，兩者可以同時開啟。
+
+#### 日間模式時，鏡像旁出現白邊
+
+在 **ScreenOnAuto** 入口，畫面沒填滿的地方會露出 Android Auto 自己的背景，日間模式時是淺色的。開啟[**自繪鏡像**](/docs/zh-TW/settings/#self_draw)，下次開始鏡像後，白邊就會變成黑邊。
+
+#### 橫放時，某個 app 的側邊有黑邊
+
+如果其他 app 都能填滿畫面，黑邊通常來自手機的鏡頭開孔（瀏海）：app 沒有使用那一條區域時，Android 會讓它保持黑色。三星手機請到**設定 → 顯示**裡的相機鏡頭開孔設定，把該 app 改為全螢幕。
+
+#### 聲音比畫面慢
+
+先開啟[**自繪鏡像**](/docs/zh-TW/settings/#self_draw)，再用[**影像延遲**](/docs/zh-TW/settings/#video_delay)把畫面往後延，直到和聲音對上。
+
+#### 拖曳沒有反應，或從畫面中央開始
+
+在 **ScreenOnAuto** 入口，Android Auto 只告訴 app 拖曳移動了多少，不會告訴它從哪裡開始。請先點一下要拖的地方，停大約半秒再拖；或改用 **ScreenOnAuto (Legacy)**，滑動會從手指的位置開始。詳細說明見[**觸控轉發**](/docs/zh-TW/settings/#accessibility_access)。
 
 #### 鏡像時 Android Auto 的 Google 地圖變黑
 

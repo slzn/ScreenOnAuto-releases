@@ -128,10 +128,26 @@ configurações também podem resolver:
 
 - Ative [**Configurações → Avançado → Tamanho fixo do espelhamento**](/docs/pt-BR/settings/#nav_fixed_size). O espelhamento
   mantém o tamanho em vez de distorcer (parte dele pode ficar oculta). Vale só para a entrada de tela cheia <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Ative [**Configurações → Avançado → Espelhamento desenhado pelo app (experimental)**](/docs/pt-BR/settings/#self_draw). O
+- Ative [**Configurações → Avançado → Espelhamento desenhado pelo app**](/docs/pt-BR/settings/#self_draw). O
   app passa a desenhar a imagem do espelhamento em vez de deixar o sistema
   redimensioná-la, então ela não distorce mais na vista dividida. Consome um pouco
   mais de bateria e passa a valer no próximo início do espelhamento. [**Ajustar a tela do telefone à do carro**](/docs/pt-BR/settings/#root_display_override) (Recursos privilegiados) resolve o mesmo problema de outro jeito, e os dois podem ficar ativos juntos.
+
+#### Barras brancas ao lado da imagem no modo diurno
+
+Na entrada **ScreenOnAuto**, o espaço que a imagem não preenche mostra o fundo do próprio Android Auto, que é claro no modo diurno. Ative [**Espelhamento desenhado pelo app**](/docs/pt-BR/settings/#self_draw) e as barras ficam pretas a partir do próximo início do espelhamento.
+
+#### Um app mostra uma barra preta na lateral em paisagem
+
+Se os outros apps preenchem a tela, a barra costuma ser o recorte da câmera do celular: o Android mantém essa faixa preta nos apps que não desenham nela. Em celulares Samsung, abra a opção de recorte da câmera em **Configurações → Visor** e defina esse app como tela cheia.
+
+#### O som fica atrasado em relação à imagem
+
+Ative [**Espelhamento desenhado pelo app**](/docs/pt-BR/settings/#self_draw) e depois atrase a imagem com [**Atraso de vídeo**](/docs/pt-BR/settings/#video_delay) até os dois coincidirem.
+
+#### Arrastar não faz nada ou começa no meio da tela
+
+Na entrada **ScreenOnAuto**, o Android Auto informa ao app quanto o dedo se moveu, mas não onde começou. Toque primeiro no ponto, espere cerca de meio segundo e arraste; ou use **ScreenOnAuto (Legacy)**, em que o deslize começa onde está o dedo. Detalhes: [**Encaminhamento de toque**](/docs/pt-BR/settings/#accessibility_access).
 
 #### O Google Maps do Android Auto fica preto durante o espelhamento
 

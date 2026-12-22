@@ -128,10 +128,26 @@ ajustes también pueden solucionarlo:
 
 - Activa [**Ajustes → Avanzado → Tamaño fijo de la duplicación**](/docs/es/settings/#nav_fixed_size). La duplicación mantiene
   su tamaño en lugar de distorsionarse (parte puede quedar oculta). Solo aplica a la entrada de pantalla completa <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Activa [**Ajustes → Avanzado → Duplicación dibujada por la app (experimental)**](/docs/es/settings/#self_draw). La app
+- Activa [**Ajustes → Avanzado → Duplicación dibujada por la app**](/docs/es/settings/#self_draw). La app
   dibuja entonces la imagen de la duplicación en lugar de dejar que el sistema la
   escale, así que ya no se distorsiona en la vista dividida.
   Consume algo más de batería y se aplica la próxima vez que empiece la duplicación. [**Ajustar la pantalla del teléfono a la del coche**](/docs/es/settings/#root_display_override) (Funciones con privilegios) resuelve el mismo problema de otra forma, y ambas pueden estar activadas a la vez.
+
+#### Barras blancas junto a la imagen en modo diurno
+
+En la entrada **ScreenOnAuto**, el espacio que la imagen no llena muestra el fondo del propio Android Auto, que es claro en modo diurno. Activa [**Duplicación dibujada por la app**](/docs/es/settings/#self_draw) y las barras serán negras a partir del próximo inicio de la duplicación.
+
+#### Una app muestra una barra negra a un lado en horizontal
+
+Si las demás apps llenan la pantalla, la barra suele ser el recorte de la cámara del teléfono: Android deja esa franja en negro en las apps que no dibujan en ella. En los Samsung, abre la opción del recorte de la cámara en **Ajustes → Pantalla** y pon esa app a pantalla completa.
+
+#### El sonido va por detrás de la imagen
+
+Activa [**Duplicación dibujada por la app**](/docs/es/settings/#self_draw) y después retrasa la imagen con [**Retraso de vídeo**](/docs/es/settings/#video_delay) hasta que coincidan.
+
+#### Arrastrar no hace nada o empieza en el centro de la pantalla
+
+En la entrada **ScreenOnAuto**, Android Auto le dice a la app cuánto se ha movido el dedo, pero no dónde empezó. Toca primero el punto, espera alrededor de medio segundo y arrastra; o usa **ScreenOnAuto (Legacy)**, donde el deslizamiento empieza bajo el dedo. Más detalles: [**Reenvío táctil**](/docs/es/settings/#accessibility_access).
 
 #### El Google Maps de Android Auto se pone negro durante la duplicación
 

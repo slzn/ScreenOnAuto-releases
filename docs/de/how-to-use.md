@@ -129,10 +129,25 @@ stimmt das Bild wieder (ist **Ausrichtung sperren** aktiv, hebe die Sperre vorhe
 
 - Aktiviere [**Einstellungen → Erweitert → Feste Spiegelungsgröße**](/docs/de/settings/#nav_fixed_size). Die Spiegelung
   behält dann ihre Größe statt zu verzerren (ein Teil kann verdeckt sein). Gilt nur für den Vollbild-Eintrag <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Aktiviere [**Einstellungen → Erweitert → Selbstgezeichnete Spiegelung
-  (experimentell)**](/docs/de/settings/#self_draw). Die App zeichnet das Bild der Spiegelung dann selbst, statt es vom
+- Aktiviere [**Einstellungen → Erweitert → Selbstgezeichnete Spiegelung**](/docs/de/settings/#self_draw). Die App zeichnet das Bild der Spiegelung dann selbst, statt es vom
   System skalieren zu lassen, sodass es in der geteilten Ansicht nicht mehr verzerrt. Das kostet etwas mehr Akku und greift beim nächsten Start der Spiegelung.
   [**Telefonbildschirm an das Auto anpassen**](/docs/de/settings/#root_display_override) (Privilegierte Funktionen) löst dasselbe Problem auf andere Weise; beide können gleichzeitig aktiv sein.
+
+#### Weiße Balken neben dem Bild im Tagmodus
+
+Beim Eintrag **ScreenOnAuto** ist dort, wo das Bild die Fläche nicht füllt, der Hintergrund von Android Auto zu sehen, und der ist im Tagmodus hell. Schalte [**Selbstgezeichnete Spiegelung**](/docs/de/settings/#self_draw) ein, dann sind die Balken ab dem nächsten Start der Spiegelung schwarz.
+
+#### Eine App hat im Querformat seitlich einen schwarzen Balken
+
+Wenn andere Apps den Bildschirm füllen, ist der Balken meist die Kameraaussparung des Telefons: Android lässt diesen Streifen bei Apps schwarz, die ihn nicht nutzen. Öffne auf Samsung-Telefonen unter **Einstellungen → Anzeige** die Einstellung zur Kameraaussparung und stelle diese App auf Vollbild.
+
+#### Der Ton hinkt dem Bild hinterher
+
+Schalte [**Selbstgezeichnete Spiegelung**](/docs/de/settings/#self_draw) ein und verzögere das Bild dann mit [**Videoverzögerung**](/docs/de/settings/#video_delay), bis beides zusammenpasst.
+
+#### Ziehen bewirkt nichts oder beginnt in der Bildschirmmitte
+
+Beim Eintrag **ScreenOnAuto** teilt Android Auto der App mit, wie weit gezogen wurde, aber nicht, wo es begann. Tippe zuerst auf die Stelle, warte etwa eine halbe Sekunde und ziehe dann; oder nutze **ScreenOnAuto (Legacy)**, wo das Wischen unter deinem Finger beginnt. Mehr dazu: [**Touch-Weiterleitung**](/docs/de/settings/#accessibility_access).
 
 #### Google Maps in Android Auto wird während der Spiegelung schwarz
 

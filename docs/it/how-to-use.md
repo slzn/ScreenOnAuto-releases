@@ -130,10 +130,25 @@ impostazioni possono anche risolverlo:
 - Attiva [**Impostazioni → Avanzate → Dimensione fissa del mirroring**](/docs/it/settings/#nav_fixed_size). Il mirroring
   mantiene così le sue dimensioni invece di distorcersi (una parte può restare
   nascosta). Si applica solo alla voce a schermo intero <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span>.
-- Attiva [**Impostazioni → Avanzate → Immagine del mirroring disegnata dall'app
-  (sperimentale)**](/docs/it/settings/#self_draw). L'app disegna allora da sé l'immagine del mirroring invece di
+- Attiva [**Impostazioni → Avanzate → Immagine del mirroring disegnata dall'app**](/docs/it/settings/#self_draw). L'app disegna allora da sé l'immagine del mirroring invece di
   lasciarne il ridimensionamento al sistema, così non si distorce più nella vista divisa. Consuma un po' più di batteria e ha effetto al
   prossimo avvio del mirroring. [**Adattare lo schermo del telefono a quello dell'auto**](/docs/it/settings/#root_display_override) (Funzioni privilegiate) risolve lo stesso problema in un altro modo, e le due funzioni possono essere attive insieme.
+
+#### Barre bianche accanto all'immagine in modalità giorno
+
+Con la voce **ScreenOnAuto**, lo spazio che l'immagine non riempie mostra lo sfondo di Android Auto, che in modalità giorno è chiaro. Attiva [**Immagine del mirroring disegnata dall'app**](/docs/it/settings/#self_draw) e le barre saranno nere dal prossimo avvio del mirroring.
+
+#### Un'app ha una barra nera di lato in orizzontale
+
+Se le altre app riempiono lo schermo, di solito la barra è il ritaglio della fotocamera del telefono: Android lascia nera quella striscia per le app che non la usano. Sui telefoni Samsung apri l'impostazione del ritaglio della fotocamera in **Impostazioni → Schermo** e imposta quell'app a schermo intero.
+
+#### L'audio è in ritardo rispetto all'immagine
+
+Attiva [**Immagine del mirroring disegnata dall'app**](/docs/it/settings/#self_draw), poi ritarda l'immagine con [**Ritardo video**](/docs/it/settings/#video_delay) finché i due non coincidono.
+
+#### Il trascinamento non fa nulla o parte dal centro dello schermo
+
+Con la voce **ScreenOnAuto**, Android Auto comunica all'app di quanto si è mosso il dito, ma non da dove è partito. Tocca prima il punto, aspetta circa mezzo secondo e poi trascina; oppure usa **ScreenOnAuto (Legacy)**, dove lo scorrimento parte da sotto il dito. Dettagli: [**Inoltro tocco**](/docs/it/settings/#accessibility_access).
 
 #### Google Maps di Android Auto diventa nero durante il mirroring
 

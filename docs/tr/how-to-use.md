@@ -127,10 +127,26 @@ bunu düzeltebilir:
 
 - [**Ayarlar → Gelişmiş → Sabit yansıtma boyutu**](/docs/tr/settings/#nav_fixed_size)'nu açın. Yansıtma bozulmak yerine
   boyutunu korur (bir kısmı gizlenebilir). Yalnızca tam ekran <span class="icon-name"><img src="/images/icon_launcher.png" width="20" align="middle" alt=""> **ScreenOnAuto**</span> girişi için geçerlidir.
-- [**Ayarlar → Gelişmiş → Uygulamanın çizdiği yansıtma (deneysel)**](/docs/tr/settings/#self_draw) seçeneğini açın.
+- [**Ayarlar → Gelişmiş → Uygulamanın çizdiği yansıtma**](/docs/tr/settings/#self_draw) seçeneğini açın.
   Uygulama bu durumda ölçeklendirmeyi sisteme bırakmak yerine yansıtma görüntüsünü
   kendisi çizer; böylece görüntü bölünmüş görünümde artık bozulmaz. Biraz daha
   fazla pil tüketir ve yansıtma bir sonraki başlatılışında etkinleşir. [**Telefon ekranını araca uydur**](/docs/tr/settings/#root_display_override) (Ayrıcalıklı özellikler) aynı sorunu farklı bir yolla çözer ve ikisi birlikte açık olabilir.
+
+#### Gündüz modunda görüntünün yanında beyaz çubuklar
+
+**ScreenOnAuto** girişinde, görüntünün doldurmadığı alanda Android Auto'nun kendi arka planı görünür; bu arka plan gündüz modunda açık renklidir. [**Uygulamanın çizdiği yansıtma**](/docs/tr/settings/#self_draw) seçeneğini açın; yansıtma bir sonraki başlatılışından itibaren çubuklar siyah olur.
+
+#### Bir uygulamada yatayken yanda siyah çubuk var
+
+Diğer uygulamalar ekranı dolduruyorsa bu çubuk genellikle telefonun kamera çentiğidir: Android, bu şeridi kullanmayan uygulamalarda orayı siyah bırakır. Samsung telefonlarda **Ayarlar → Ekran** altındaki kamera çentiği ayarını açıp o uygulamayı tam ekran yapın.
+
+#### Ses görüntünün gerisinde kalıyor
+
+[**Uygulamanın çizdiği yansıtma**](/docs/tr/settings/#self_draw) seçeneğini açın, ardından ikisi eşleşene kadar görüntüyü [**Görüntü gecikmesi**](/docs/tr/settings/#video_delay) ile geciktirin.
+
+#### Sürükleme çalışmıyor veya ekranın ortasından başlıyor
+
+**ScreenOnAuto** girişinde Android Auto, uygulamaya parmağın ne kadar hareket ettiğini bildirir ama nereden başladığını bildirmez. Önce ilgili noktaya dokunun, yaklaşık yarım saniye bekleyin, sonra sürükleyin; ya da kaydırmanın parmağınızın altından başladığı **ScreenOnAuto (Legacy)** girişini kullanın. Ayrıntılar: [**Dokunma Aktarımı**](/docs/tr/settings/#accessibility_access).
 
 #### Yansıtma sırasında Android Auto'daki Google Haritalar siyah ekrana dönüyor
 
