@@ -271,4 +271,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">W samochodzie widać „%1$s”</string>
     <string name="shortcut_car_icon_only">W samochodzie tylko ikona</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Przytnij dublowanie</string>
+    <string name="pref_mirror_crop_summary">Odcina krawędzie obrazu telefonu i powiększa resztę</string>
+    <string name="crop_enable">Użyj tego przycięcia</string>
+    <string name="crop_shape_title">Kształt ekranu</string>
+    <string name="crop_shape_original">Własny telefonu</string>
+    <string name="crop_shape_nav">Dopasowany do samochodu: dublowanie ScreenOnAuto</string>
+    <string name="crop_shape_legacy">Dopasowany do samochodu: dublowanie Legacy</string>
+    <string name="crop_edge_top">Góra</string>
+    <string name="crop_edge_bottom">Dół</string>
+    <string name="crop_edge_left">Lewa</string>
+    <string name="crop_edge_right">Prawa</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: przytnij mniej</string>
+    <string name="crop_more">%1$s: przytnij więcej</string>
+    <string name="crop_pick_screenshot">Wybierz zrzut ekranu</string>
+    <string name="crop_pick_hint">Wybierz zrzut ekranu, aby zobaczyć dokładnie, co zostanie odcięte. Nie jest zapisywany</string>
+    <string name="crop_pick_hint_matched">Wybierz zrzut ekranu zrobiony podczas dublowania, gdy telefon ma ten kształt. Nie jest zapisywany</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">Zrzut ekranu (%1$d×%2$d) nie został zrobiony przy tym kształcie i orientacji ekranu</string>
+    <string name="crop_shot_failed">Nie można otworzyć obrazu</string>
+    <string name="crop_size_unknown">Rozmiar ekranu samochodu nie jest jeszcze znany. Otwórz raz to dublowanie w samochodzie lub wpisz rozmiar w „%1$s”</string>
+    <string name="crop_copy_original">Kopiuj z własnego kształtu telefonu</string>
+    <string name="crop_clear_all">Wyczyść wszystko</string>
+    <string name="crop_next_start">Rysowanie dublowania w aplikacji nie jest jeszcze używane. Przycięcie zadziała od następnego uruchomienia dublowania</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Dublowanie na zestawie wskaźników</string>
+    <string name="pref_cluster_mirror_summary">Pokazuje telefon także na zestawie wskaźników</string>
+    <string name="pref_cluster_mirror_seen">Zestaw wskaźników %1$d×%2$d</string>
+    <string name="cluster_hint">Zestaw wskaźników pokazuje telefon po otwarciu ScreenOnAuto (nie Legacy) w samochodzie</string>
+    <string name="cluster_preview_label">Na zestawie wskaźników</string>
 </resources>

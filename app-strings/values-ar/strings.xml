@@ -273,4 +273,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">يظهر في السيارة «%1$s»</string>
     <string name="shortcut_car_icon_only">في السيارة الأيقونة فقط</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">اقتصاص النسخ المطابق</string>
+    <string name="pref_mirror_crop_summary">يقص حواف صورة الهاتف ويكبّر الباقي</string>
+    <string name="crop_enable">استخدام هذا الاقتصاص</string>
+    <string name="crop_shape_title">شكل الشاشة</string>
+    <string name="crop_shape_original">شكل الهاتف الأصلي</string>
+    <string name="crop_shape_nav">مطابق للسيارة: النسخ المطابق ScreenOnAuto</string>
+    <string name="crop_shape_legacy">مطابق للسيارة: النسخ المطابق Legacy</string>
+    <string name="crop_edge_top">أعلى</string>
+    <string name="crop_edge_bottom">أسفل</string>
+    <string name="crop_edge_left">يسار</string>
+    <string name="crop_edge_right">يمين</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: اقتصاص أقل</string>
+    <string name="crop_more">%1$s: اقتصاص أكثر</string>
+    <string name="crop_pick_screenshot">اختيار لقطة شاشة</string>
+    <string name="crop_pick_hint">اختر لقطة شاشة لترى الجزء المقصوص بالضبط. لا يتم حفظها</string>
+    <string name="crop_pick_hint_matched">اختر لقطة شاشة التُقطت أثناء النسخ المطابق عندما يكون الهاتف بهذا الشكل. لا يتم حفظها</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">لم تُلتقط لقطة الشاشة (%1$d×%2$d) بشكل الشاشة واتجاهها هذين</string>
+    <string name="crop_shot_failed">تعذر فتح الصورة</string>
+    <string name="crop_size_unknown">حجم شاشة السيارة غير معروف بعد. افتح هذا النسخ المطابق على السيارة مرة واحدة، أو أدخل الحجم في «%1$s»</string>
+    <string name="crop_copy_original">نسخ من شكل الهاتف الأصلي</string>
+    <string name="crop_clear_all">مسح الكل</string>
+    <string name="crop_next_start">النسخ المطابق المرسوم داخل التطبيق غير مستخدم بعد. يسري الاقتصاص عند بدء النسخ المطابق التالي</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">النسخ المطابق على لوحة العدادات</string>
+    <string name="pref_cluster_mirror_summary">عرض شاشة الهاتف على لوحة العدادات أيضًا</string>
+    <string name="pref_cluster_mirror_seen">لوحة العدادات %1$d×%2$d</string>
+    <string name="cluster_hint">تعرض لوحة العدادات شاشة الهاتف بعد فتح ScreenOnAuto (وليس Legacy) في السيارة</string>
+    <string name="cluster_preview_label">على لوحة العدادات</string>
 </resources>

@@ -269,4 +269,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">No carro aparece “%1$s”</string>
     <string name="shortcut_car_icon_only">No carro aparece só o ícone</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Cortar o espelhamento</string>
+    <string name="pref_mirror_crop_summary">Corta as bordas da imagem do telefone e amplia o restante</string>
+    <string name="crop_enable">Usar este corte</string>
+    <string name="crop_shape_title">Formato da tela</string>
+    <string name="crop_shape_original">O do próprio telefone</string>
+    <string name="crop_shape_nav">Ajustado ao carro: espelhamento ScreenOnAuto</string>
+    <string name="crop_shape_legacy">Ajustado ao carro: espelhamento Legacy</string>
+    <string name="crop_edge_top">Em cima</string>
+    <string name="crop_edge_bottom">Embaixo</string>
+    <string name="crop_edge_left">Esquerda</string>
+    <string name="crop_edge_right">Direita</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: cortar menos</string>
+    <string name="crop_more">%1$s: cortar mais</string>
+    <string name="crop_pick_screenshot">Escolher uma captura</string>
+    <string name="crop_pick_hint">Escolha uma captura de tela para ver exatamente o que é cortado. Ela não é salva</string>
+    <string name="crop_pick_hint_matched">Escolha uma captura feita durante o espelhamento, quando o telefone está neste formato. Ela não é salva</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">A captura (%1$d×%2$d) não foi feita com este formato e orientação de tela</string>
+    <string name="crop_shot_failed">Não foi possível abrir a imagem</string>
+    <string name="crop_size_unknown">O tamanho da tela do carro ainda não é conhecido. Abra este espelhamento uma vez no carro ou informe o tamanho em “%1$s”</string>
+    <string name="crop_copy_original">Copiar do formato do próprio telefone</string>
+    <string name="crop_clear_all">Limpar tudo</string>
+    <string name="crop_next_start">O espelhamento desenhado pelo app ainda não está em uso. O corte vale a partir do próximo início do espelhamento</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Espelhamento no painel de instrumentos</string>
+    <string name="pref_cluster_mirror_summary">Mostra o telefone também no painel de instrumentos</string>
+    <string name="pref_cluster_mirror_seen">Painel de instrumentos %1$d×%2$d</string>
+    <string name="cluster_hint">O painel mostra o telefone depois que o ScreenOnAuto (não o Legacy) é aberto no carro</string>
+    <string name="cluster_preview_label">No painel de instrumentos</string>
 </resources>

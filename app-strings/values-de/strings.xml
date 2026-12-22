@@ -269,4 +269,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Im Auto steht „%1$s“</string>
     <string name="shortcut_car_icon_only">Im Auto nur das Symbol</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Spiegelung zuschneiden</string>
+    <string name="pref_mirror_crop_summary">Schneidet die Ränder des Telefonbilds ab und vergrößert den Rest</string>
+    <string name="crop_enable">Zuschnitt verwenden</string>
+    <string name="crop_shape_title">Bildschirmform</string>
+    <string name="crop_shape_original">Die des Telefons</string>
+    <string name="crop_shape_nav">An das Auto angepasst: Spiegelung ScreenOnAuto</string>
+    <string name="crop_shape_legacy">An das Auto angepasst: Spiegelung Legacy</string>
+    <string name="crop_edge_top">Oben</string>
+    <string name="crop_edge_bottom">Unten</string>
+    <string name="crop_edge_left">Links</string>
+    <string name="crop_edge_right">Rechts</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: weniger abschneiden</string>
+    <string name="crop_more">%1$s: mehr abschneiden</string>
+    <string name="crop_pick_screenshot">Screenshot auswählen</string>
+    <string name="crop_pick_hint">Wähle einen Screenshot, um genau zu sehen, was abgeschnitten wird. Er wird nicht gespeichert</string>
+    <string name="crop_pick_hint_matched">Wähle einen Screenshot, der während der Spiegelung in dieser Form des Telefonbildschirms entstanden ist. Er wird nicht gespeichert</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">Der Screenshot (%1$d×%2$d) wurde nicht in dieser Bildschirmform und Ausrichtung aufgenommen</string>
+    <string name="crop_shot_failed">Das Bild konnte nicht geöffnet werden</string>
+    <string name="crop_size_unknown">Die Größe des Autobildschirms ist noch nicht bekannt. Öffne diese Spiegelung einmal im Auto oder gib die Größe unter „%1$s“ ein</string>
+    <string name="crop_copy_original">Von der Form des Telefons kopieren</string>
+    <string name="crop_clear_all">Alles löschen</string>
+    <string name="crop_next_start">Die selbstgezeichnete Spiegelung ist noch nicht aktiv. Der Zuschnitt gilt ab dem nächsten Start der Spiegelung</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Spiegelung im Kombiinstrument</string>
+    <string name="pref_cluster_mirror_summary">Zeigt das Telefon zusätzlich im Kombiinstrument</string>
+    <string name="pref_cluster_mirror_seen">Kombiinstrument %1$d×%2$d</string>
+    <string name="cluster_hint">Das Kombiinstrument zeigt das Telefon, sobald ScreenOnAuto (nicht Legacy) im Auto geöffnet wurde</string>
+    <string name="cluster_preview_label">Im Kombiinstrument</string>
 </resources>

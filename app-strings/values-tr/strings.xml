@@ -269,4 +269,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Araçta “%1$s” görünür</string>
     <string name="shortcut_car_icon_only">Araçta yalnızca simge</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Yansıtmayı kırp</string>
+    <string name="pref_mirror_crop_summary">Telefon görüntüsünün kenarlarını keser, kalanını büyütür</string>
+    <string name="crop_enable">Bu kırpmayı kullan</string>
+    <string name="crop_shape_title">Ekran şekli</string>
+    <string name="crop_shape_original">Telefonun kendi şekli</string>
+    <string name="crop_shape_nav">Araca uydurulmuş: ScreenOnAuto yansıtması</string>
+    <string name="crop_shape_legacy">Araca uydurulmuş: Legacy yansıtması</string>
+    <string name="crop_edge_top">Üst</string>
+    <string name="crop_edge_bottom">Alt</string>
+    <string name="crop_edge_left">Sol</string>
+    <string name="crop_edge_right">Sağ</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: daha az kırp</string>
+    <string name="crop_more">%1$s: daha çok kırp</string>
+    <string name="crop_pick_screenshot">Ekran görüntüsü seç</string>
+    <string name="crop_pick_hint">Tam olarak nelerin kesildiğini görmek için bir ekran görüntüsü seçin. Kaydedilmez</string>
+    <string name="crop_pick_hint_matched">Yansıtma sırasında, telefon bu şekildeyken alınmış bir ekran görüntüsü seçin. Kaydedilmez</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">Ekran görüntüsü (%1$d×%2$d) bu ekran şeklinde ve yönünde alınmamış</string>
+    <string name="crop_shot_failed">Resim açılamadı</string>
+    <string name="crop_size_unknown">Araç ekranının boyutu henüz bilinmiyor. Bu yansıtmayı araçta bir kez açın veya boyutu “%1$s” bölümüne girin</string>
+    <string name="crop_copy_original">Telefonun kendi şeklinden kopyala</string>
+    <string name="crop_clear_all">Tümünü temizle</string>
+    <string name="crop_next_start">Uygulamanın çizdiği yansıtma henüz kullanılmıyor. Kırpma, bir sonraki yansıtma başlangıcında geçerli olur</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Gösterge paneline yansıtma</string>
+    <string name="pref_cluster_mirror_summary">Telefonu gösterge panelinde de gösterir</string>
+    <string name="pref_cluster_mirror_seen">Gösterge paneli %1$d×%2$d</string>
+    <string name="cluster_hint">Gösterge paneli, araçta ScreenOnAuto (Legacy değil) açıldıktan sonra telefonu gösterir</string>
+    <string name="cluster_preview_label">Gösterge panelindeki görünüm</string>
 </resources>

@@ -299,4 +299,39 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Shows \"%1$s\" on the car</string>
     <string name="shortcut_car_icon_only">Icon only on the car</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Crop the mirror</string>
+    <string name="pref_mirror_crop_summary">Cuts off the edges of the phone\'s picture and enlarges the rest</string>
+    <string name="crop_enable">Use this crop</string>
+    <string name="crop_shape_title">Screen shape</string>
+    <string name="crop_shape_original">The phone\'s own</string>
+    <string name="crop_shape_nav">Matched to the car: ScreenOnAuto mirror</string>
+    <string name="crop_shape_legacy">Matched to the car: Legacy mirror</string>
+    <string name="crop_px" translatable="false">%1$d px</string>
+    <string name="crop_edge_top">Top</string>
+    <string name="crop_edge_bottom">Bottom</string>
+    <string name="crop_edge_left">Left</string>
+    <string name="crop_edge_right">Right</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: crop less</string>
+    <string name="crop_more">%1$s: crop more</string>
+    <string name="crop_pick_screenshot">Choose a screenshot</string>
+    <string name="crop_pick_hint">Choose a screenshot to see exactly what is cut off. It is not saved</string>
+    <string name="crop_pick_hint_matched">Choose a screenshot taken while mirroring, when the phone has this shape. It is not saved</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">The screenshot (%1$d×%2$d) was not taken in this screen shape and orientation</string>
+    <string name="crop_shot_failed">Could not open the picture</string>
+    <string name="crop_size_unknown">The car\'s screen size is not known yet. Open this mirror on the car once, or enter the size under \"%1$s\"</string>
+    <string name="crop_copy_original">Copy from the phone\'s own shape</string>
+    <string name="crop_clear_all">Clear all</string>
+    <string name="crop_next_start">Self-drawn mirror is not in use yet. The crop takes effect the next time mirroring starts</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Instrument cluster mirror</string>
+    <string name="pref_cluster_mirror_summary">Shows the phone on the instrument cluster as well</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
+    <string name="pref_cluster_mirror_seen">Instrument cluster %1$d×%2$d</string>
+    <string name="cluster_hint">The cluster shows the phone once ScreenOnAuto (not Legacy) has been opened on the car</string>
+    <string name="cluster_preview_label">On the cluster</string>
 </resources>

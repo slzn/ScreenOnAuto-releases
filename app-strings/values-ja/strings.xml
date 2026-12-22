@@ -268,4 +268,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">車には「%1$s」と表示</string>
     <string name="shortcut_car_icon_only">車にはアイコンのみ表示</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">ミラーの切り抜き</string>
+    <string name="pref_mirror_crop_summary">スマホ画面の端を切り取り、残りを拡大します</string>
+    <string name="crop_enable">この切り抜きを使う</string>
+    <string name="crop_shape_title">画面の形</string>
+    <string name="crop_shape_original">スマホ本来の形</string>
+    <string name="crop_shape_nav">車に合わせた形：ScreenOnAuto ミラー</string>
+    <string name="crop_shape_legacy">車に合わせた形：Legacy ミラー</string>
+    <string name="crop_edge_top">上</string>
+    <string name="crop_edge_bottom">下</string>
+    <string name="crop_edge_left">左</string>
+    <string name="crop_edge_right">右</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s：切り取りを減らす</string>
+    <string name="crop_more">%1$s：切り取りを増やす</string>
+    <string name="crop_pick_screenshot">スクリーンショットを選択</string>
+    <string name="crop_pick_hint">スクリーンショットを選ぶと、実際に切り取られる部分を確認できます。画像は保存されません</string>
+    <string name="crop_pick_hint_matched">ミラーリング中、スマホがこの形のときに撮ったスクリーンショットを選んでください。画像は保存されません</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">このスクリーンショット（%1$d×%2$d）は、現在の画面の形と向きで撮ったものではありません</string>
+    <string name="crop_shot_failed">画像を開けませんでした</string>
+    <string name="crop_size_unknown">車の画面サイズがまだわかりません。車でこのミラーを一度開くか、「%1$s」でサイズを入力してください</string>
+    <string name="crop_copy_original">スマホ本来の形の設定をコピー</string>
+    <string name="crop_clear_all">すべてクリア</string>
+    <string name="crop_next_start">独自描画ミラーはまだ使われていません。切り抜きは次にミラーリングを開始したときに有効になります</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">メーターパネルのミラー</string>
+    <string name="pref_cluster_mirror_summary">スマホの画面をメーターパネルにも表示</string>
+    <string name="pref_cluster_mirror_seen">メーターパネル %1$d×%2$d</string>
+    <string name="cluster_hint">車の画面で ScreenOnAuto（Legacy ではない方）を開くと、メーターパネルにスマホの画面が表示されます</string>
+    <string name="cluster_preview_label">メーターパネルでの表示</string>
 </resources>

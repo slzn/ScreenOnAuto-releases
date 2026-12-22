@@ -268,4 +268,37 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">บนรถแสดง “%1$s”</string>
     <string name="shortcut_car_icon_only">บนรถแสดงเฉพาะไอคอน</string>
+
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">ครอบตัดภาพสะท้อนหน้าจอ</string>
+    <string name="pref_mirror_crop_summary">ตัดขอบภาพโทรศัพท์ออกแล้วขยายส่วนที่เหลือ</string>
+    <string name="crop_enable">ใช้การครอบตัดนี้</string>
+    <string name="crop_shape_title">รูปทรงหน้าจอ</string>
+    <string name="crop_shape_original">รูปทรงเดิมของโทรศัพท์</string>
+    <string name="crop_shape_nav">ปรับให้เข้ากับรถ: สะท้อนหน้าจอ ScreenOnAuto</string>
+    <string name="crop_shape_legacy">ปรับให้เข้ากับรถ: สะท้อนหน้าจอ Legacy</string>
+    <string name="crop_edge_top">บน</string>
+    <string name="crop_edge_bottom">ล่าง</string>
+    <string name="crop_edge_left">ซ้าย</string>
+    <string name="crop_edge_right">ขวา</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: ตัดน้อยลง</string>
+    <string name="crop_more">%1$s: ตัดมากขึ้น</string>
+    <string name="crop_pick_screenshot">เลือกภาพหน้าจอ</string>
+    <string name="crop_pick_hint">เลือกภาพหน้าจอเพื่อดูส่วนที่ถูกตัดออกจริง ระบบจะไม่บันทึกภาพนี้</string>
+    <string name="crop_pick_hint_matched">เลือกภาพหน้าจอที่ถ่ายขณะสะท้อนหน้าจอและโทรศัพท์มีรูปทรงนี้ ระบบจะไม่บันทึกภาพนี้</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">ภาพหน้าจอ (%1$d×%2$d) ไม่ได้ถ่ายในรูปทรงและแนวหน้าจอนี้</string>
+    <string name="crop_shot_failed">เปิดรูปภาพไม่ได้</string>
+    <string name="crop_size_unknown">ยังไม่ทราบขนาดหน้าจอรถ เปิดการสะท้อนหน้าจอนี้บนรถหนึ่งครั้ง หรือป้อนขนาดใน “%1$s”</string>
+    <string name="crop_copy_original">คัดลอกจากรูปทรงเดิมของโทรศัพท์</string>
+    <string name="crop_clear_all">ล้างทั้งหมด</string>
+    <string name="crop_next_start">ยังไม่ได้ใช้การวาดภาพเอง การครอบตัดจะมีผลเมื่อเริ่มสะท้อนหน้าจอครั้งถัดไป</string>
+
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">สะท้อนหน้าจอบนแผงหน้าปัด</string>
+    <string name="pref_cluster_mirror_summary">แสดงหน้าจอโทรศัพท์บนแผงหน้าปัดด้วย</string>
+    <string name="pref_cluster_mirror_seen">แผงหน้าปัด %1$d×%2$d</string>
+    <string name="cluster_hint">แผงหน้าปัดจะแสดงหน้าจอโทรศัพท์หลังจากเปิด ScreenOnAuto (ไม่ใช่ Legacy) บนจอรถ</string>
+    <string name="cluster_preview_label">ภาพบนแผงหน้าปัด</string>
 </resources>
