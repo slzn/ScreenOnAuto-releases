@@ -269,4 +269,36 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">In de auto staat “%1$s”</string>
     <string name="shortcut_car_icon_only">In de auto alleen het pictogram</string>
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Spiegelbeeld bijsnijden</string>
+    <string name="pref_mirror_crop_summary">Snijdt de randen van het telefoonbeeld af en vergroot de rest</string>
+    <string name="crop_enable">Bijsnijden gebruiken</string>
+    <string name="crop_shape_title">Schermvorm</string>
+    <string name="crop_shape_original">Die van de telefoon zelf</string>
+    <string name="crop_shape_nav">Afgestemd op de auto: spiegelen ScreenOnAuto</string>
+    <string name="crop_shape_legacy">Afgestemd op de auto: spiegelen Legacy</string>
+    <string name="crop_edge_top">Boven</string>
+    <string name="crop_edge_bottom">Onder</string>
+    <string name="crop_edge_left">Links</string>
+    <string name="crop_edge_right">Rechts</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s: minder afsnijden</string>
+    <string name="crop_more">%1$s: meer afsnijden</string>
+    <string name="crop_pick_screenshot">Schermafbeelding kiezen</string>
+    <string name="crop_pick_hint">Kies een schermafbeelding om precies te zien wat er wordt afgesneden. Die wordt niet opgeslagen</string>
+    <string name="crop_pick_hint_matched">Kies een schermafbeelding die tijdens het spiegelen is gemaakt, toen de telefoon deze vorm had. Die wordt niet opgeslagen</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">De schermafbeelding (%1$d×%2$d) is niet in deze schermvorm en stand gemaakt</string>
+    <string name="crop_shot_failed">Kan de afbeelding niet openen</string>
+    <string name="crop_size_unknown">Het formaat van het autoscherm is nog niet bekend. Open dit spiegelbeeld één keer in de auto of voer het formaat in bij “%1$s”</string>
+    <string name="crop_copy_original">Kopiëren van de vorm van de telefoon</string>
+    <string name="crop_clear_all">Alles wissen</string>
+    <string name="crop_next_start">Het zelfgetekende spiegelbeeld is nog niet in gebruik. Bijsnijden geldt vanaf de volgende keer spiegelen</string>
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Spiegelen op het instrumentenpaneel</string>
+    <string name="pref_cluster_mirror_summary">Toont de telefoon ook op het instrumentenpaneel</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
+    <string name="pref_cluster_mirror_seen">Instrumentenpaneel %1$d×%2$d</string>
+    <string name="cluster_hint">Het instrumentenpaneel toont de telefoon zodra ScreenOnAuto (niet Legacy) in de auto is geopend</string>
+    <string name="cluster_preview_label">Op het instrumentenpaneel</string>
 </resources>
