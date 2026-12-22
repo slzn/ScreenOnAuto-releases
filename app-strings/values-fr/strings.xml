@@ -269,4 +269,36 @@
     <!-- Launch-shortcut rows: what the car shows for a set shortcut. -->
     <string name="shortcut_car_label">Affiche «&#160;%1$s&#160;» dans la voiture</string>
     <string name="shortcut_car_icon_only">Icône seule dans la voiture</string>
+    <!-- The crop page (MirrorCropActivity). -->
+    <string name="pref_mirror_crop_title">Rogner la duplication</string>
+    <string name="pref_mirror_crop_summary">Coupe les bords de l\'image du téléphone et agrandit le reste</string>
+    <string name="crop_enable">Utiliser ce rognage</string>
+    <string name="crop_shape_title">Forme de l\'écran</string>
+    <string name="crop_shape_original">Celle du téléphone</string>
+    <string name="crop_shape_nav">Adaptée à la voiture&#160;: duplication ScreenOnAuto</string>
+    <string name="crop_shape_legacy">Adaptée à la voiture&#160;: duplication Legacy</string>
+    <string name="crop_edge_top">Haut</string>
+    <string name="crop_edge_bottom">Bas</string>
+    <string name="crop_edge_left">Gauche</string>
+    <string name="crop_edge_right">Droite</string>
+    <!-- Screen reader labels of the − and + buttons; %1$s is one of the edge names above. -->
+    <string name="crop_less">%1$s&#160;: rogner moins</string>
+    <string name="crop_more">%1$s&#160;: rogner plus</string>
+    <string name="crop_pick_screenshot">Choisir une capture</string>
+    <string name="crop_pick_hint">Choisissez une capture d\'écran pour voir exactement ce qui est coupé. Elle n\'est pas enregistrée</string>
+    <string name="crop_pick_hint_matched">Choisissez une capture faite pendant la duplication, quand le téléphone a cette forme. Elle n\'est pas enregistrée</string>
+    <!-- %1$d and %2$d are the screenshot's width and height. -->
+    <string name="crop_shot_mismatch">La capture (%1$d×%2$d) n\'a pas été faite avec cette forme et cette orientation d\'écran</string>
+    <string name="crop_shot_failed">Impossible d\'ouvrir l\'image</string>
+    <string name="crop_size_unknown">La taille de l\'écran de la voiture n\'est pas encore connue. Ouvrez une fois cette duplication dans la voiture ou saisissez la taille dans «&#160;%1$s&#160;»</string>
+    <string name="crop_copy_original">Copier depuis la forme du téléphone</string>
+    <string name="crop_clear_all">Tout effacer</string>
+    <string name="crop_next_start">La duplication dessinée par l\'application n\'est pas encore active. Le rognage prendra effet au prochain démarrage de la duplication</string>
+    <!-- The instrument cluster: its row on the Advanced page, and its page. -->
+    <string name="pref_cluster_mirror_title">Duplication sur le combiné d\'instruments</string>
+    <string name="pref_cluster_mirror_summary">Affiche aussi le téléphone sur le combiné d\'instruments</string>
+    <!-- Its measured size in pixels, e.g. 800×480. -->
+    <string name="pref_cluster_mirror_seen">Combiné d\'instruments %1$d×%2$d</string>
+    <string name="cluster_hint">Le combiné affiche le téléphone une fois ScreenOnAuto (pas Legacy) ouvert dans la voiture</string>
+    <string name="cluster_preview_label">Sur le combiné d\'instruments</string>
 </resources>
