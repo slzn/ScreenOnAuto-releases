@@ -35,7 +35,7 @@ All of the following happens on your phone. Whatever leaves it goes only to your
 
 ### What is stored
 
-Your settings, and the phone's own values that the app puts back after mirroring (such as the screen size, theme or default launcher), are saved inside the app's own storage on your phone. Uninstalling the app deletes them. If Android backup is turned on, Android may include these settings in your own Google account backup, or copy them to a new phone when you transfer your data, as it does for most apps.
+Your settings, and the phone's own values that the app puts back after mirroring (such as the screen size, theme or default launcher), are saved inside the app's own storage on your phone. Uninstalling the app deletes them. If Android backup is turned on, Android may include these settings in your own Google account backup, or copy them to a new phone when you transfer your data, as it does for most apps. A screenshot you choose on a crop page is used only for the preview there and is not saved.
 
 ### Google Play
 

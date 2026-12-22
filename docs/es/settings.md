@@ -387,6 +387,6 @@ Uno por duplicación (el coche da a las dos duplicaciones áreas de distinto tam
 
 #### Densidad del teléfono {#phone_density}
 
-Opcional, una por duplicación (72–640 dpi). Los números más altos agrandan el texto y los botones en la pantalla del coche; los más bajos hacen que quepa más a la vez. Si la bajas tanto que el lado más corto del teléfono supera los 600dp, la mayoría de las apps y el sistema pasan a diseños de tableta (dos columnas, navegación lateral); el diálogo te avisa mientras escribes si eso va a ocurrir. Déjalo vacío para no cambiarla.
+Opcional, una por duplicación (72–640 dpi). Los números más altos agrandan el texto y los botones en la pantalla del coche; los más bajos hacen que quepa más a la vez. Si la bajas tanto que el lado más corto del teléfono supera los 600dp, la mayoría de las apps y el sistema pasan a diseños de tableta (dos columnas, navegación lateral); el diálogo te avisa mientras escribes si eso va a ocurrir. Déjalo vacío para no cambiarla. Funciona por sí sola: no hace falta activar [Ajustar la pantalla del teléfono a la del coche](#root_display_override).
 
 </div>

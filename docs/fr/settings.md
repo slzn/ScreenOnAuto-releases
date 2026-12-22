@@ -387,6 +387,6 @@ Une par duplication (la voiture attribue aux deux duplications des zones de tail
 
 #### Densité du téléphone {#phone_density}
 
-Facultatif, une par duplication (72–640 dpi). Plus le nombre est élevé, plus le texte et les boutons sont grands sur l'écran de la voiture ; plus il est bas, plus l'écran affiche de contenu à la fois. Si vous la baissez au point que le petit côté du téléphone dépasse 600dp, la plupart des apps et le système passent aux mises en page tablette (deux colonnes, navigation latérale) — la boîte de dialogue vous indique pendant la saisie si ce sera le cas. Laissez vide pour ne rien changer.
+Facultatif, une par duplication (72–640 dpi). Plus le nombre est élevé, plus le texte et les boutons sont grands sur l'écran de la voiture ; plus il est bas, plus l'écran affiche de contenu à la fois. Si vous la baissez au point que le petit côté du téléphone dépasse 600dp, la plupart des apps et le système passent aux mises en page tablette (deux colonnes, navigation latérale) — la boîte de dialogue vous indique pendant la saisie si ce sera le cas. Laissez vide pour ne rien changer. Elle fonctionne seule : [Adapter l'écran du téléphone à celui de la voiture](#root_display_override) n'a pas besoin d'être activé.
 
 </div>

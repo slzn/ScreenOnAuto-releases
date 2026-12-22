@@ -387,6 +387,6 @@ Satu untuk setiap pencerminan (mobil memberi kedua pencerminan area dengan ukura
 
 #### Kepadatan layar ponsel {#phone_density}
 
-Opsional, satu untuk setiap pencerminan (72–640 dpi). Angka lebih tinggi memperbesar teks dan tombol di layar mobil; angka lebih rendah memuat lebih banyak sekaligus. Jika diatur begitu rendah hingga sisi terpendek ponsel melewati 600dp, sebagian besar aplikasi dan sistem beralih ke tata letak tablet (dua kolom, navigasi samping) — dialog memberi tahu Anda saat mengetik apakah hal itu akan terjadi. Biarkan kosong agar tidak diubah.
+Opsional, satu untuk setiap pencerminan (72–640 dpi). Angka lebih tinggi memperbesar teks dan tombol di layar mobil; angka lebih rendah memuat lebih banyak sekaligus. Jika diatur begitu rendah hingga sisi terpendek ponsel melewati 600dp, sebagian besar aplikasi dan sistem beralih ke tata letak tablet (dua kolom, navigasi samping) — dialog memberi tahu Anda saat mengetik apakah hal itu akan terjadi. Biarkan kosong agar tidak diubah. Setelan ini bekerja sendiri: [Samakan layar ponsel dengan mobil](#root_display_override) tidak perlu diaktifkan.
 
 </div>

@@ -126,6 +126,7 @@ Sẵn sàng rồi? Xem **[Cách sử dụng](https://github.com/slzn/ScreenOnAut
 | Ghi màn hình (MediaProjection) | Phản chiếu màn hình |
 | Quyền truy cập thông báo | Proxy phiên đa phương tiện |
 | Hiển thị trên các ứng dụng khác | Tự động làm tối, Khóa hướng xoay & Làm tối ban đêm |
+| Sửa đổi các tùy chọn cài đặt hệ thống | Khóa hướng xoay trên Android 16 trở lên ở chế độ máy tính bảng |
 | Dịch vụ hỗ trợ tiếp cận | Chuyển tiếp cảm ứng & các nút Quay lại / Màn hình chính / Ứng dụng gần đây (không cần khi dùng tính năng đặc quyền) |
 
 > **Mẹo:** Để hộp thoại xin quyền Ghi màn hình không hiện ra mỗi lần mở, bạn có thể cấp trước quyền này qua ADB — xem [Cấp quyền phản chiếu qua ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Cấp-quyền-phản-chiếu-qua-ADB). Đây cũng là điều kiện để dùng **Chỉ phản chiếu ứng dụng này**.

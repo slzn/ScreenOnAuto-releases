@@ -387,6 +387,6 @@ One per mirror (the car gives the two mirrors differently sized areas). By defau
 
 #### Phone density {#phone_density}
 
-Optional, one per mirror (72–640 dpi). Higher numbers make text and buttons bigger on the car screen; lower numbers fit more on it at once. Set it so low that the phone's shortest side goes past 600dp and most apps and the system switch to tablet layouts (two columns, side navigation) — the dialog tells you as you type whether that will happen. Leave it blank to keep it unchanged.
+Optional, one per mirror (72–640 dpi). Higher numbers make text and buttons bigger on the car screen; lower numbers fit more on it at once. Set it so low that the phone's shortest side goes past 600dp and most apps and the system switch to tablet layouts (two columns, side navigation) — the dialog tells you as you type whether that will happen. Leave it blank to keep it unchanged. It works on its own: [Match the phone screen to the car](#root_display_override) does not have to be on.
 
 </div>

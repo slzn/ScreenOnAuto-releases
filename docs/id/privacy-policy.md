@@ -35,7 +35,7 @@ Semua hal di bawah ini terjadi di ponsel Anda. Apa pun yang keluar dari ponsel h
 
 ### Apa yang disimpan
 
-Pengaturan Anda, beserta nilai asli ponsel yang dikembalikan aplikasi setelah pencerminan (seperti ukuran layar, tema, atau peluncur default), disimpan di penyimpanan milik aplikasi di ponsel Anda. Menghapus aplikasi juga menghapusnya. Jika pencadangan Android aktif, Android dapat menyertakan pengaturan ini dalam cadangan Akun Google Anda sendiri, atau menyalinnya ke ponsel baru saat Anda memindahkan data, seperti pada kebanyakan aplikasi.
+Pengaturan Anda, beserta nilai asli ponsel yang dikembalikan aplikasi setelah pencerminan (seperti ukuran layar, tema, atau peluncur default), disimpan di penyimpanan milik aplikasi di ponsel Anda. Menghapus aplikasi juga menghapusnya. Jika pencadangan Android aktif, Android dapat menyertakan pengaturan ini dalam cadangan Akun Google Anda sendiri, atau menyalinnya ke ponsel baru saat Anda memindahkan data, seperti pada kebanyakan aplikasi. Screenshot yang Anda pilih di halaman pangkas hanya dipakai untuk pratinjau di halaman itu dan tidak disimpan.
 
 ### Google Play
 

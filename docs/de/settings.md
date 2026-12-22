@@ -387,6 +387,6 @@ Je eine pro Spiegelung (das Auto gibt den beiden Spiegelungen unterschiedlich gr
 
 #### Anzeigedichte des Telefons {#phone_density}
 
-Optional, je eine pro Spiegelung (72–640 dpi). Höhere Werte machen Text und Schaltflächen auf dem Autobildschirm größer; niedrigere zeigen mehr auf einmal. Stellst du sie so niedrig ein, dass die kürzeste Seite des Telefons über 600dp kommt, wechseln die meisten Apps und das System auf Tablet-Layouts (zwei Spalten, seitliche Navigation) – der Dialog sagt dir schon beim Tippen, ob das passiert. Leer lassen, um nichts zu ändern.
+Optional, je eine pro Spiegelung (72–640 dpi). Höhere Werte machen Text und Schaltflächen auf dem Autobildschirm größer; niedrigere zeigen mehr auf einmal. Stellst du sie so niedrig ein, dass die kürzeste Seite des Telefons über 600dp kommt, wechseln die meisten Apps und das System auf Tablet-Layouts (zwei Spalten, seitliche Navigation) – der Dialog sagt dir schon beim Tippen, ob das passiert. Leer lassen, um nichts zu ändern. Sie wirkt auch allein: [Telefonbildschirm an das Auto anpassen](#root_display_override) muss dafür nicht eingeschaltet sein.
 
 </div>

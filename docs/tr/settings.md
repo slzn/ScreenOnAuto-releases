@@ -387,6 +387,6 @@ Her yansıtma için ayrı (araç iki yansıtmaya farklı boyutta alanlar verir).
 
 #### Telefon ekran yoğunluğu {#phone_density}
 
-İsteğe bağlı, her yansıtma için ayrı (72–640 dpi). Yüksek değerler araç ekranında metni ve düğmeleri büyütür; düşük değerler aynı anda daha fazlasını sığdırır. Telefonun en kısa kenarı 600dp'yi geçecek kadar düşük ayarlarsanız çoğu uygulama ve sistem tablet düzenlerine (iki sütun, yan gezinme) geçer — pencere, siz yazarken bunun olup olmayacağını söyler. Değiştirmeden bırakmak için boş bırakın.
+İsteğe bağlı, her yansıtma için ayrı (72–640 dpi). Yüksek değerler araç ekranında metni ve düğmeleri büyütür; düşük değerler aynı anda daha fazlasını sığdırır. Telefonun en kısa kenarı 600dp'yi geçecek kadar düşük ayarlarsanız çoğu uygulama ve sistem tablet düzenlerine (iki sütun, yan gezinme) geçer — pencere, siz yazarken bunun olup olmayacağını söyler. Değiştirmeden bırakmak için boş bırakın. Tek başına da çalışır: [Telefon ekranını araca uydur](#root_display_override) seçeneğinin açık olması gerekmez.
 
 </div>

@@ -126,6 +126,7 @@ Tudo pronto? Veja **[Como Usar](https://github.com/slzn/ScreenOnAuto-releases/wi
 | Captura de tela (MediaProjection) | Espelhamento de tela |
 | Acesso às notificações | Proxy de sessão de mídia |
 | Sobrepor a outros apps | Escurecimento automático, Travar orientação e Escurecimento noturno |
+| Modificar configurações do sistema | Travar orientação no Android 16 e posteriores em modo tablet |
 | Serviço de acessibilidade | Encaminhamento de toque e botões Voltar / Início / Recentes (desnecessário com os recursos privilegiados) |
 
 > **Dica:** para evitar o diálogo de permissão de captura de tela a cada início, você pode conceder a permissão uma única vez via ADB — veja [Conceder Permissão de Espelhamento via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Conceder-Permissão-de-Espelhamento-via-ADB). Isso também é o que libera **Espelhar apenas este app**.

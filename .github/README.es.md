@@ -126,6 +126,7 @@ Si falta cualquiera de las **dos** entradas anteriores, reinstala — con KingIn
 | Captura de pantalla (MediaProjection) | Duplicación de pantalla |
 | Acceso a notificaciones | Proxy de sesión de medios |
 | Mostrar sobre otras apps | Atenuación automática, Bloquear orientación y Atenuación nocturna |
+| Modificar ajustes del sistema | Bloquear orientación en Android 16 y posteriores en modo tablet |
 | Servicio de accesibilidad | Reenvío táctil y botones Atrás / Inicio / Recientes (no hace falta con las funciones privilegiadas) |
 
 > **Consejo:** para evitar el diálogo de permiso de captura de pantalla en cada inicio, puedes concederlo una sola vez vía ADB — consulta [Conceder Permiso de Duplicación por ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Conceder-Permiso-de-Duplicación-por-ADB). Esto es también lo que habilita **Duplicar solo esta app**.

@@ -387,6 +387,6 @@ Una per mirroring (l'auto dà ai due mirroring aree di dimensioni diverse). Per 
 
 #### Densità del telefono {#phone_density}
 
-Facoltativa, una per mirroring (72–640 dpi). Numeri più alti ingrandiscono testo e pulsanti sullo schermo dell'auto; numeri più bassi fanno stare più contenuti alla volta. Se la abbassi tanto che il lato corto del telefono supera i 600dp, la maggior parte delle app e il sistema passano ai layout per tablet (due colonne, navigazione laterale) — la finestra ti dice mentre scrivi se succederà. Lascia vuoto per non modificarla.
+Facoltativa, una per mirroring (72–640 dpi). Numeri più alti ingrandiscono testo e pulsanti sullo schermo dell'auto; numeri più bassi fanno stare più contenuti alla volta. Se la abbassi tanto che il lato corto del telefono supera i 600dp, la maggior parte delle app e il sistema passano ai layout per tablet (due colonne, navigazione laterale) — la finestra ti dice mentre scrivi se succederà. Lascia vuoto per non modificarla. Funziona da sola: non serve attivare [Adattare lo schermo del telefono a quello dell'auto](#root_display_override).
 
 </div>

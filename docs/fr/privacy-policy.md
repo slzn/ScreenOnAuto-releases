@@ -35,7 +35,7 @@ Tout ce qui suit se passe sur votre téléphone. Ce qui en sort va uniquement ve
 
 ### Ce qui est stocké
 
-Vos réglages, ainsi que les valeurs d'origine du téléphone que l'application rétablit après la duplication (comme la taille d'écran, le thème ou le lanceur par défaut), sont enregistrés dans le stockage propre de l'application sur votre téléphone. Désinstaller l'application les supprime. Si la sauvegarde Android est activée, Android peut inclure ces réglages dans la sauvegarde de votre propre compte Google, ou les copier sur un nouveau téléphone lors d'un transfert de données, comme pour la plupart des applications.
+Vos réglages, ainsi que les valeurs d'origine du téléphone que l'application rétablit après la duplication (comme la taille d'écran, le thème ou le lanceur par défaut), sont enregistrés dans le stockage propre de l'application sur votre téléphone. Désinstaller l'application les supprime. Si la sauvegarde Android est activée, Android peut inclure ces réglages dans la sauvegarde de votre propre compte Google, ou les copier sur un nouveau téléphone lors d'un transfert de données, comme pour la plupart des applications. La capture que vous choisissez sur une page de rognage sert uniquement à l'aperçu de cette page et n'est pas enregistrée.
 
 ### Google Play
 

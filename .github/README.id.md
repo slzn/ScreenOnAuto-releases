@@ -126,6 +126,7 @@ Siap? Lihat **[Cara Menggunakan](https://github.com/slzn/ScreenOnAuto-releases/w
 | Perekaman layar (MediaProjection) | Pencerminan layar |
 | Akses notifikasi | Proksi sesi media |
 | Tampilkan di atas aplikasi lain | Peredupan otomatis, Kunci orientasi & Peredupan malam |
+| Ubah setelan sistem | Kunci orientasi di Android 16 dan yang lebih baru dalam mode tablet |
 | Layanan Aksesibilitas | Penerusan sentuhan & tombol Kembali / Beranda / Aplikasi terbaru (tidak diperlukan dengan fitur istimewa) |
 
 > **Tips:** Agar dialog izin Perekaman layar tidak muncul setiap kali aplikasi dibuka, Anda bisa memberikan izin itu lebih dulu lewat ADB — lihat [Berikan Izin Pencerminan melalui ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Berikan-Izin-Pencerminan-melalui-ADB). Cara ini juga yang membuka fitur **Cerminkan aplikasi ini saja**.

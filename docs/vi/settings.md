@@ -387,6 +387,6 @@ Mỗi kiểu phản chiếu có một giá trị riêng (xe dành cho hai kiểu
 
 #### Mật độ màn hình điện thoại {#phone_density}
 
-Không bắt buộc, mỗi kiểu phản chiếu có một giá trị riêng (72–640 dpi). Số cao hơn làm chữ và nút trên màn hình xe to hơn; số thấp hơn hiển thị được nhiều nội dung hơn cùng lúc. Nếu đặt thấp đến mức cạnh ngắn nhất của điện thoại vượt quá 600dp, hầu hết ứng dụng và hệ thống sẽ chuyển sang bố cục máy tính bảng (hai cột, điều hướng bên cạnh) — hộp thoại cho bạn biết ngay khi gõ liệu điều đó có xảy ra không. Để trống để giữ nguyên.
+Không bắt buộc, mỗi kiểu phản chiếu có một giá trị riêng (72–640 dpi). Số cao hơn làm chữ và nút trên màn hình xe to hơn; số thấp hơn hiển thị được nhiều nội dung hơn cùng lúc. Nếu đặt thấp đến mức cạnh ngắn nhất của điện thoại vượt quá 600dp, hầu hết ứng dụng và hệ thống sẽ chuyển sang bố cục máy tính bảng (hai cột, điều hướng bên cạnh) — hộp thoại cho bạn biết ngay khi gõ liệu điều đó có xảy ra không. Để trống để giữ nguyên. Cài đặt này hoạt động độc lập: không cần bật [Khớp màn hình điện thoại với xe](#root_display_override).
 
 </div>

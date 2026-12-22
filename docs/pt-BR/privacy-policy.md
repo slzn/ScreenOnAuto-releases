@@ -35,7 +35,7 @@ Tudo o que está abaixo acontece no seu celular. O que sai dele vai apenas para 
 
 ### O que é armazenado
 
-As suas configurações e os valores originais do celular que o app restaura após o espelhamento (como o tamanho da tela, o tema ou o launcher padrão) ficam salvos no armazenamento próprio do app no seu celular. Desinstalar o app os apaga. Se o backup do Android estiver ativado, o Android pode incluir essas configurações no backup da sua própria Conta do Google, ou copiá-las para um celular novo quando você transfere os seus dados, como faz com a maioria dos apps.
+As suas configurações e os valores originais do celular que o app restaura após o espelhamento (como o tamanho da tela, o tema ou o launcher padrão) ficam salvos no armazenamento próprio do app no seu celular. Desinstalar o app os apaga. Se o backup do Android estiver ativado, o Android pode incluir essas configurações no backup da sua própria Conta do Google, ou copiá-las para um celular novo quando você transfere os seus dados, como faz com a maioria dos apps. Uma captura de tela que você escolhe em uma página de recorte é usada só na prévia dessa página e não é salva.
 
 ### Google Play
 

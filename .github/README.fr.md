@@ -126,6 +126,7 @@ Prêt ? Consultez **[Comment utiliser](https://github.com/slzn/ScreenOnAuto-rel
 | Capture d'écran (MediaProjection) | Duplication d'écran |
 | Accès aux notifications | Proxy de session multimédia |
 | Afficher par-dessus les autres apps | Atténuation automatique, Verrouiller l'orientation et Atténuation de nuit |
+| Modifier les paramètres système | Verrouiller l'orientation sur Android 16 et versions ultérieures en mode tablette |
 | Service d'accessibilité | Transfert tactile et boutons Retour / Accueil / Récents (inutile avec les fonctions privilégiées) |
 
 > **Astuce :** pour éviter la boîte de dialogue de capture d'écran à chaque lancement, vous pouvez pré-accorder la permission via ADB — voir [Accorder la permission de duplication via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Accorder-la-permission-de-duplication-via-ADB). C'est aussi ce qui débloque **Dupliquer seulement cette application**.

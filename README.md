@@ -126,6 +126,7 @@ Ready to go? See **[How to Use](https://github.com/slzn/ScreenOnAuto-releases/wi
 | Screen Capture (MediaProjection) | Screen Mirroring |
 | Notification Listener | Media Session Proxy |
 | Display Over Other Apps | Auto Dim, Lock Orientation & Night Dim |
+| Modify System Settings | Lock Orientation on Android 16 and later in tablet mode |
 | Accessibility Service | Touch Forwarding & the Back / Home / Recent apps buttons (not needed with the privileged features) |
 
 > **Tip:** To avoid the Screen Capture permission dialog on every launch, you can pre-grant it via ADB — see [Grant Mirror Permission via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Grant-Mirror-Permission-via-ADB). This is also what unlocks **Mirror only this app**.

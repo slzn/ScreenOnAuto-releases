@@ -387,6 +387,6 @@ Um por espelhamento (o carro dá aos dois espelhamentos áreas de tamanhos difer
 
 #### Densidade do telefone {#phone_density}
 
-Opcional, uma por espelhamento (72–640 dpi). Números maiores deixam o texto e os botões maiores na tela do carro; menores mostram mais conteúdo de uma vez. Se for tão baixa que o lado menor do celular passe de 600dp, a maioria dos apps e o sistema mudam para layouts de tablet (duas colunas, navegação lateral) — o diálogo avisa enquanto você digita se isso vai acontecer. Deixe em branco para não alterar.
+Opcional, uma por espelhamento (72–640 dpi). Números maiores deixam o texto e os botões maiores na tela do carro; menores mostram mais conteúdo de uma vez. Se for tão baixa que o lado menor do celular passe de 600dp, a maioria dos apps e o sistema mudam para layouts de tablet (duas colunas, navegação lateral) — o diálogo avisa enquanto você digita se isso vai acontecer. Deixe em branco para não alterar. Funciona por conta própria: [Ajustar a tela do telefone à do carro](#root_display_override) não precisa estar ativado.
 
 </div>

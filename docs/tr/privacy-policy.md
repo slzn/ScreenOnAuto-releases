@@ -35,7 +35,7 @@ Aşağıdakilerin tümü telefonunuzda gerçekleşir. Telefondan çıkan her şe
 
 ### Neler saklanır
 
-Ayarlarınız ve uygulamanın yansıtmadan sonra geri yüklediği telefonun orijinal değerleri (ekran boyutu, tema veya varsayılan başlatıcı gibi), uygulamanın telefonunuzdaki kendi depolama alanında saklanır. Uygulamayı kaldırdığınızda silinir. Android yedeklemesi açıksa Android, çoğu uygulamada olduğu gibi bu ayarları kendi Google hesabınızın yedeğine ekleyebilir veya verilerinizi yeni bir telefona aktarırken oraya kopyalayabilir.
+Ayarlarınız ve uygulamanın yansıtmadan sonra geri yüklediği telefonun orijinal değerleri (ekran boyutu, tema veya varsayılan başlatıcı gibi), uygulamanın telefonunuzdaki kendi depolama alanında saklanır. Uygulamayı kaldırdığınızda silinir. Android yedeklemesi açıksa Android, çoğu uygulamada olduğu gibi bu ayarları kendi Google hesabınızın yedeğine ekleyebilir veya verilerinizi yeni bir telefona aktarırken oraya kopyalayabilir. Kırpma sayfasında seçtiğiniz ekran görüntüsü yalnızca o sayfadaki önizleme için kullanılır ve kaydedilmez.
 
 ### Google Play
 

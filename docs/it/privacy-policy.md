@@ -35,7 +35,7 @@ Tutto quanto segue avviene sul telefono. Ciò che ne esce va solo all'auto, tram
 
 ### Cosa viene salvato
 
-Le tue impostazioni, e i valori originali del telefono che l'app ripristina dopo il mirroring (come dimensioni dello schermo, tema o launcher predefinito), sono salvati nella memoria propria dell'app sul telefono. Disinstallando l'app vengono eliminati. Se il backup di Android è attivo, Android può includere queste impostazioni nel backup del tuo account Google, o copiarle su un nuovo telefono quando trasferisci i dati, come fa per la maggior parte delle app.
+Le tue impostazioni, e i valori originali del telefono che l'app ripristina dopo il mirroring (come dimensioni dello schermo, tema o launcher predefinito), sono salvati nella memoria propria dell'app sul telefono. Disinstallando l'app vengono eliminati. Se il backup di Android è attivo, Android può includere queste impostazioni nel backup del tuo account Google, o copiarle su un nuovo telefono quando trasferisci i dati, come fa per la maggior parte delle app. Lo screenshot che scegli in una pagina di ritaglio serve solo per l'anteprima in quella pagina e non viene salvato.
 
 ### Google Play
 

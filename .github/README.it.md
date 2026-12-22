@@ -126,6 +126,7 @@ Pronto? Consulta **[Come si usa](https://github.com/slzn/ScreenOnAuto-releases/w
 | Cattura schermo (MediaProjection) | Mirroring schermo |
 | Accesso alle notifiche | Proxy sessione multimediale |
 | Mostra sopra le altre app | Oscuramento automatico, Blocca orientamento e Oscuramento notturno |
+| Modifica impostazioni di sistema | Blocca orientamento su Android 16 e versioni successive in modalità tablet |
 | Servizio di accessibilità | Inoltro tocco e pulsanti Indietro / Home / Recenti (non serve con le funzioni privilegiate) |
 
 > **Suggerimento:** per evitare la finestra di richiesta di cattura schermo a ogni avvio, puoi pre-concedere l'autorizzazione via ADB — vedi [Concedere il permesso di mirroring via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Concedere-il-permesso-di-mirroring-via-ADB). È anche ciò che sblocca **Esegui il mirroring solo di questa app**.

@@ -35,7 +35,7 @@ Todo lo siguiente ocurre en tu teléfono. Lo que sale de él va solo a tu coche,
 
 ### Qué se guarda
 
-Tus ajustes, y los valores originales del teléfono que la app restaura después de duplicar (como el tamaño de pantalla, el tema o el launcher predeterminado), se guardan en el almacenamiento propio de la app en tu teléfono. Al desinstalar la app se borran. Si tienes activada la copia de seguridad de Android, Android puede incluir estos ajustes en la copia de tu propia cuenta de Google, o copiarlos a un teléfono nuevo cuando transfieres tus datos, como hace con la mayoría de las apps.
+Tus ajustes, y los valores originales del teléfono que la app restaura después de duplicar (como el tamaño de pantalla, el tema o el launcher predeterminado), se guardan en el almacenamiento propio de la app en tu teléfono. Al desinstalar la app se borran. Si tienes activada la copia de seguridad de Android, Android puede incluir estos ajustes en la copia de tu propia cuenta de Google, o copiarlos a un teléfono nuevo cuando transfieres tus datos, como hace con la mayoría de las apps. La captura que elijas en una página de recorte se usa solo para la vista previa de esa página y no se guarda.
 
 ### Google Play
 

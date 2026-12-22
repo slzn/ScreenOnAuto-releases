@@ -35,7 +35,7 @@ Alles Folgende geschieht auf deinem Telefon. Was es verlässt, geht nur an dein 
 
 ### Was gespeichert wird
 
-Deine Einstellungen und die ursprünglichen Werte des Telefons, die die App nach der Spiegelung wiederherstellt (etwa Bildschirmgröße, Design oder Standard-Launcher), liegen im eigenen Speicher der App auf deinem Telefon. Beim Deinstallieren der App werden sie gelöscht. Ist die Android-Sicherung aktiviert, kann Android diese Einstellungen – wie bei den meisten Apps – in die Sicherung deines eigenen Google-Kontos aufnehmen oder sie bei einer Datenübertragung auf ein neues Telefon kopieren.
+Deine Einstellungen und die ursprünglichen Werte des Telefons, die die App nach der Spiegelung wiederherstellt (etwa Bildschirmgröße, Design oder Standard-Launcher), liegen im eigenen Speicher der App auf deinem Telefon. Beim Deinstallieren der App werden sie gelöscht. Ist die Android-Sicherung aktiviert, kann Android diese Einstellungen – wie bei den meisten Apps – in die Sicherung deines eigenen Google-Kontos aufnehmen oder sie bei einer Datenübertragung auf ein neues Telefon kopieren. Ein Screenshot, den du auf einer Zuschnittseite auswählst, dient nur der Vorschau dort und wird nicht gespeichert.
 
 ### Google Play
 

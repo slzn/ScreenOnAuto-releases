@@ -35,7 +35,7 @@ Mọi xử lý dưới đây đều diễn ra trên điện thoại của bạn.
 
 ### Dữ liệu được lưu
 
-Các tùy chọn của bạn, cùng các giá trị gốc của điện thoại mà ứng dụng khôi phục sau khi phản chiếu (như kích thước màn hình, giao diện hoặc trình chạy mặc định), được lưu trong bộ nhớ riêng của ứng dụng trên điện thoại. Gỡ cài đặt ứng dụng sẽ xóa chúng. Nếu bạn bật sao lưu Android, Android có thể đưa các tùy chọn này vào bản sao lưu trên chính Tài khoản Google của bạn, hoặc sao chép chúng sang điện thoại mới khi bạn chuyển dữ liệu, như với hầu hết ứng dụng khác.
+Các tùy chọn của bạn, cùng các giá trị gốc của điện thoại mà ứng dụng khôi phục sau khi phản chiếu (như kích thước màn hình, giao diện hoặc trình chạy mặc định), được lưu trong bộ nhớ riêng của ứng dụng trên điện thoại. Gỡ cài đặt ứng dụng sẽ xóa chúng. Nếu bạn bật sao lưu Android, Android có thể đưa các tùy chọn này vào bản sao lưu trên chính Tài khoản Google của bạn, hoặc sao chép chúng sang điện thoại mới khi bạn chuyển dữ liệu, như với hầu hết ứng dụng khác. Ảnh chụp màn hình bạn chọn ở trang cắt chỉ dùng để xem trước trên trang đó và không được lưu.
 
 ### Google Play
 
