@@ -32,7 +32,9 @@
 - **App-Verknüpfungen** – Füge dem Android-Auto-Spiegelbildschirm bis zu 4 Schnellstart-Schaltflächen hinzu; lange drücken, um den im Auto angezeigten Text zu ändern
 - **Bildschirm-Schaltflächen** – Blende die Schaltflächen des Spiegelbildschirms auf der Seite Bildschirm-Schaltflächen einzeln ein oder aus: Ausrichtung sperren, Auto-Dimmen, Nachtdimmen sowie Zurück / Startbildschirm / Letzte Apps (bis zu 4 gleichzeitig)
 - **Position der Schaltflächen** – Richte die Schaltflächen auf dem Legacy-Spiegel links aus, halte sie von der Navigationsleiste des Telefons fern oder lege ihren Abstand zu den Rändern fest (auch für die Verknüpfungsleiste), damit die eigenen Bedienelemente des Autodisplays frei bleiben
-- **Spiegelungsanpassung** – Passe Breite/Höhe der Spiegelung in den erweiterten Einstellungen an, falls die Head-Unit die Ränder abschneidet; die dortige **Selbstgezeichnete Spiegelung** (experimentell) verhindert außerdem die Verzerrung in der geteilten Ansicht
+- **Spiegelungsanpassung** – Passe Breite/Höhe der Spiegelung in den erweiterten Einstellungen an, falls die Head-Unit die Ränder abschneidet; die dortige **Selbstgezeichnete Spiegelung** verhindert außerdem die Verzerrung in der geteilten Ansicht
+- **Spiegelung zuschneiden** – Schneide die Ränder des Telefonbilds ab, etwa die Statusleiste oder den Bereich um ein frei bewegliches Fenster, und vergrößere den Rest; ziehe den Rahmen in der Vorschau oder stelle jede Kante in Pixeln ein. Benötigt die Selbstgezeichnete Spiegelung
+- **Spiegelung im Kombiinstrument** – Zeige das Telefon zusätzlich auf dem Display hinter dem Lenkrad, mit eigenem Zuschnitt, in Autos, die Android Auto dort eine Anzeige bereitstellen. Benötigt die Selbstgezeichnete Spiegelung
 - **Touch-Weiterleitung** *(experimentell)* – Tippe, scrolle, wische und zoome mit zwei Fingern auf dem Android-Auto-Display, um das Telefon zu steuern
 
 ## Privilegierte Funktionen

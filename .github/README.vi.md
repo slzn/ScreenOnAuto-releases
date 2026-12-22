@@ -32,7 +32,9 @@
 - **Lối tắt khởi chạy** — Thêm tối đa 4 nút mở nhanh ứng dụng vào màn hình phản chiếu Android Auto; nhấn giữ một nút để đổi chữ hiển thị trên xe
 - **Nút trên màn hình** — Hiện hoặc ẩn từng nút trên màn hình phản chiếu ở trang Nút trên màn hình: Khóa hướng xoay, Tự động làm tối, Làm tối ban đêm, và Quay lại / Màn hình chính / Ứng dụng gần đây của điện thoại (tối đa 4 nút cùng lúc)
 - **Vị trí nút** — Trên phản chiếu Legacy, căn các nút sang trái, giữ chúng tránh thanh điều hướng của điện thoại, hoặc đặt khoảng cách của chúng tới các mép (cả thanh lối tắt) để không che các nút điều khiển riêng của màn hình xe
-- **Điều chỉnh phản chiếu** — Cắt bớt chiều rộng/chiều cao phản chiếu trong cài đặt Nâng cao cho những màn hình xe bị cắt mép; tùy chọn thử nghiệm **Tự vẽ hình phản chiếu** ở đó còn giúp tránh méo hình khi chia đôi màn hình
+- **Điều chỉnh phản chiếu** — Cắt bớt chiều rộng/chiều cao phản chiếu trong cài đặt Nâng cao cho những màn hình xe bị cắt mép; tùy chọn **Tự vẽ hình phản chiếu** ở đó còn giúp tránh méo hình khi chia đôi màn hình
+- **Cắt hình phản chiếu** — Cắt bỏ các cạnh của hình điện thoại, như thanh trạng thái hoặc khoảng trống quanh cửa sổ dạng tự do, rồi phóng to phần còn lại; kéo khung trên bản xem trước hoặc đặt từng cạnh theo pixel. Cần Tự vẽ hình phản chiếu
+- **Phản chiếu lên cụm đồng hồ** — Hiển thị điện thoại cả trên màn hình phía sau vô lăng, với phần cắt riêng, trên những xe cung cấp cho Android Auto một màn hình cụm đồng hồ. Cần Tự vẽ hình phản chiếu
 - **Chuyển tiếp cảm ứng** *(Thử nghiệm)* — Chạm, cuộn, vuốt nhanh và chụm để thu phóng trên màn hình Android Auto để điều khiển điện thoại
 
 ## Tính năng đặc quyền

@@ -32,7 +32,9 @@
 - **Başlatma Kısayolları** — Android Auto yansıtma ekranına en fazla 4 hızlı uygulama başlatma düğmesi ekleyin; araçta gösterilen metni değiştirmek için birine uzun basın
 - **Ekran Düğmeleri** — Yansıtma ekranındaki düğmeleri Ekran düğmeleri sayfasından tek tek gösterin veya gizleyin: Yönü kilitle, Otomatik karartma, Gece karartması ve telefonun Geri / Ana ekran / Son uygulamalar düğmeleri (aynı anda en fazla 4)
 - **Düğme Konumu** — Legacy yansıtmada düğmeleri sola hizalayın, telefonun gezinme çubuğundan uzak tutun veya aracın kendi kontrollerini kapatmamaları için kenarlara olan mesafelerini (kısayol çubuğu dahil) ayarlayın
-- **Yansıtma Ayarı** — Kenarları kesen araç ekranları için Gelişmiş ayarlardan yansıtma genişliğini/yüksekliğini kırpın; aynı yerdeki deneysel **Uygulamanın çizdiği yansıtma** da bölünmüş görünümdeki bozulmayı önler
+- **Yansıtma Ayarı** — Kenarları kesen araç ekranları için Gelişmiş ayarlardan yansıtma genişliğini/yüksekliğini kırpın; aynı yerdeki **Uygulamanın çizdiği yansıtma** da bölünmüş görünümdeki bozulmayı önler
+- **Yansıtmayı kırp** — Telefon görüntüsünün durum çubuğu veya serbest biçimli bir pencerenin çevresindeki boşluk gibi kenarlarını kesin ve kalanını büyütün; önizlemedeki çerçeveyi sürükleyin veya her kenarı piksel olarak ayarlayın. Uygulamanın çizdiği yansıtma gerekir
+- **Gösterge paneline yansıtma** — Android Auto'ya bir gösterge paneli ekranı sunan araçlarda telefonu direksiyonun arkasındaki ekranda da, kendine ait bir kırpmayla gösterin. Uygulamanın çizdiği yansıtma gerekir
 - **Dokunma Aktarımı** *(deneysel)* — Telefonunuzu kontrol etmek için Android Auto ekranına dokunun, kaydırın, savurun ve iki parmakla yakınlaştırın
 
 ## Ayrıcalıklı özellikler

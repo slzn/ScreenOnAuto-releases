@@ -32,7 +32,9 @@
 - **Pintasan peluncuran** — Tambahkan hingga 4 tombol peluncur aplikasi ke layar pencerminan Android Auto; tekan lama salah satunya untuk mengubah teks yang ditampilkan di mobil
 - **Tombol layar** — Tampilkan atau sembunyikan tombol di layar pencerminan satu per satu di halaman Tombol layar: Kunci orientasi, Peredupan otomatis, Peredupan malam, serta Kembali / Beranda / Aplikasi terbaru ponsel (hingga 4 sekaligus)
 - **Penempatan tombol** — Pada pencerminan Legacy, ratakan tombol ke kiri, jauhkan dari bilah navigasi ponsel, atau atur jaraknya dari tepi (termasuk bilah pintasan) agar tidak menutupi kontrol bawaan head unit
-- **Penyesuaian pencerminan** — Pangkas lebar/tinggi pencerminan di pengaturan Lanjutan untuk head unit yang memotong tepinya; **Pencerminan digambar aplikasi** yang eksperimental di sana juga mencegah distorsi tampilan terpisah
+- **Penyesuaian pencerminan** — Pangkas lebar/tinggi pencerminan di pengaturan Lanjutan untuk head unit yang memotong tepinya; **Pencerminan digambar aplikasi** di sana juga mencegah distorsi tampilan terpisah
+- **Pangkas pencerminan** — Potong tepi gambar ponsel, seperti bilah status atau ruang di sekitar jendela bentuk bebas, lalu perbesar sisanya; seret bingkai di pratinjau atau atur tiap tepi dalam piksel. Memerlukan Pencerminan digambar aplikasi
+- **Pencerminan di panel instrumen** — Tampilkan ponsel juga di layar di belakang setir, dengan pangkasan tersendiri, pada mobil yang menyediakan layar panel instrumen untuk Android Auto. Memerlukan Pencerminan digambar aplikasi
 - **Penerusan sentuhan** *(Eksperimental)* — Ketuk, gulir, sentak, dan cubit untuk zoom di layar Android Auto untuk mengendalikan ponsel
 
 ## Fitur istimewa

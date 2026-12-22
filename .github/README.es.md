@@ -32,7 +32,9 @@
 - **Atajos de apps** — Añade hasta 4 botones de acceso rápido a apps en la pantalla de duplicación de Android Auto; mantén pulsado uno para cambiar el texto que se muestra en el coche
 - **Botones en pantalla** — Muestra u oculta individualmente los botones de la pantalla de duplicación en la página Botones en pantalla: Bloquear orientación, Atenuación automática, Atenuación nocturna y Atrás / Inicio / Apps recientes del teléfono (hasta 4 a la vez)
 - **Posición de los botones** — En la duplicación Legacy, alinea los botones a la izquierda, apártalos de la barra de navegación del teléfono o define su distancia a los bordes (también la barra de atajos) para no tapar los controles propios de la pantalla del coche
-- **Ajuste de la duplicación** — Recorta el ancho/alto de la duplicación en los ajustes avanzados para unidades que cortan los bordes; allí, la **Duplicación dibujada por la app** (experimental) también evita la distorsión en la vista dividida
+- **Ajuste de la duplicación** — Recorta el ancho/alto de la duplicación en los ajustes avanzados para unidades que cortan los bordes; allí, la **Duplicación dibujada por la app** también evita la distorsión en la vista dividida
+- **Recortar la duplicación** — Recorta los bordes de la imagen del teléfono, como la barra de estado o el espacio alrededor de una ventana flotante, y amplía el resto; arrastra el marco en la vista previa o indica cada borde en píxeles. Necesita la Duplicación dibujada por la app
+- **Duplicación en el cuadro de instrumentos** — Muestra el teléfono también en la pantalla detrás del volante, con su propio recorte, en coches que ofrecen a Android Auto una pantalla en el cuadro. Necesita la Duplicación dibujada por la app
 - **Reenvío táctil** *(experimental)* — Toca, desplaza, desliza y pellizca para hacer zoom en la pantalla de Android Auto para controlar el teléfono
 
 ## Funciones con privilegios

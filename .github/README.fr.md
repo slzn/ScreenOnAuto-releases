@@ -32,7 +32,9 @@
 - **Raccourcis de lancement** — Ajoutez jusqu'à 4 boutons de lancement rapide d'apps sur l'écran de duplication Android Auto ; appui long sur l'un d'eux pour changer le texte affiché dans la voiture
 - **Boutons à l'écran** — Affichez ou masquez individuellement les boutons de l'écran de duplication sur la page Boutons à l'écran : Verrouiller l'orientation, Atténuation automatique, Atténuation de nuit, et Retour / Accueil / Apps récentes du téléphone (4 au maximum)
 - **Position des boutons** — Sur la duplication Legacy, alignez les boutons à gauche, écartez-les de la barre de navigation du téléphone ou réglez leur distance aux bords (barre de raccourcis comprise) pour dégager les commandes propres à l'écran de la voiture
-- **Réglage de la duplication** — Rognez la largeur/hauteur de l'image dans les réglages avancés pour les unités qui coupent les bords ; la **Duplication dessinée par l'application** (expérimental), au même endroit, évite aussi la déformation en vue partagée
+- **Réglage de la duplication** — Rognez la largeur/hauteur de l'image dans les réglages avancés pour les unités qui coupent les bords ; la **Duplication dessinée par l'application**, au même endroit, évite aussi la déformation en vue partagée
+- **Rogner la duplication** — Coupez les bords de l'image du téléphone, comme la barre d'état ou l'espace autour d'une fenêtre flottante, et agrandissez le reste ; faites glisser le cadre sur l'aperçu ou réglez chaque bord en pixels. Nécessite la Duplication dessinée par l'application
+- **Duplication sur le combiné d'instruments** — Affichez aussi le téléphone sur l'écran derrière le volant, avec son propre rognage, dans les voitures qui proposent à Android Auto un affichage sur le combiné. Nécessite la Duplication dessinée par l'application
 - **Transfert tactile** *(Expérimental)* — Touchez, faites défiler, balayez et pincez pour zoomer sur l'affichage Android Auto afin de contrôler votre téléphone
 
 ## Fonctions privilégiées
