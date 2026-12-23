@@ -273,8 +273,10 @@
     <string name="pref_mirror_crop_title">Ritagliare il mirroring</string>
     <string name="pref_mirror_crop_summary">Taglia i bordi dell\'immagine del telefono e ingrandisce il resto</string>
     <string name="crop_enable">Usa questo ritaglio</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">Mantieni il ritaglio nella forma dello schermo dell\'auto</string>
     <string name="crop_lock_summary">Ha le stesse proporzioni dello schermo dell\'auto, quindi niente bande nere</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Riempi lo schermo dell\'auto</string>
     <string name="crop_fill_summary">Adatta le dimensioni dello schermo del telefono perché ciò che resta dopo il ritaglio abbia le proporzioni dello schermo dell\'auto, senza bande nere. Ha effetto quando esci da questa pagina e cambia anche l\'area visibile</string>
     <string name="crop_fill_impossible">Questo ritaglio è troppo grande per riempire lo schermo dell\'auto</string>
