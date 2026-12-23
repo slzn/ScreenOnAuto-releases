@@ -372,6 +372,7 @@ Durante il mirroring, dà allo schermo del telefono le proporzioni di quello del
 
 Funziona sia quando l'auto mostra bande a sinistra e a destra (prima coppia) sia sopra e sotto (seconda coppia), e anche su un grande autoradio verticale (terza coppia — il telefono sta in verticale; con [Orientamento](#force_orientation_mode) impostato sul rilevamento dallo schermo dell'auto si blocca da solo in verticale). Lo schermo fisico del telefono mantiene la sua forma, quindi con questa opzione attiva **il telefono stesso** mostra bande nel verso opposto (sopra e sotto quando l'auto le aveva a sinistra e a destra, e viceversa) — è previsto; il mirroring in auto la riempie esattamente.
 
+- Se usi anche [Ritagliare il mirroring](#mirror_crop), ciò che resta ha proporzioni diverse e possono ricomparire bande nere. Attiva **Riempi lo schermo dell'auto** nella pagina di ritaglio e le dimensioni del telefono verranno calcolate in base all'immagine ritagliata.
 - È una modifica a livello di sistema che **resta anche dopo un riavvio** finché non viene annullata. Di norma, interrompere il mirroring o disconnettersi la annulla automaticamente.
 - Mentre lo schermo del telefono ha la forma modificata, in cima a questa sezione compare un avviso ambra con un pulsante **Ripristina**.
 - Se lo schermo del telefono resta bloccato nella forma sbagliata e non riesci ad aprire l'app, esegui `adb shell wm size reset` e `adb shell wm density reset` da un computer.

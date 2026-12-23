@@ -98,6 +98,8 @@ Android Auto 的 app 啟動器中有**兩個**鏡像入口：<span class="icon-n
 
 手機和車機螢幕比例不同所致。點鏡像畫面上的[**鎖定方向**](/docs/zh-TW/settings/#map_action_force_landscape)按鈕（或開啟設定中的[**連線時鎖定方向**](/docs/zh-TW/settings/#force_landscape)）。也可以用[**調整鏡像寬度、調整鏡像高度**](/docs/zh-TW/settings/#vd_gap)把畫面放大、蓋掉黑邊（邊緣會被切掉一點），設定說明裡有示意圖。若要完全貼合車機可用的畫面，請開啟特權功能中的[**讓手機畫面比例對齊車機**](/docs/zh-TW/settings/#root_display_override)（需要 Shizuku 或 root）。
 
+如果黑邊是裁切後才出現的，請在[**裁切鏡像畫面**](/docs/zh-TW/settings/#mirror_crop)開啟**裁切框維持車機比例**；有 Shizuku 或 root 的話，也可以改用**填滿車機螢幕**。
+
 #### 版面變動後畫面被拉伸/變形
 
 分割檢視中可視區域變大或變小時就會發生。旋轉手機、讓畫面在直式與橫式之間切換一次，就能恢復正常（若開著**鎖定方向**，請先用畫面上的按鈕解除）。另外也有兩個設定可以改善：

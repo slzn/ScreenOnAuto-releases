@@ -372,6 +372,7 @@ Bringt den Telefonbildschirm während der Spiegelung ins Seitenverhältnis des A
 
 Es funktioniert, ob das Auto Balken links und rechts (erstes Paar) oder oben und unten (zweites Paar) zeigt, und auch auf einer großen Hochformat-Headunit (drittes Paar – das Telefon steht aufrecht; ist [Ausrichtung](#force_orientation_mode) auf automatische Erkennung gestellt, sperrt es sich von selbst im Hochformat). Der physische Bildschirm des Telefons behält seine Form; sobald die Option an ist, zeigt also **das Telefon selbst** Balken in der anderen Richtung (oben und unten, wenn das Auto sie links und rechts hatte, und umgekehrt) – das ist so gewollt; die Spiegelung im Auto füllt es exakt aus.
 
+- Wenn du auch [Spiegelung zuschneiden](#mirror_crop) verwendest, hat der Rest ein anderes Seitenverhältnis, und schwarze Balken können wieder auftreten. Schalte auf der Zuschnittseite **Autobildschirm ausfüllen** ein; die Größe des Telefonbildschirms richtet sich dann nach dem zugeschnittenen Bild.
 - Das ist eine Änderung auf Systemebene, die **einen Neustart überdauert**, bis sie rückgängig gemacht wird. Normalerweise macht das Beenden der Spiegelung oder das Trennen sie automatisch rückgängig.
 - Solange der Telefonbildschirm umgeformt ist, erscheint oben in diesem Abschnitt ein gelber Hinweis mit der Schaltfläche **Wiederherstellen**.
 - Hängt der Telefonbildschirm einmal in der falschen Form fest und du kannst die App nicht öffnen, führe an einem Computer `adb shell wm size reset` und `adb shell wm density reset` aus.

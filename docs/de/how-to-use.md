@@ -121,6 +121,8 @@ Telefon- und Fahrzeugbildschirm haben unterschiedliche Seitenverhältnisse. Nutz
 aktiviere [**Telefonbildschirm an das Auto anpassen**](/docs/de/settings/#root_display_override) in den Privilegierten Funktionen
 (Shizuku oder Root). Mit [**Spiegelungsbreite anpassen, Spiegelungshöhe anpassen**](/docs/de/settings/#vd_gap) lässt sich das Bild auch über die Balken vergrößern, wobei ein wenig vom Rand verloren geht; die Seite Einstellungen im Überblick zeigt das mit Skizzen.
 
+Sind die Balken erst nach dem Zuschneiden entstanden, öffne [**Spiegelung zuschneiden**](/docs/de/settings/#mirror_crop) und schalte **Zuschnitt in der Form des Autobildschirms halten** ein oder, mit Shizuku oder Root, **Autobildschirm ausfüllen**.
+
 #### Das Bild wirkt gestreckt oder verzerrt, nachdem sich das Layout geändert hat
 
 Das passiert, wenn der sichtbare Bereich in der geteilten Ansicht wächst oder schrumpft.

@@ -372,6 +372,7 @@ Durante o espelhamento, dá à tela do celular a proporção da tela do carro, p
 
 Funciona quer o carro mostre faixas à esquerda e à direita (primeiro par) ou em cima e embaixo (segundo par), e também numa central multimídia grande em retrato (terceiro par — o celular fica em pé; com [Orientação](#force_orientation_mode) em detectar pela tela do carro, ele trava em retrato sozinho). A tela física do celular mantém o formato, então, com esta opção ativada, **o próprio celular** mostra faixas no sentido inverso (em cima e embaixo quando o carro as tinha à esquerda e à direita, e vice-versa) — isso é esperado; o espelhamento no carro o preenche exatamente.
 
+- Se você também usa [Cortar o espelhamento](#mirror_crop), o que sobra fica com outra proporção e as barras pretas podem voltar. Ative **Preencher a tela do carro** na página de corte, e o tamanho da tela do celular será calculado a partir da imagem cortada.
 - É uma alteração no nível do sistema que **persiste após reiniciar** até ser desfeita. Normalmente, parar o espelhamento ou desconectar a desfaz automaticamente.
 - Enquanto a tela do celular estiver com o formato alterado, um aviso âmbar com o botão **Restaurar** aparece no topo desta seção.
 - Se a tela do celular ficar presa no formato errado e você não conseguir abrir o app, execute `adb shell wm size reset` e `adb shell wm density reset` num computador.

@@ -121,6 +121,8 @@ Le téléphone et l'écran de la voiture ont des formats différents. Utilisez l
 activez [**Adapter l'écran du téléphone à celui de la voiture**](/docs/fr/settings/#root_display_override) dans les Fonctions
 privilégiées (Shizuku ou root). [**Ajuster la largeur de la duplication, Ajuster la hauteur de la duplication**](/docs/fr/settings/#vd_gap) peuvent aussi agrandir l'image par-dessus les bandes, au prix d'un peu de bord rogné ; le Guide des réglages l'explique avec des schémas.
 
+Si les bandes sont apparues après avoir rogné l'image, ouvrez [**Rogner la duplication**](/docs/fr/settings/#mirror_crop) et activez **Garder le rognage à la forme de l'écran de la voiture** ou, avec Shizuku ou root, **Remplir l'écran de la voiture**.
+
 #### Image étirée ou déformée après un changement de disposition
 
 Cela se produit quand la zone visible grandit ou rétrécit en vue partagée. Faire pivoter

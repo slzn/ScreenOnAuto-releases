@@ -372,6 +372,7 @@ Trong khi phản chiếu, đổi màn hình điện thoại sang tỉ lệ khung
 
 Tính năng hoạt động dù xe hiện dải đen bên trái và bên phải (cặp hình đầu tiên) hay phía trên và phía dưới (cặp thứ hai), và cả trên đầu xe dọc cỡ lớn (cặp thứ ba — điện thoại dựng đứng; khi [Hướng](#force_orientation_mode) đặt là tự phát hiện, nó tự khóa sang dọc). Màn hình vật lý của điện thoại vẫn giữ nguyên hình dạng, nên khi bật tính năng này, **chính điện thoại** sẽ hiện dải đen theo chiều ngược lại (phía trên và phía dưới khi xe có dải đen bên trái và bên phải, và ngược lại) — đó là điều bình thường; hình phản chiếu trên xe vẫn lấp đầy vừa khít.
 
+- Nếu bạn cũng dùng [Cắt hình phản chiếu](#mirror_crop), phần còn lại có tỷ lệ khác và dải đen có thể xuất hiện trở lại. Bật **Lấp đầy màn hình xe** trên trang cắt, kích thước điện thoại sẽ được tính theo hình đã cắt.
 - Đây là thay đổi ở cấp hệ thống và **vẫn giữ nguyên sau khi khởi động lại** cho đến khi được hoàn tác. Bình thường, dừng phản chiếu hoặc ngắt kết nối sẽ tự động hoàn tác.
 - Trong khi màn hình điện thoại đang bị đổi hình dạng, một thông báo màu hổ phách có nút **Khôi phục** xuất hiện ở đầu mục này.
 - Nếu màn hình điện thoại bị kẹt ở hình dạng sai và bạn không mở được ứng dụng, hãy chạy `adb shell wm size reset` và `adb shell wm density reset` từ máy tính.

@@ -120,6 +120,8 @@ Las pantallas del teléfono y del coche tienen proporciones distintas. Usa el bo
 activa [**Ajustar la pantalla del teléfono a la del coche**](/docs/es/settings/#root_display_override) en Funciones con privilegios
 (Shizuku o root). [**Ajustar ancho de la duplicación, Ajustar alto de la duplicación**](/docs/es/settings/#vd_gap) también pueden ampliar la imagen sobre las franjas, a costa de recortar un poco el borde; la Guía de ajustes lo explica con diagramas.
 
+Si las barras aparecieron después de recortar la imagen, abre [**Recortar la duplicación**](/docs/es/settings/#mirror_crop) y activa **Mantener el recorte con la forma de la pantalla del coche** o, con Shizuku o root, **Llenar la pantalla del coche**.
+
 #### La imagen se ve estirada o distorsionada tras cambiar la disposición
 
 Ocurre cuando el área visible crece o se reduce en la vista dividida. Girar el teléfono

@@ -33,7 +33,7 @@
 - **On-screen Buttons** — Show or hide the mirror-screen buttons individually on the On-screen buttons page: Lock Orientation, Auto Dim, Night Dim, and phone Back / Home / Recent apps (up to 4 at once)
 - **Button Placement** — On the Legacy mirror, left-align the buttons, keep them clear of the phone's navigation bar, or set their gaps from the edges (shortcut bar too) to clear the head unit's own controls
 - **Mirror Adjustment** — Trim the mirror width/height in Advanced settings for head units that crop the edges; the **Self-drawn mirror** there also prevents split-view distortion
-- **Crop the Mirror** — Cut off the edges of the phone's picture, such as the status bar or the space around a freeform window, and enlarge the rest; drag the frame on a preview or set each edge in pixels. Needs the Self-drawn mirror
+- **Crop the Mirror** — Cut off the edges of the phone's picture, such as the status bar or the space around a freeform window, and enlarge the rest; drag the frame on a preview or set each edge in pixels; the result can also fill the car screen with no black bars. Needs the Self-drawn mirror
 - **Instrument Cluster Mirror** — Show the phone on the display behind the steering wheel as well, with its own crop, in cars that offer Android Auto a cluster display. Needs the Self-drawn mirror
 - **Touch Forwarding** *(Experimental)* — Tap, scroll, fling and pinch-to-zoom on the Android Auto display to control your phone
 

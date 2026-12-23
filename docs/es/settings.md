@@ -372,6 +372,7 @@ Durante la duplicación, da a la pantalla del teléfono la relación de aspecto 
 
 Funciona tanto si el coche muestra franjas a izquierda y derecha (primer par) como arriba y abajo (segundo par), y también en una unidad principal vertical grande (tercer par: el teléfono queda en vertical; con [Orientación](#force_orientation_mode) en detectar según la pantalla del coche, se bloquea en vertical solo). La pantalla física del teléfono conserva su forma, así que con esta opción activada **el propio teléfono** muestra franjas en el sentido contrario (arriba y abajo cuando el coche las tenía a izquierda y derecha, y al revés): es lo esperado; la duplicación en el coche lo llena exactamente.
 
+- Si también usas [Recortar la duplicación](#mirror_crop), lo que queda tiene otra proporción y pueden volver a aparecer franjas negras. Activa **Llenar la pantalla del coche** en la página de recorte y el tamaño del teléfono se calculará a partir de la imagen recortada.
 - Es un cambio a nivel de sistema que **se mantiene tras reiniciar** hasta que se deshace. Normalmente, detener la duplicación o desconectar lo deshace automáticamente.
 - Mientras la pantalla del teléfono tiene la forma cambiada, aparece arriba en esta sección un aviso ámbar con un botón **Restaurar**.
 - Si la pantalla del teléfono se queda alguna vez con una forma incorrecta y no puedes abrir la app, ejecuta `adb shell wm size reset` y `adb shell wm density reset` desde un ordenador.

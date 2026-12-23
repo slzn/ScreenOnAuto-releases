@@ -120,6 +120,8 @@ na tela de espelhamento (ou [**Travar orientação ao conectar**](/docs/pt-BR/se
 preencher exatamente a área útil do carro, ative [**Ajustar a tela do telefone à do carro**](/docs/pt-BR/settings/#root_display_override)
 nos Recursos privilegiados (Shizuku ou root). [**Ajustar largura do espelhamento, Ajustar altura do espelhamento**](/docs/pt-BR/settings/#vd_gap) também podem ampliar a imagem por cima das faixas, cortando um pouco da borda; o Guia de configurações mostra como, com diagramas.
 
+Se as barras apareceram depois de cortar a imagem, abra [**Cortar o espelhamento**](/docs/pt-BR/settings/#mirror_crop) e ative **Manter o corte no formato da tela do carro** ou, com Shizuku ou root, **Preencher a tela do carro**.
+
 #### A imagem fica esticada ou distorcida depois que o layout muda
 
 Isso acontece quando a área visível cresce ou encolhe na vista dividida. Girar o celular

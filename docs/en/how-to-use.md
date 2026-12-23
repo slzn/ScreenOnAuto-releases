@@ -120,6 +120,8 @@ the bars, at the cost of a little of its edge; the Settings Guide shows how with
 car's usable area exactly, turn on [**Match the phone screen to the car**](/docs/en/settings/#root_display_override) in Privileged
 Features (Shizuku or root).
 
+If the bars appeared after you cropped the picture, open [**Crop the mirror**](/docs/en/settings/#mirror_crop) and turn on **Keep the crop in the car screen's shape**, or with Shizuku or root, **Fill the car's screen**.
+
 #### Image looks stretched or distorted after the layout changes
 
 This happens when the visible area grows or shrinks in split view. Rotating the phone so

@@ -121,6 +121,8 @@ nelle impostazioni). Per riempire esattamente l'area utile dell'auto, attiva [**
 lo schermo del telefono a quello dell'auto**](/docs/it/settings/#root_display_override) nelle Funzioni privilegiate (Shizuku o
 root). Anche [**Regola larghezza del mirroring, Regola altezza del mirroring**](/docs/it/settings/#vd_gap) possono ingrandire l'immagine sopra le bande, sacrificando un po' del bordo; la Guida alle impostazioni lo mostra con degli schemi.
 
+Se le bande sono comparse dopo il ritaglio, apri [**Ritagliare il mirroring**](/docs/it/settings/#mirror_crop) e attiva **Mantieni il ritaglio nella forma dello schermo dell'auto** oppure, con Shizuku o root, **Riempi lo schermo dell'auto**.
+
 #### Immagine allungata o distorta dopo un cambio di layout
 
 Succede quando l'area visibile cresce o si riduce in vista divisa. Ruotare il telefono in

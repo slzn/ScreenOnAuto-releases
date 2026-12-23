@@ -114,6 +114,8 @@ Màn hình điện thoại và màn hình xe có tỉ lệ khung hình khác nha
 trên màn hình phản chiếu (hoặc [**Khóa hướng xoay khi kết nối**](/docs/vi/settings/#force_landscape) trong cài đặt). Để vừa khít vùng màn hình
 xe có thể dùng, hãy bật [**Khớp màn hình điện thoại với xe**](/docs/vi/settings/#root_display_override) trong Tính năng đặc quyền (Shizuku hoặc root). Bạn cũng có thể dùng [**Điều chỉnh chiều rộng phản chiếu, Điều chỉnh chiều cao phản chiếu**](/docs/vi/settings/#vd_gap) để phóng to hình đè lên các dải đen, đổi lại bị cắt mất một chút ở mép; trang Giải thích các cài đặt có hình minh họa.
 
+Nếu viền đen xuất hiện sau khi cắt hình, hãy mở [**Cắt hình phản chiếu**](/docs/vi/settings/#mirror_crop) và bật **Giữ khung cắt theo tỷ lệ màn hình xe**, hoặc nếu có Shizuku hay root thì bật **Lấp đầy màn hình xe**.
+
 #### Hình bị kéo giãn hoặc méo sau khi bố cục thay đổi
 
 Hiện tượng này xảy ra khi vùng hiển thị to ra hoặc nhỏ lại ở chế độ chia đôi màn hình. Xoay điện thoại

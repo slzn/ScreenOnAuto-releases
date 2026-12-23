@@ -372,6 +372,7 @@ While mirroring, reshapes the phone's screen to the car's aspect ratio, so the m
 
 It works whether the car shows bars left and right (first pair) or above and below (second pair), and on a large portrait head unit too (third pair — the phone stands upright; with [Orientation](#force_orientation_mode) set to auto-detect it locks to portrait by itself). The phone's physical screen keeps its shape, so once this is on **the phone itself** shows bars the other way round (above and below when the car had them left and right, and the reverse) — that is expected; the mirror on the car fills it exactly.
 
+- If you also use [Crop the mirror](#mirror_crop), what is left has a different shape and black bars can come back. Turn on **Fill the car's screen** on the crop page, and the phone's size is worked out from the cropped picture.
 - This is a system-level change that **survives a restart** until it is undone. Normally stopping mirroring or disconnecting undoes it automatically.
 - While the phone's screen is reshaped, an amber notice with a **Restore** button appears at the top of this section.
 - If the phone's screen is ever stuck in the wrong shape and you cannot open the app, run `adb shell wm size reset` and `adb shell wm density reset` from a computer.

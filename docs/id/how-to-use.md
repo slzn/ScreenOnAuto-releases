@@ -117,6 +117,8 @@ di layar pencerminan (atau [**Kunci orientasi saat terhubung**](/docs/id/setting
 layar mobil yang bisa dipakai, aktifkan [**Samakan layar ponsel dengan mobil**](/docs/id/settings/#root_display_override) di Fitur istimewa
 (Shizuku atau root). [**Sesuaikan lebar pencerminan, Sesuaikan tinggi pencerminan**](/docs/id/settings/#vd_gap) juga bisa memperbesar gambar hingga menutupi pita hitam, dengan sedikit tepi yang terpotong; Panduan Pengaturan menjelaskannya dengan diagram.
 
+Jika bilah hitam muncul setelah gambar dipangkas, buka [**Pangkas pencerminan**](/docs/id/settings/#mirror_crop) lalu aktifkan **Pertahankan area pangkas sesuai bentuk layar mobil** atau, dengan Shizuku atau root, **Penuhi layar mobil**.
+
 #### Gambar terlihat melar atau terdistorsi setelah tata letak berubah
 
 Ini terjadi saat area yang terlihat membesar atau mengecil dalam tampilan terpisah. Memutar

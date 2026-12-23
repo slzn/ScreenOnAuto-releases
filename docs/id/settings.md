@@ -372,6 +372,7 @@ Selama pencerminan, bentuk layar ponsel diubah mengikuti rasio aspek mobil, sehi
 
 Fitur ini bekerja baik saat mobil menampilkan pita di kiri dan kanan (pasangan pertama) maupun di atas dan bawah (pasangan kedua), dan juga pada head unit potret yang besar (pasangan ketiga — ponsel berdiri tegak; jika [Orientasi](#force_orientation_mode) diatur ke deteksi otomatis, ponsel terkunci ke potret dengan sendirinya). Layar fisik ponsel tetap berbentuk sama, jadi setelah ini aktif **ponsel itu sendiri** menampilkan pita ke arah sebaliknya (di atas dan bawah jika mobil menampilkannya di kiri dan kanan, dan sebaliknya) — itu wajar; pencerminan di mobil mengisinya dengan pas.
 
+- Jika Anda juga memakai [Pangkas pencerminan](#mirror_crop), bagian yang tersisa memiliki rasio berbeda dan bilah hitam bisa muncul lagi. Aktifkan **Penuhi layar mobil** di halaman pangkas, dan ukuran layar ponsel akan dihitung dari gambar yang sudah dipangkas.
 - Ini adalah perubahan tingkat sistem yang **tetap bertahan setelah dimulai ulang** sampai dibatalkan. Biasanya menghentikan pencerminan atau memutuskan koneksi membatalkannya secara otomatis.
 - Selama bentuk layar ponsel diubah, pemberitahuan berwarna kuning dengan tombol **Pulihkan** muncul di bagian atas bagian ini.
 - Jika layar ponsel suatu saat tersangkut dalam bentuk yang salah dan Anda tidak bisa membuka aplikasi, jalankan `adb shell wm size reset` dan `adb shell wm density reset` dari komputer.

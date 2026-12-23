@@ -372,6 +372,7 @@ Pendant la duplication, donne à l'écran du téléphone le rapport largeur/haut
 
 Cela fonctionne que la voiture affiche des bandes à gauche et à droite (première paire) ou en haut et en bas (deuxième paire), et aussi sur un grand autoradio en portrait (troisième paire — le téléphone est vertical ; avec [Orientation](#force_orientation_mode) réglé sur la détection selon l'écran de la voiture, il se verrouille de lui-même en portrait). L'écran physique du téléphone garde sa forme : une fois l'option activée, **le téléphone lui-même** affiche des bandes dans l'autre sens (en haut et en bas quand la voiture en avait à gauche et à droite, et inversement) — c'est normal ; la duplication dans la voiture la remplit exactement.
 
+- Si vous utilisez aussi [Rogner la duplication](#mirror_crop), ce qui reste a d'autres proportions et des bandes noires peuvent réapparaître. Activez **Remplir l'écran de la voiture** sur la page de rognage, et la taille du téléphone sera calculée d'après l'image rognée.
 - C'est une modification au niveau du système qui **persiste après un redémarrage** tant qu'elle n'est pas annulée. Normalement, arrêter la duplication ou se déconnecter l'annule automatiquement.
 - Tant que la forme de l'écran du téléphone est modifiée, un avis ambre avec un bouton **Rétablir** apparaît en haut de cette section.
 - Si l'écran du téléphone reste bloqué dans une mauvaise forme et que vous ne pouvez pas ouvrir l'app, exécutez `adb shell wm size reset` et `adb shell wm density reset` depuis un ordinateur.

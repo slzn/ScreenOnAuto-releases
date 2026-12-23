@@ -33,7 +33,7 @@
 - **Botões na tela** — Mostre ou oculte individualmente os botões da tela de espelhamento na página Botões na tela: Travar orientação, Escurecimento automático, Escurecimento noturno e Voltar / Início / Apps recentes do celular (até 4 ao mesmo tempo)
 - **Posição dos botões** — No espelhamento Legacy, alinhe os botões à esquerda, afaste-os da barra de navegação do celular ou defina a distância deles até as bordas (barra de atalhos também) para não cobrir os controles da própria central
 - **Ajuste do espelhamento** — Ajuste a largura/altura do espelhamento nas configurações avançadas para centrais que cortam as bordas; lá, o **Espelhamento desenhado pelo app** também evita a distorção na vista dividida
-- **Cortar o espelhamento** — Corte as bordas da imagem do celular, como a barra de status ou o espaço em volta de uma janela flutuante, e amplie o restante; arraste a moldura na prévia ou defina cada borda em pixels. Precisa do Espelhamento desenhado pelo app
+- **Cortar o espelhamento** — Corte as bordas da imagem do celular, como a barra de status ou o espaço em volta de uma janela flutuante, e amplie o restante; arraste a moldura na prévia ou defina cada borda em pixels; o resultado também pode preencher a tela do carro sem barras pretas. Precisa do Espelhamento desenhado pelo app
 - **Espelhamento no painel de instrumentos** — Mostre o celular também na tela atrás do volante, com um corte próprio, em carros que oferecem ao Android Auto uma tela no painel. Precisa do Espelhamento desenhado pelo app
 - **Encaminhamento de toque** *(experimental)* — Toque, role, deslize e use o gesto de pinça para ampliar na tela do Android Auto para controlar o celular
 

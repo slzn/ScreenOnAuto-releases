@@ -372,6 +372,7 @@ Yansıtma sırasında telefonun ekranını aracın en-boy oranına getirir; böy
 
 Araç solda ve sağda (ilk çift) ya da üstte ve altta (ikinci çift) şerit gösterse de çalışır, büyük dikey bir multimedya ünitesinde de çalışır (üçüncü çift — telefon dik durur; [Yön](#force_orientation_mode) otomatik algılamaya ayarlıysa kendiliğinden dikeye kilitlenir). Telefonun fiziksel ekranı şeklini korur; bu yüzden bu açıldığında **telefonun kendisi** şeritleri ters yönde gösterir (araçta solda ve sağdaysa üstte ve altta, ya da tersi) — bu beklenen bir durumdur; araçtaki yansıtma alanı tam olarak doldurur.
 
+- [Yansıtmayı kırp](#mirror_crop) ayarını da kullanıyorsanız kalan kısmın oranı değişir ve siyah şeritler geri gelebilir. Kırpma sayfasında **Araç ekranını doldur** seçeneğini açın; telefonun boyutu kırpılmış görüntüye göre hesaplanır.
 - Bu, geri alınana kadar **yeniden başlatmadan sonra da kalan** sistem düzeyinde bir değişikliktir. Normalde yansıtmayı durdurmak veya bağlantıyı kesmek onu otomatik olarak geri alır.
 - Telefonun ekranı yeniden şekillendirilmişken bu bölümün üstünde **Geri yükle** düğmeli sarı bir uyarı görünür.
 - Telefonun ekranı bir şekilde yanlış şekilde takılı kalırsa ve uygulamayı açamıyorsanız, bir bilgisayardan `adb shell wm size reset` ve `adb shell wm density reset` komutlarını çalıştırın.
