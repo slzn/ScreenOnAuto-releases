@@ -275,7 +275,7 @@
     <string name="crop_lock">Pertahankan area pangkas sesuai bentuk layar mobil</string>
     <string name="crop_lock_summary">Rasionya sama dengan layar mobil, jadi tidak ada pita hitam</string>
     <string name="crop_fill">Penuhi layar mobil</string>
-    <string name="crop_fill_summary">Mengubah ukuran layar ponsel saat Anda keluar dari halaman ini. Paling cocok untuk memotong bilah status dan navigasi</string>
+    <string name="crop_fill_summary">Menyesuaikan ukuran layar ponsel agar gambar yang tersisa setelah dipangkas memiliki rasio yang sama dengan layar mobil, tanpa pita hitam. Berlaku saat Anda keluar dari halaman ini, dan area yang terlihat ikut berubah</string>
     <string name="crop_fill_impossible">Pangkasan ini terlalu besar untuk memenuhi layar mobil</string>
     <string name="crop_shape_title">Bentuk layar</string>
     <string name="crop_shape_original">Bentuk asli ponsel</string>

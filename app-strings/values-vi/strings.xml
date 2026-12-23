@@ -275,7 +275,7 @@
     <string name="crop_lock">Giữ khung cắt theo tỷ lệ màn hình xe</string>
     <string name="crop_lock_summary">Cùng tỷ lệ với màn hình xe nên không có dải đen</string>
     <string name="crop_fill">Lấp đầy màn hình xe</string>
-    <string name="crop_fill_summary">Thay đổi kích thước màn hình điện thoại khi bạn rời trang này. Phù hợp nhất để cắt bỏ thanh trạng thái và thanh điều hướng</string>
+    <string name="crop_fill_summary">Điều chỉnh kích thước màn hình điện thoại để phần còn lại sau khi cắt có cùng tỷ lệ với màn hình xe nên không có dải đen. Có hiệu lực khi bạn rời trang này và vùng hiển thị cũng thay đổi theo</string>
     <string name="crop_fill_impossible">Phần cắt quá lớn nên không thể lấp đầy màn hình xe</string>
     <string name="crop_shape_title">Hình dạng màn hình</string>
     <string name="crop_shape_original">Hình dạng gốc của điện thoại</string>

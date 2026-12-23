@@ -276,7 +276,7 @@
     <string name="crop_lock">Mantener el recorte con la forma de la pantalla del coche</string>
     <string name="crop_lock_summary">Tiene la misma proporción que la pantalla del coche, por eso no hay franjas negras</string>
     <string name="crop_fill">Llenar la pantalla del coche</string>
-    <string name="crop_fill_summary">Cambia el tamaño de pantalla del teléfono al salir de esta página. Ideal para cortar las barras de estado y de navegación</string>
+    <string name="crop_fill_summary">Ajusta el tamaño de pantalla del teléfono para que lo que queda tras recortar tenga la proporción de la pantalla del coche, sin franjas negras. Se aplica al salir de esta página, y la zona visible también cambia</string>
     <string name="crop_fill_impossible">Este recorte es demasiado grande para llenar la pantalla del coche</string>
     <string name="crop_shape_title">Forma de la pantalla</string>
     <string name="crop_shape_original">La propia del teléfono</string>

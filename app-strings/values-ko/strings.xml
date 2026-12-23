@@ -275,7 +275,7 @@
     <string name="crop_lock">자르기 영역을 차량 화면 비율로 유지</string>
     <string name="crop_lock_summary">차량 화면과 비율이 같아 검은 띠가 생기지 않음</string>
     <string name="crop_fill">차량 화면 채우기</string>
-    <string name="crop_fill_summary">이 페이지를 나가면 휴대전화의 화면 크기를 변경합니다. 상태 표시줄과 내비게이션 바를 잘라낼 때 적합합니다</string>
+    <string name="crop_fill_summary">잘라낸 뒤 남은 화면이 차량 화면과 같은 비율이 되도록 휴대전화의 화면 크기를 조정해 검은 띠가 생기지 않습니다. 이 페이지를 나가면 적용되며, 보이는 영역도 함께 달라집니다</string>
     <string name="crop_fill_impossible">잘라낸 부분이 너무 커서 차량 화면을 채울 수 없습니다</string>
     <string name="crop_shape_title">화면 모양</string>
     <string name="crop_shape_original">휴대전화 원래 모양</string>

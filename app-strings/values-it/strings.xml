@@ -276,7 +276,7 @@
     <string name="crop_lock">Mantieni il ritaglio nella forma dello schermo dell\'auto</string>
     <string name="crop_lock_summary">Ha le stesse proporzioni dello schermo dell\'auto, quindi niente bande nere</string>
     <string name="crop_fill">Riempi lo schermo dell\'auto</string>
-    <string name="crop_fill_summary">Cambia le dimensioni dello schermo del telefono quando esci da questa pagina. Ideale per tagliare le barre di stato e di navigazione</string>
+    <string name="crop_fill_summary">Adatta le dimensioni dello schermo del telefono perché ciò che resta dopo il ritaglio abbia le proporzioni dello schermo dell\'auto, senza bande nere. Ha effetto quando esci da questa pagina e cambia anche l\'area visibile</string>
     <string name="crop_fill_impossible">Questo ritaglio è troppo grande per riempire lo schermo dell\'auto</string>
     <string name="crop_shape_title">Forma dello schermo</string>
     <string name="crop_shape_original">Quella del telefono</string>

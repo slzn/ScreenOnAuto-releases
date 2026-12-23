@@ -275,7 +275,7 @@
     <string name="crop_lock">คงกรอบครอบตัดตามสัดส่วนหน้าจอรถ</string>
     <string name="crop_lock_summary">สัดส่วนเดียวกับหน้าจอรถ จึงไม่มีแถบดำ</string>
     <string name="crop_fill">แสดงเต็มหน้าจอรถ</string>
-    <string name="crop_fill_summary">เปลี่ยนขนาดหน้าจอโทรศัพท์เมื่อออกจากหน้านี้ เหมาะสำหรับตัดแถบสถานะและแถบนำทางออก</string>
+    <string name="crop_fill_summary">ปรับขนาดหน้าจอโทรศัพท์ให้ภาพที่เหลือหลังครอบตัดมีสัดส่วนเดียวกับหน้าจอรถ จึงไม่มีแถบดำ จะมีผลเมื่อออกจากหน้านี้ และพื้นที่ที่มองเห็นจะเปลี่ยนตามไปด้วย</string>
     <string name="crop_fill_impossible">ครอบตัดมากเกินไปจนแสดงเต็มหน้าจอรถไม่ได้</string>
     <string name="crop_shape_title">รูปทรงหน้าจอ</string>
     <string name="crop_shape_original">รูปทรงเดิมของโทรศัพท์</string>

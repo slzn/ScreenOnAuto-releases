@@ -278,7 +278,7 @@
     <string name="crop_lock">Zachowaj kadr w kształcie ekranu samochodu</string>
     <string name="crop_lock_summary">Ma te same proporcje co ekran samochodu, więc nie ma czarnych pasów</string>
     <string name="crop_fill">Wypełnij ekran samochodu</string>
-    <string name="crop_fill_summary">Zmienia rozmiar ekranu telefonu po opuszczeniu tej strony. Najlepsze do odcięcia paska stanu i paska nawigacji</string>
+    <string name="crop_fill_summary">Dopasowuje rozmiar ekranu telefonu, aby obraz po przycięciu miał proporcje ekranu samochodu, bez czarnych pasów. Zaczyna obowiązywać po opuszczeniu tej strony, a widoczny obszar też się zmienia</string>
     <string name="crop_fill_impossible">To przycięcie jest zbyt duże, aby wypełnić ekran samochodu</string>
     <string name="crop_shape_title">Kształt ekranu</string>
     <string name="crop_shape_original">Własny telefonu</string>

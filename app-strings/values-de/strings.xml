@@ -276,7 +276,7 @@
     <string name="crop_lock">Zuschnitt in der Form des Autobildschirms halten</string>
     <string name="crop_lock_summary">Gleiches Seitenverhältnis wie der Autobildschirm, daher keine schwarzen Balken</string>
     <string name="crop_fill">Autobildschirm ausfüllen</string>
-    <string name="crop_fill_summary">Ändert beim Verlassen dieser Seite die Bildschirmgröße des Telefons. Am besten zum Abschneiden von Status- und Navigationsleiste</string>
+    <string name="crop_fill_summary">Passt die Bildschirmgröße des Telefons an, damit der Rest nach dem Zuschneiden das Seitenverhältnis des Autobildschirms hat, ohne schwarze Balken. Wird beim Verlassen dieser Seite wirksam; dabei ändert sich auch der sichtbare Bereich</string>
     <string name="crop_fill_impossible">Dieser Zuschnitt ist zu groß, um den Autobildschirm auszufüllen</string>
     <string name="crop_shape_title">Bildschirmform</string>
     <string name="crop_shape_original">Die des Telefons</string>

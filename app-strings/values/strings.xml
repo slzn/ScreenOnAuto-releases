@@ -309,7 +309,7 @@
     <string name="crop_lock_summary">The same shape as the car\'s screen, so there are no black bars</string>
     <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Fill the car\'s screen</string>
-    <string name="crop_fill_summary">Changes the phone\'s screen size when you leave this page. Best for cutting off the status and navigation bars</string>
+    <string name="crop_fill_summary">Resizes the phone\'s screen so that what is left after cropping has the car screen\'s shape, with no black bars. Takes effect when you leave this page, and the visible area changes with it</string>
     <string name="crop_fill_impossible">This crop is too large to fill the car\'s screen</string>
     <string name="crop_shape_title">Screen shape</string>
     <string name="crop_shape_original">The phone\'s own</string>

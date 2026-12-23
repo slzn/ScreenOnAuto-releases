@@ -275,7 +275,7 @@
     <string name="crop_lock">裁剪框保持车机比例</string>
     <string name="crop_lock_summary">与车机屏幕的比例相同，因此不会有黑边</string>
     <string name="crop_fill">填满车机屏幕</string>
-    <string name="crop_fill_summary">离开此页时会改变手机的屏幕尺寸，适合用来切掉状态栏和导航栏</string>
+    <string name="crop_fill_summary">调整手机屏幕尺寸，让裁剪后的画面与车机比例相同，因此不会有黑边。离开此页后才会生效，可视区域也会随之变动</string>
     <string name="crop_fill_impossible">裁剪的范围太大，无法填满车机屏幕</string>
     <string name="crop_shape_title">屏幕形状</string>
     <string name="crop_shape_original">手机原本的形状</string>

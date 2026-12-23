@@ -276,7 +276,7 @@
     <string name="crop_lock">Uitsnede in de vorm van het autoscherm houden</string>
     <string name="crop_lock_summary">Dezelfde verhouding als het autoscherm, dus geen zwarte balken</string>
     <string name="crop_fill">Autoscherm vullen</string>
-    <string name="crop_fill_summary">Wijzigt het schermformaat van de telefoon als je deze pagina verlaat. Vooral geschikt om de status- en navigatiebalk af te snijden</string>
+    <string name="crop_fill_summary">Past het schermformaat van de telefoon aan, zodat wat na het bijsnijden overblijft de verhouding van het autoscherm heeft, zonder zwarte balken. Gaat in als je deze pagina verlaat; het zichtbare gebied verandert dan mee</string>
     <string name="crop_fill_impossible">Er is te veel afgesneden om het autoscherm te vullen</string>
     <string name="crop_shape_title">Schermvorm</string>
     <string name="crop_shape_original">Die van de telefoon zelf</string>

@@ -275,7 +275,7 @@
     <string name="crop_lock">裁切框維持車機比例</string>
     <string name="crop_lock_summary">與車機螢幕的比例相同，因此不會有黑邊</string>
     <string name="crop_fill">填滿車機螢幕</string>
-    <string name="crop_fill_summary">離開此頁時會改變手機的螢幕尺寸，適合用來切掉狀態列和導覽列</string>
+    <string name="crop_fill_summary">調整手機螢幕尺寸，讓裁切後的畫面與車機比例相同，因此不會有黑邊。離開此頁後才會生效，可視區域也會隨之變動</string>
     <string name="crop_fill_impossible">裁切的範圍太大，無法填滿車機螢幕</string>
     <string name="crop_shape_title">螢幕形狀</string>
     <string name="crop_shape_original">手機原本的形狀</string>

@@ -276,7 +276,7 @@
     <string name="crop_lock">Manter o corte no formato da tela do carro</string>
     <string name="crop_lock_summary">Tem a mesma proporção da tela do carro, por isso não há faixas pretas</string>
     <string name="crop_fill">Preencher a tela do carro</string>
-    <string name="crop_fill_summary">Altera o tamanho da tela do telefone quando você sai desta página. Ideal para cortar as barras de status e de navegação</string>
+    <string name="crop_fill_summary">Ajusta o tamanho da tela do telefone para que o que sobra após o corte tenha a proporção da tela do carro, sem faixas pretas. Entra em vigor quando você sai desta página, e a área visível também muda</string>
     <string name="crop_fill_impossible">Este corte é grande demais para preencher a tela do carro</string>
     <string name="crop_shape_title">Formato da tela</string>
     <string name="crop_shape_original">O do próprio telefone</string>
