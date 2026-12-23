@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Connectez-vous d'abord à Shizuku ou Root",
   "pref_root_screen_off_summary": "Quand l'atténuation automatique se déclenche, éteint le rétroéclairage du téléphone ; la duplication continue dans la voiture",
   "pref_root_screen_off_title": "Éteindre l'écran du téléphone",
+  "pref_root_skip_consent_summary": "Ignorer la demande de capture d'écran du système à chaque démarrage de la duplication",
+  "pref_root_skip_consent_title": "Ne pas demander au démarrage de la duplication",
   "pref_root_summary": "Fonctions supplémentaires débloquées par Shizuku ou Root",
   "pref_root_title": "Fonctions privilégiées",
   "pref_root_touch_injection_summary": "Les touchers dans la voiture arrivent au téléphone comme de vrais gestes du doigt : appui long, glisser et plusieurs doigts",
@@ -161,7 +163,7 @@
   "value_off": "Désactivé"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

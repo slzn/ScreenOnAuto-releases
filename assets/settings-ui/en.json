@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Connect to Shizuku or root first",
   "pref_root_screen_off_summary": "When Auto Dim kicks in, switch the phone's backlight off; the mirror keeps running on the car",
   "pref_root_screen_off_title": "Turn the phone screen off",
+  "pref_root_skip_consent_summary": "Skip the system's screen capture dialog each time mirroring starts",
+  "pref_root_skip_consent_title": "Don't ask when mirroring starts",
   "pref_root_summary": "Extra features unlocked by Shizuku or root",
   "pref_root_title": "Privileged Features",
   "pref_root_touch_injection_summary": "Car touches reach the phone as real finger movements: long press, drag and multi-finger work",
@@ -161,7 +163,7 @@
   "value_off": "Off"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

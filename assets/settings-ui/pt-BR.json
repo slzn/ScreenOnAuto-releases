@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Conecte-se primeiro ao Shizuku ou Root",
   "pref_root_screen_off_summary": "Quando o escurecimento automático atua, desliga a luz de fundo do telefone; o espelhamento continua no carro",
   "pref_root_screen_off_title": "Desligar a tela do telefone",
+  "pref_root_skip_consent_summary": "Pular o aviso de captura de tela do sistema sempre que o espelhamento começar",
+  "pref_root_skip_consent_title": "Não perguntar ao iniciar o espelhamento",
   "pref_root_summary": "Recursos extras liberados pelo Shizuku ou Root",
   "pref_root_title": "Recursos privilegiados",
   "pref_root_touch_injection_summary": "Os toques no carro chegam ao telefone como movimentos reais do dedo: toque longo, arrastar e vários dedos",
@@ -161,7 +163,7 @@
   "value_off": "Desativado"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

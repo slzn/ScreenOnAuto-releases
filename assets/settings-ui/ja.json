@@ -118,6 +118,8 @@
   "pref_root_requires_connection": "先に Shizuku または Root に接続してください",
   "pref_root_screen_off_summary": "自動減光のときにスマホのバックライトを消します。車のミラーはそのまま",
   "pref_root_screen_off_title": "スマホの画面を消灯する",
+  "pref_root_skip_consent_summary": "ミラーリングを開始するたびに出る、システムの画面キャプチャ確認を省略",
+  "pref_root_skip_consent_title": "ミラーリング開始時に確認しない",
   "pref_root_summary": "Shizuku または Root で使える追加機能",
   "pref_root_title": "特権機能",
   "pref_root_touch_injection_summary": "車でのタッチを実際の指の動きとして送り、長押し・ドラッグ・マルチタッチが使えます",
@@ -160,7 +162,7 @@
   "value_off": "オフ"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Verbinde dich zuerst mit Shizuku oder Root",
   "pref_root_screen_off_summary": "Greift Auto-Dimmen, wird die Hintergrundbeleuchtung des Telefons ausgeschaltet; die Spiegelung läuft im Auto weiter",
   "pref_root_screen_off_title": "Telefonbildschirm ausschalten",
+  "pref_root_skip_consent_summary": "Die Systemabfrage zur Bildschirmaufnahme bei jedem Start der Spiegelung überspringen",
+  "pref_root_skip_consent_title": "Beim Start der Spiegelung nicht fragen",
   "pref_root_summary": "Zusätzliche Funktionen, die Shizuku oder Root freischalten",
   "pref_root_title": "Privilegierte Funktionen",
   "pref_root_touch_injection_summary": "Berührungen im Auto kommen als echte Fingerbewegungen an: langes Drücken, Ziehen und mehrere Finger",
@@ -161,7 +163,7 @@
   "value_off": "Aus"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Connettiti prima a Shizuku o Root",
   "pref_root_screen_off_summary": "Quando interviene l'oscuramento automatico, spegne la retroilluminazione del telefono; il mirroring prosegue in auto",
   "pref_root_screen_off_title": "Spegni lo schermo del telefono",
+  "pref_root_skip_consent_summary": "Saltare la richiesta di acquisizione schermo del sistema a ogni avvio del mirroring",
+  "pref_root_skip_consent_title": "Non chiedere all'avvio del mirroring",
   "pref_root_summary": "Funzioni aggiuntive sbloccate da Shizuku o Root",
   "pref_root_title": "Funzioni privilegiate",
   "pref_root_touch_injection_summary": "I tocchi in auto arrivano al telefono come veri movimenti del dito: pressione prolungata, trascinamento e più dita",
@@ -161,7 +163,7 @@
   "value_off": "Disattivato"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

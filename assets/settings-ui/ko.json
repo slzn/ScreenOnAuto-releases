@@ -118,6 +118,8 @@
   "pref_root_requires_connection": "먼저 Shizuku 또는 Root에 연결하세요",
   "pref_root_screen_off_summary": "자동 화면 어둡게가 작동하면 휴대폰 백라이트를 끄고, 차량 미러는 계속 실행",
   "pref_root_screen_off_title": "휴대전화 화면 끄기",
+  "pref_root_skip_consent_summary": "미러링을 시작할 때마다 나오는 시스템의 화면 캡처 확인 창을 건너뜀",
+  "pref_root_skip_consent_title": "미러링을 시작할 때 묻지 않기",
   "pref_root_summary": "Shizuku 또는 Root로 사용할 수 있는 추가 기능",
   "pref_root_title": "특권 기능",
   "pref_root_touch_injection_summary": "차량에서의 터치를 실제 손가락 움직임으로 전달해 길게 누르기, 드래그, 멀티 터치 지원",
@@ -160,7 +162,7 @@
   "value_off": "끔"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

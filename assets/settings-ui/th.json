@@ -118,6 +118,8 @@
   "pref_root_requires_connection": "เชื่อมต่อ Shizuku หรือ root ก่อน",
   "pref_root_screen_off_summary": "เมื่อหรี่อัตโนมัติทำงาน จะปิดไฟหน้าจอโทรศัพท์ แต่การสะท้อนบนรถยังทำงานต่อ",
   "pref_root_screen_off_title": "ปิดหน้าจอโทรศัพท์",
+  "pref_root_skip_consent_summary": "ข้ามกล่องโต้ตอบการจับภาพหน้าจอของระบบทุกครั้งที่เริ่มสะท้อนหน้าจอ",
+  "pref_root_skip_consent_title": "ไม่ต้องถามเมื่อเริ่มสะท้อนหน้าจอ",
   "pref_root_summary": "ฟีเจอร์เพิ่มเติมที่ปลดล็อกด้วย Shizuku หรือ root",
   "pref_root_title": "ฟีเจอร์สิทธิ์พิเศษ",
   "pref_root_touch_injection_summary": "การสัมผัสบนรถส่งถึงโทรศัพท์เหมือนนิ้วจริง: กดค้าง ลาก และหลายนิ้ว",
@@ -160,7 +162,7 @@
   "value_off": "ปิด"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

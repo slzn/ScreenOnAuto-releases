@@ -123,6 +123,8 @@
   "pref_root_requires_connection": "اتصل أولًا بـ Shizuku أو Root",
   "pref_root_screen_off_summary": "عند عمل التعتيم التلقائي تُطفأ إضاءة الهاتف الخلفية، ويستمر النسخ المطابق في السيارة",
   "pref_root_screen_off_title": "إطفاء شاشة الهاتف",
+  "pref_root_skip_consent_summary": "تخطي مربع حوار التقاط الشاشة الخاص بالنظام عند كل بدء للنسخ المطابق",
+  "pref_root_skip_consent_title": "عدم السؤال عند بدء النسخ المطابق",
   "pref_root_summary": "ميزات إضافية يتيحها Shizuku أو Root",
   "pref_root_title": "الميزات ذات الامتيازات",
   "pref_root_touch_injection_summary": "تصل لمسات السيارة إلى الهاتف كحركات إصبع حقيقية: الضغط المطوّل والسحب وعدة أصابع",
@@ -165,7 +167,7 @@
   "value_off": "إيقاف"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

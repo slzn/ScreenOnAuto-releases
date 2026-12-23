@@ -118,6 +118,8 @@
   "pref_root_requires_connection": "請先連線至 Shizuku 或 Root",
   "pref_root_screen_off_summary": "自動調暗時改為關閉手機背光，車機鏡像照常進行",
   "pref_root_screen_off_title": "關閉手機螢幕",
+  "pref_root_skip_consent_summary": "每次開始鏡像時，略過系統的螢幕擷取確認視窗",
+  "pref_root_skip_consent_title": "開始鏡像時不再詢問",
   "pref_root_summary": "由 Shizuku 或 Root 解鎖的額外功能",
   "pref_root_title": "特權功能",
   "pref_root_touch_injection_summary": "車機上的觸控以真實手指動作送到手機，支援長按、拖曳與多指手勢",
@@ -160,7 +162,7 @@
   "value_off": "關閉"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

@@ -118,6 +118,8 @@
   "pref_root_requires_connection": "Hãy kết nối với Shizuku hoặc Root trước",
   "pref_root_screen_off_summary": "Khi Tự động làm tối kích hoạt, tắt đèn nền điện thoại; phản chiếu vẫn chạy trên xe",
   "pref_root_screen_off_title": "Tắt màn hình điện thoại",
+  "pref_root_skip_consent_summary": "Bỏ qua hộp thoại ghi màn hình của hệ thống mỗi khi bắt đầu phản chiếu",
+  "pref_root_skip_consent_title": "Không hỏi khi bắt đầu phản chiếu",
   "pref_root_summary": "Các tính năng bổ sung được mở khóa bằng Shizuku hoặc Root",
   "pref_root_title": "Tính năng đặc quyền",
   "pref_root_touch_injection_summary": "Thao tác chạm trên xe đến điện thoại như cử động ngón tay thật: nhấn giữ, kéo và nhiều ngón",
@@ -160,7 +162,7 @@
   "value_off": "Tắt"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

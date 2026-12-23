@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Önce Shizuku veya Root ile bağlanın",
   "pref_root_screen_off_summary": "Otomatik karartma devreye girince telefonun arka ışığını kapatır; yansıtma araçta sürer",
   "pref_root_screen_off_title": "Telefon ekranını kapat",
+  "pref_root_skip_consent_summary": "Yansıtma her başladığında sistemin ekran yakalama onayını atla",
+  "pref_root_skip_consent_title": "Yansıtma başlarken sorma",
   "pref_root_summary": "Shizuku veya Root ile açılan ek özellikler",
   "pref_root_title": "Ayrıcalıklı özellikler",
   "pref_root_touch_injection_summary": "Araçtaki dokunuşlar telefona gerçek parmak hareketleri olarak ulaşır: uzun basma, sürükleme ve çok parmak",
@@ -161,7 +163,7 @@
   "value_off": "Kapalı"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

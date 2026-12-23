@@ -119,6 +119,8 @@
   "pref_root_requires_connection": "Conecta primero con Shizuku o Root",
   "pref_root_screen_off_summary": "Cuando actúa la atenuación automática, apaga la retroiluminación del teléfono; la duplicación sigue en el coche",
   "pref_root_screen_off_title": "Apagar la pantalla del teléfono",
+  "pref_root_skip_consent_summary": "Omitir el aviso de captura de pantalla del sistema cada vez que se inicia la duplicación",
+  "pref_root_skip_consent_title": "No preguntar al iniciar la duplicación",
   "pref_root_summary": "Funciones adicionales que desbloquea Shizuku o Root",
   "pref_root_title": "Funciones con privilegios",
   "pref_root_touch_injection_summary": "Los toques en el coche llegan al teléfono como movimientos reales del dedo: pulsación larga, arrastre y varios dedos",
@@ -161,7 +163,7 @@
   "value_off": "Desactivado"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }

@@ -118,6 +118,8 @@
   "pref_root_requires_connection": "Hubungkan dulu ke Shizuku atau Root",
   "pref_root_screen_off_summary": "Saat Peredupan otomatis bekerja, lampu latar ponsel dimatikan; pencerminan tetap berjalan di mobil",
   "pref_root_screen_off_title": "Matikan layar ponsel",
+  "pref_root_skip_consent_summary": "Lewati dialog perekaman layar dari sistem setiap kali pencerminan dimulai",
+  "pref_root_skip_consent_title": "Jangan tanya saat memulai pencerminan",
   "pref_root_summary": "Fitur tambahan yang dibuka oleh Shizuku atau Root",
   "pref_root_title": "Fitur istimewa",
   "pref_root_touch_injection_summary": "Sentuhan di mobil sampai ke ponsel sebagai gerakan jari nyata: tekan lama, seret, dan multi-jari",
@@ -160,7 +162,7 @@
   "value_off": "Mati"
  },
  "version": {
-  "code": 61,
-  "name": "1.12.1"
+  "code": 62,
+  "name": "1.12.2"
  }
 }
