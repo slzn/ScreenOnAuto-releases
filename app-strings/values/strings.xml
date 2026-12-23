@@ -108,6 +108,9 @@
     <string name="pref_root_status_connecting">Connecting via %1$s — waiting for permission</string>
     <string name="pref_root_force_waiting">Waiting for the superuser prompt to be answered</string>
     <string name="pref_root_features_category">Features</string>
+    <string name="pref_root_skip_consent_title">Don\'t ask when mirroring starts</string>
+    <string name="pref_root_skip_consent_summary">Skip the system\'s screen capture dialog each time mirroring starts</string>
+    <string name="pref_root_skip_consent_failed">Couldn\'t change the screen capture permission on this phone</string>
     <string name="pref_root_screen_off_title">Turn the phone screen off</string>
     <string name="pref_root_screen_off_summary">When Auto Dim kicks in, switch the phone\'s backlight off; the mirror keeps running on the car</string>
     <string name="pref_root_screen_off_requires_auto_dim">Requires \"Auto Dim Screen\" — turn it on first</string>

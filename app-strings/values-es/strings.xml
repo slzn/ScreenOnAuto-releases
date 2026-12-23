@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Conectando mediante %1$s: esperando el permiso</string>
     <string name="pref_root_force_waiting">Esperando a que se responda la solicitud de superusuario</string>
     <string name="pref_root_features_category">Funciones</string>
+    <string name="pref_root_skip_consent_title">No preguntar al iniciar la duplicación</string>
+    <string name="pref_root_skip_consent_summary">Omitir el aviso de captura de pantalla del sistema cada vez que se inicia la duplicación</string>
+    <string name="pref_root_skip_consent_failed">No se pudo cambiar el permiso de captura de pantalla en este teléfono</string>
     <string name="pref_root_screen_off_title">Apagar la pantalla del teléfono</string>
     <string name="pref_root_screen_off_summary">Cuando actúa la atenuación automática, apaga la retroiluminación del teléfono; la duplicación sigue en el coche</string>
     <string name="pref_root_screen_off_requires_auto_dim">Se requiere «Atenuar pantalla automáticamente» — actívalo primero</string>

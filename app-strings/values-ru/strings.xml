@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Подключение через %1$s — ожидание разрешения</string>
     <string name="pref_root_force_waiting">Ожидание ответа на запрос суперпользователя</string>
     <string name="pref_root_features_category">Функции</string>
+    <string name="pref_root_skip_consent_title">Не спрашивать при запуске дублирования</string>
+    <string name="pref_root_skip_consent_summary">Пропускать системный запрос на захват экрана при каждом запуске дублирования</string>
+    <string name="pref_root_skip_consent_failed">Не удалось изменить разрешение на захват экрана на этом телефоне</string>
     <string name="pref_root_screen_off_title">Выключать экран телефона</string>
     <string name="pref_root_screen_off_summary">Когда срабатывает автозатемнение, выключает подсветку телефона; дублирование в машине продолжается</string>
     <string name="pref_root_screen_off_requires_auto_dim">Требуется «Автозатемнение экрана» — сначала включите его</string>

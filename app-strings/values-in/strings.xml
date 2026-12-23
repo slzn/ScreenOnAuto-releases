@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Menghubungkan melalui %1$s — menunggu izin</string>
     <string name="pref_root_force_waiting">Menunggu permintaan superuser dijawab</string>
     <string name="pref_root_features_category">Fitur</string>
+    <string name="pref_root_skip_consent_title">Jangan tanya saat memulai pencerminan</string>
+    <string name="pref_root_skip_consent_summary">Lewati dialog perekaman layar dari sistem setiap kali pencerminan dimulai</string>
+    <string name="pref_root_skip_consent_failed">Tidak dapat mengubah izin perekaman layar di ponsel ini</string>
     <string name="pref_root_screen_off_title">Matikan layar ponsel</string>
     <string name="pref_root_screen_off_summary">Saat Peredupan otomatis bekerja, lampu latar ponsel dimatikan; pencerminan tetap berjalan di mobil</string>
     <string name="pref_root_screen_off_requires_auto_dim">Memerlukan “Redupkan layar otomatis” — aktifkan dulu</string>

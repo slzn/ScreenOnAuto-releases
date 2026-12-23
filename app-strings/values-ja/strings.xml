@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">%1$s 経由で接続中 — 許可を待っています</string>
     <string name="pref_root_force_waiting">スーパーユーザー要求への応答を待っています</string>
     <string name="pref_root_features_category">機能</string>
+    <string name="pref_root_skip_consent_title">ミラーリング開始時に確認しない</string>
+    <string name="pref_root_skip_consent_summary">ミラーリングを開始するたびに出る、システムの画面キャプチャ確認を省略</string>
+    <string name="pref_root_skip_consent_failed">このスマホでは画面キャプチャの権限を変更できませんでした</string>
     <string name="pref_root_screen_off_title">スマホの画面を消灯する</string>
     <string name="pref_root_screen_off_summary">自動減光のときにスマホのバックライトを消します。車のミラーはそのまま</string>
     <string name="pref_root_screen_off_requires_auto_dim">「自動減光」が必要です — まずオンにしてください</string>

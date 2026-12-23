@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">جارٍ الاتصال عبر %1$s — بانتظار الإذن</string>
     <string name="pref_root_force_waiting">بانتظار الرد على طلب صلاحية المستخدم المتميّز</string>
     <string name="pref_root_features_category">الميزات</string>
+    <string name="pref_root_skip_consent_title">عدم السؤال عند بدء النسخ المطابق</string>
+    <string name="pref_root_skip_consent_summary">تخطي مربع حوار التقاط الشاشة الخاص بالنظام عند كل بدء للنسخ المطابق</string>
+    <string name="pref_root_skip_consent_failed">تعذّر تغيير إذن التقاط الشاشة على هذا الهاتف</string>
     <string name="pref_root_screen_off_title">إطفاء شاشة الهاتف</string>
     <string name="pref_root_screen_off_summary">عند عمل التعتيم التلقائي تُطفأ إضاءة الهاتف الخلفية، ويستمر النسخ المطابق في السيارة</string>
     <string name="pref_root_screen_off_requires_auto_dim">يتطلب «تعتيم الشاشة تلقائيًا» — فعّله أولًا</string>

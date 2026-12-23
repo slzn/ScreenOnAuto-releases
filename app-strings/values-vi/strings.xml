@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Đang kết nối qua %1$s — đang chờ cấp quyền</string>
     <string name="pref_root_force_waiting">Đang chờ phản hồi cho yêu cầu superuser</string>
     <string name="pref_root_features_category">Tính năng</string>
+    <string name="pref_root_skip_consent_title">Không hỏi khi bắt đầu phản chiếu</string>
+    <string name="pref_root_skip_consent_summary">Bỏ qua hộp thoại ghi màn hình của hệ thống mỗi khi bắt đầu phản chiếu</string>
+    <string name="pref_root_skip_consent_failed">Không thể thay đổi quyền ghi màn hình trên điện thoại này</string>
     <string name="pref_root_screen_off_title">Tắt màn hình điện thoại</string>
     <string name="pref_root_screen_off_summary">Khi Tự động làm tối kích hoạt, tắt đèn nền điện thoại; phản chiếu vẫn chạy trên xe</string>
     <string name="pref_root_screen_off_requires_auto_dim">Cần “Tự động làm tối màn hình” — hãy bật trước</string>

@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Łączenie przez %1$s – oczekiwanie na uprawnienia</string>
     <string name="pref_root_force_waiting">Oczekiwanie na odpowiedź na prośbę o superużytkownika</string>
     <string name="pref_root_features_category">Funkcje</string>
+    <string name="pref_root_skip_consent_title">Nie pytaj przy starcie dublowania</string>
+    <string name="pref_root_skip_consent_summary">Pomijaj systemowe pytanie o przechwytywanie ekranu przy każdym starcie dublowania</string>
+    <string name="pref_root_skip_consent_failed">Nie udało się zmienić uprawnienia do przechwytywania ekranu na tym telefonie</string>
     <string name="pref_root_screen_off_title">Wyłącz ekran telefonu</string>
     <string name="pref_root_screen_off_summary">Gdy zadziała automatyczne przyciemnianie, wyłącza podświetlenie telefonu; dublowanie trwa w samochodzie</string>
     <string name="pref_root_screen_off_requires_auto_dim">Wymagane jest „Automatyczne przyciemnianie ekranu” – najpierw je włącz</string>

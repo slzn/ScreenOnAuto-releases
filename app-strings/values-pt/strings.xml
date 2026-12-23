@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Conectando via %1$s — aguardando a permissão</string>
     <string name="pref_root_force_waiting">Aguardando a resposta à solicitação de superusuário</string>
     <string name="pref_root_features_category">Recursos</string>
+    <string name="pref_root_skip_consent_title">Não perguntar ao iniciar o espelhamento</string>
+    <string name="pref_root_skip_consent_summary">Pular o aviso de captura de tela do sistema sempre que o espelhamento começar</string>
+    <string name="pref_root_skip_consent_failed">Não foi possível alterar a permissão de captura de tela neste telefone</string>
     <string name="pref_root_screen_off_title">Desligar a tela do telefone</string>
     <string name="pref_root_screen_off_summary">Quando o escurecimento automático atua, desliga a luz de fundo do telefone; o espelhamento continua no carro</string>
     <string name="pref_root_screen_off_requires_auto_dim">“Escurecimento automático” é necessário — ative-o primeiro</string>

@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Підключення через %1$s — очікування дозволу</string>
     <string name="pref_root_force_waiting">Очікування відповіді на запит суперкористувача</string>
     <string name="pref_root_features_category">Функції</string>
+    <string name="pref_root_skip_consent_title">Не питати під час запуску дублювання</string>
+    <string name="pref_root_skip_consent_summary">Пропускати системний запит на захоплення екрана під час кожного запуску дублювання</string>
+    <string name="pref_root_skip_consent_failed">Не вдалося змінити дозвіл на захоплення екрана на цьому телефоні</string>
     <string name="pref_root_screen_off_title">Вимикати екран телефона</string>
     <string name="pref_root_screen_off_summary">Коли спрацьовує автозатемнення, вимикає підсвітку телефона; дублювання в автомобілі триває</string>
     <string name="pref_root_screen_off_requires_auto_dim">Потрібно «Автоматичне затемнення екрана» — спочатку ввімкніть його</string>

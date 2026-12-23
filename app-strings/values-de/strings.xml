@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Verbinden über %1$s – warte auf die Berechtigung</string>
     <string name="pref_root_force_waiting">Warte auf die Antwort auf die Superuser-Abfrage</string>
     <string name="pref_root_features_category">Funktionen</string>
+    <string name="pref_root_skip_consent_title">Beim Start der Spiegelung nicht fragen</string>
+    <string name="pref_root_skip_consent_summary">Die Systemabfrage zur Bildschirmaufnahme bei jedem Start der Spiegelung überspringen</string>
+    <string name="pref_root_skip_consent_failed">Die Berechtigung zur Bildschirmaufnahme konnte auf diesem Telefon nicht geändert werden</string>
     <string name="pref_root_screen_off_title">Telefonbildschirm ausschalten</string>
     <string name="pref_root_screen_off_summary">Greift Auto-Dimmen, wird die Hintergrundbeleuchtung des Telefons ausgeschaltet; die Spiegelung läuft im Auto weiter</string>
     <string name="pref_root_screen_off_requires_auto_dim">„Auto-Dimmen“ ist erforderlich – schalte es zuerst ein</string>

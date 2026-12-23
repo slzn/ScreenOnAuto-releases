@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Connexion via %1$s — en attente de l\'autorisation</string>
     <string name="pref_root_force_waiting">En attente de la réponse à la demande de superutilisateur</string>
     <string name="pref_root_features_category">Fonctions</string>
+    <string name="pref_root_skip_consent_title">Ne pas demander au démarrage de la duplication</string>
+    <string name="pref_root_skip_consent_summary">Ignorer la demande de capture d\'écran du système à chaque démarrage de la duplication</string>
+    <string name="pref_root_skip_consent_failed">Impossible de modifier l\'autorisation de capture d\'écran sur ce téléphone</string>
     <string name="pref_root_screen_off_title">Éteindre l\'écran du téléphone</string>
     <string name="pref_root_screen_off_summary">Quand l\'atténuation automatique se déclenche, éteint le rétroéclairage du téléphone&#160;; la duplication continue dans la voiture</string>
     <string name="pref_root_screen_off_requires_auto_dim">«&#160;Atténuation automatique&#160;» est requis — activez-le d\'abord</string>
