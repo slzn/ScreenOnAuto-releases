@@ -15,6 +15,8 @@ Bạn có thể cấp trước quyền **Ghi màn hình (MediaProjection)** bằ
 
 Quyền này cũng bắt buộc cho **Chỉ phản chiếu ứng dụng này** (Android 15+) — thiếu nó, tính năng đó không hoạt động.
 
+Nếu có Shizuku hoặc root, công tắc [**Không hỏi khi bắt đầu phản chiếu**](/docs/vi/settings/#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
+
 ## Chuẩn bị
 
 - Đã cài [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) trên máy tính

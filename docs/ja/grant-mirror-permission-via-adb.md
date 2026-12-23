@@ -14,6 +14,8 @@ last_modified_at: 2026-10-15
 
 この権限は **このアプリだけをミラーリング**（Android 15 以上）にも必要で、付与しないとこの機能は動作しません。
 
+Shizuku または root があれば、[**ミラーリング開始時に確認しない**](/docs/ja/settings/#root_skip_consent) をオンにするだけで、パソコンなしで同じことができます。
+
 ## 準備するもの
 
 - パソコンにインストールした [ADB（Android Debug Bridge）](https://developer.android.com/tools/releases/platform-tools)

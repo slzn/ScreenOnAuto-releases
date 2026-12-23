@@ -66,6 +66,7 @@ et se raccroche d'elle-même dès que l'écran du véhicule est là.
 > Android demande toujours l'autorisation de capture d'écran au démarrage de la duplication.
 > Pour que ce soit vraiment sans intervention, accordez-la une fois à l'avance via ADB — voir
 > [Accorder la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/).
+> Avec Shizuku ou root, l'option [**Ne pas demander au démarrage de la duplication**](/docs/fr/settings/#root_skip_consent) fait la même chose sans ordinateur.
 
 ## Envoyer un broadcast
 

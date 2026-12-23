@@ -31,7 +31,7 @@ Alles Folgende geschieht auf deinem Telefon. Was es verlässt, geht nur an dein 
 | Bedienungshilfen-Dienst | Berührungen auf dem Autobildschirm in Berührungen auf dem Telefon umsetzen, dazu die Schaltflächen Zurück / Startseite / Letzte Apps. Er liest keine Bildschirminhalte und nutzt die Bedienungshilfen-Ereignisse nicht, die er erhält. |
 | Über anderen Apps anzeigen | Die Overlays für Auto-Dimmen, Ausrichtung sperren und Nachtdimmen. |
 | Systemeinstellungen ändern | Die Bildschirmdrehung während der Spiegelung sperren, ab Android 16 im Tablet-Modus. |
-| Shizuku oder Root (optional) | Die privilegierten Funktionen: Telefonbildschirm ausschalten, echte Toucheingabe, die Navigationstasten des Telefons sowie Bildschirmgröße, Dichte, Design, Schriftgröße, Navigationsmodus und Standard-Launcher (Start-App) des Telefons während der Spiegelung ändern. Die eigenen Werte des Telefons werden nach der Spiegelung wiederhergestellt. |
+| Shizuku oder Root (optional) | Die privilegierten Funktionen: Telefonbildschirm ausschalten, echte Toucheingabe, die Navigationstasten des Telefons sowie Bildschirmgröße, Dichte, Design, Schriftgröße, Navigationsmodus und Standard-Launcher (Start-App) des Telefons während der Spiegelung ändern. Die eigenen Werte des Telefons werden nach der Spiegelung wiederhergestellt. Wenn du den Schalter dafür einschaltest, kann die App die Bildschirmaufnahme auch ohne die Abfrage von Android starten; das bleibt so, bis du den Schalter ausschaltest oder die App deinstallierst. |
 
 ### Was gespeichert wird
 

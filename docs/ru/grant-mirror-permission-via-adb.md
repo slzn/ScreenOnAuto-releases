@@ -15,6 +15,8 @@ last_modified_at: 2026-11-10
 
 Это также необходимо для функции **Дублировать только это приложение** (Android 15+), которая без него не работает.
 
+С Shizuku или root то же самое без компьютера делает переключатель [**Не спрашивать при запуске дублирования**](/docs/ru/settings/#root_skip_consent).
+
 ## Что понадобится
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools), установленный на компьютере

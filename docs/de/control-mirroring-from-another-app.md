@@ -66,6 +66,7 @@ von selbst, sobald der Fahrzeugbildschirm da ist.
 > Android fragt beim Start der Spiegelung weiterhin nach der Bildschirmaufnahme-Berechtigung.
 > Damit es wirklich ohne Handgriff läuft, erteile sie einmal vorab per ADB – siehe
 > [Spiegelungsberechtigung per ADB erteilen](/docs/de/grant-mirror-permission-via-adb/).
+> Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [**Beim Start der Spiegelung nicht fragen**](/docs/de/settings/#root_skip_consent).
 
 ## Einen Broadcast senden
 

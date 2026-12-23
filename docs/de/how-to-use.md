@@ -92,6 +92,8 @@ Wenn du **Automatisch starten** lieber deaktiviert lässt:
 Genug vom Dialog bei jedem Start? Du kannst die Berechtigung einmalig per ADB erteilen
 – siehe [Spiegelungsberechtigung per ADB erteilen](/docs/de/grant-mirror-permission-via-adb/). Aktivierst du zusätzlich [**Spiegelung im Hintergrund starten**](/docs/de/settings/#silent_car_start), erscheint auch der Einstellungsbildschirm von ScreenOnAuto nicht auf dem Telefon: Du tippst im Auto auf den Eintrag, auf dem Telefon erscheint nichts, und die Spiegelung startet.
 
+Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [**Beim Start der Spiegelung nicht fragen**](/docs/de/settings/#root_skip_consent).
+
 ## Spiegelung beenden
 
 Jede dieser Möglichkeiten funktioniert:

@@ -40,6 +40,8 @@ ScreenOnAuto는 무료로 사용할 수 있습니다. 앱을 수정하거나 디
 
 마찬가지로 Shizuku 또는 루트가 필요한 휴대전화 화면 끄기는 미러링 중 휴대전화 화면을 끕니다. 화면이 다시 켜지지 않으면 휴대전화의 전원 버튼을 두 번 누르세요.
 
+[미러링을 시작할 때 묻지 않기](/docs/ko/settings/#root_skip_consent)(마찬가지로 Shizuku 또는 루트 필요)는 앱이 Android의 확인 창 없이 화면 캡처를 시작할 수 있게 합니다. 미러링이 끝나도 되돌아가지 않으며, 스위치를 끄거나 앱을 제거할 때까지 유지됩니다.
+
 ## Android Auto와 Google Play
 
 이 프로젝트는 Google과 제휴, 보증 또는 후원 관계가 없습니다. Android Auto는 Google LLC의 상표입니다.

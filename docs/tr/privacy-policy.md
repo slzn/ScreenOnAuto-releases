@@ -31,7 +31,7 @@ Aşağıdakilerin tümü telefonunuzda gerçekleşir. Telefondan çıkan her şe
 | Erişilebilirlik Hizmeti | Araç ekranındaki dokunmaları telefonda dokunmaya dönüştürmek ve Geri / Ana ekran / Son uygulamalar düğmeleri. Ekran içeriğini okumaz ve aldığı erişilebilirlik olaylarını kullanmaz. |
 | Diğer uygulamaların üzerinde göster | Otomatik Karartma, Yönü Kilitle ve Gece Karartması katmanları. |
 | Sistem ayarlarını değiştirme | Android 16 ve sonrasında tablet modunda, yansıtma sırasında ekran döndürmeyi kilitlemek. |
-| Shizuku veya root (isteğe bağlı) | Ayrıcalıklı özellikler: telefon ekranını kapatma, dokunma enjeksiyonu, telefonun gezinme düğmeleri ve yansıtma sırasında telefonun ekran boyutunu, yoğunluğunu, temasını, yazı tipi boyutunu, gezinme modunu ve varsayılan başlatıcısını (ana ekran uygulaması) değiştirme. Yansıtma bittiğinde telefonun kendi değerleri geri yüklenir. |
+| Shizuku veya root (isteğe bağlı) | Ayrıcalıklı özellikler: telefon ekranını kapatma, dokunma enjeksiyonu, telefonun gezinme düğmeleri ve yansıtma sırasında telefonun ekran boyutunu, yoğunluğunu, temasını, yazı tipi boyutunu, gezinme modunu ve varsayılan başlatıcısını (ana ekran uygulaması) değiştirme. Yansıtma bittiğinde telefonun kendi değerleri geri yüklenir. İlgili seçeneği açarsanız uygulama ekran yakalamayı Android'in onay penceresi olmadan da başlatabilir; bu, seçeneği kapatana veya uygulamayı kaldırana kadar geçerli kalır. |
 
 ### Neler saklanır
 

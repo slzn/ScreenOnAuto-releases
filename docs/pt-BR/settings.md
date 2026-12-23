@@ -43,7 +43,7 @@ Com esta opção ativada, o espelhamento pode ser iniciado pelo carro. Veja o qu
 5. O espelhamento começa e a tela do celular aparece no carro.
 
 > **💡 Dica**
-> - **Não quer permitir toda vez?** [Conceda a permissão de espelhamento via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/) uma vez e o diálogo deixa de aparecer, o que elimina a etapa 4 (até você desbloquear o celular, o carro mostra a tela de bloqueio).
+> - **Não quer permitir toda vez?** [Conceda a permissão de espelhamento via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/) uma vez e o diálogo deixa de aparecer, o que elimina a etapa 4 (até você desbloquear o celular, o carro mostra a tela de bloqueio). Com Shizuku ou root, a opção [Não perguntar ao iniciar o espelhamento](#root_skip_consent) faz o mesmo sem computador.
 > - **Não quer que a tela de configurações apareça?** Ative [Iniciar o espelhamento em segundo plano](#silent_car_start) em Avançado: na etapa 3, o celular vai direto para o diálogo de captura sem abrir o ScreenOnAuto. Com as duas coisas, a etapa 1 é tudo o que você faz, e nada aparece no celular.
 
 Com a opção desativada, a etapa 3 fica por sua conta: tocar numa entrada no carro só mostra a tela de espera “Inicie o espelhamento no celular”, e você abre o ScreenOnAuto no celular e toca em <span class="sp-ui-go">Iniciar espelhamento</span>; depois vem a etapa 4, como acima.
@@ -77,7 +77,7 @@ Abre um app no celular — um mapa ou um player de música, por exemplo — assi
 
 Envia ao carro só o app de [Lançar app automaticamente](#auto_launch_package), acima, em vez da tela inteira do celular. Se você mudar para outro app no celular, a tela do carro fica em branco até você voltar — útil quando passageiros ou notificações não devem aparecer no carro.
 
-A linha só aparece no **Android 15 e mais recentes**, depois que você [concedeu a permissão de espelhamento via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/). Ela fica acinzentada até um app ser escolhido em Lançar app automaticamente.
+A linha só aparece no **Android 15 e mais recentes**, depois que você [concedeu a permissão de espelhamento via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/). Ela fica acinzentada até um app ser escolhido em Lançar app automaticamente. Com Shizuku ou root, a opção [Não perguntar ao iniciar o espelhamento](#root_skip_consent) faz o mesmo sem computador.
 
 **Quando você precisa dela:**
 
@@ -293,7 +293,7 @@ Quando o espelhamento [começa pelo carro](#auto_start_mirror), a tela de config
 
 > **💡 Dica**
 >
-> Some a isso a [permissão de espelhamento concedida via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/) e o diálogo de captura também some: toque numa entrada no carro e nada aparece no celular — o espelhamento simplesmente começa, sem você mexer no celular. Até você desbloquear o celular, o carro mostra a tela de bloqueio.
+> Some a isso a [permissão de espelhamento concedida via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/) e o diálogo de captura também some: toque numa entrada no carro e nada aparece no celular — o espelhamento simplesmente começa, sem você mexer no celular. Até você desbloquear o celular, o carro mostra a tela de bloqueio. Com Shizuku ou root, a opção [Não perguntar ao iniciar o espelhamento](#root_skip_consent) faz o mesmo sem computador.
 
 #### Compartilhar só a tela inteira {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Ainda vê as duas opções? O Android 16 tem uma substituição de compatibilida
 
 ## Recursos privilegiados {#root_features}
 
-Os recursos desta página precisam do [Shizuku](https://shizuku.rikka.app/) ou de root, porque alteram configurações do sistema que um app comum não pode mexer. Cada um devolve a configuração original do celular quando o espelhamento termina.
+Os recursos desta página precisam do [Shizuku](https://shizuku.rikka.app/) ou de root, porque alteram configurações do sistema que um app comum não pode mexer. Cada um devolve a configuração original do celular quando o espelhamento termina. A exceção é [Não perguntar ao iniciar o espelhamento](#root_skip_consent), que fica como você deixar.
 
 ### Conexão {#root_status}
 
@@ -318,6 +318,14 @@ Basta iniciar o Shizuku de novo: o ScreenOnAuto reconecta sozinho. Para pular at
 Se o gerenciador de root estiver oculto ou renomeado, o app não enxerga o root, e o quadro de conexão nunca o oferece. Tocar nesta linha pede root diretamente ao su. Ela só aparece enquanto o root não é detectado e nada está conectado.
 
 ### Recursos {#category_root_features}
+
+#### Não perguntar ao iniciar o espelhamento {#root_skip_consent}
+
+Permite que o ScreenOnAuto comece a capturar a tela sem o aviso do Android. O efeito é o mesmo de [Conceder Permissão de Espelhamento via ADB](/docs/pt-BR/grant-mirror-permission-via-adb/), mas sem computador. Requer Android 10 ou superior.
+
+- O Shizuku ou root só precisa estar conectado para mudar esta opção. Depois disso, o espelhamento começa sem o aviso mesmo que o Shizuku não esteja em execução.
+- Alguns celulares (MIUI / HyperOS) apagam a permissão ao reiniciar. O app a restaura na próxima vez que o Shizuku ou root se conectar, então o aviso pode aparecer uma vez.
+- Com a opção ativada, o Android 14 e superiores não oferecem mais compartilhar só um app. No Android 15 ou superior, use [Espelhar apenas este app](#single_app_mirror) para isso.
 
 #### Desligar a tela do telefone {#root_screen_off}
 

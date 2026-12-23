@@ -49,6 +49,7 @@ Opcional — requiere [Shizuku](https://shizuku.rikka.app/) (recomendado: [Shizu
 
 También con Shizuku o root:
 
+- **No preguntar al iniciar la duplicación** *(Android 10+)* — Omite cada vez el aviso de captura de pantalla del sistema, sin necesidad de ordenador
 - **Botones de navegación del teléfono** — Atrás / Inicio / Apps recientes sin ningún Servicio de accesibilidad activado; actívalos en **Botones en pantalla → Botones de función**
 - **Seguir el modo día/noche del coche** *(Android 10+)* — Cambia el teléfono entre tema claro y oscuro junto con Android Auto durante la duplicación
 - **Tamaño de fuente durante la duplicación** — Usa otro tamaño de fuente en el teléfono durante la duplicación
@@ -129,7 +130,7 @@ Si falta cualquiera de las **dos** entradas anteriores, reinstala — con KingIn
 | Modificar ajustes del sistema | Bloquear orientación en Android 16 y posteriores en modo tablet |
 | Servicio de accesibilidad | Reenvío táctil y botones Atrás / Inicio / Recientes (no hace falta con las funciones privilegiadas) |
 
-> **Consejo:** para evitar el diálogo de permiso de captura de pantalla en cada inicio, puedes concederlo una sola vez vía ADB — consulta [Conceder Permiso de Duplicación por ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Conceder-Permiso-de-Duplicación-por-ADB). Esto es también lo que habilita **Duplicar solo esta app**.
+> **Consejo:** para evitar el diálogo de permiso de captura de pantalla en cada inicio, puedes concederlo una sola vez vía ADB — consulta [Conceder Permiso de Duplicación por ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Conceder-Permiso-de-Duplicación-por-ADB). Esto es también lo que habilita **Duplicar solo esta app**. Con Shizuku o root, el interruptor [**No preguntar al iniciar la duplicación**](https://screenonauto.lzn.idv.tw/docs/es/settings/#root_skip_consent) hace lo mismo sin ordenador.
 
 ## Privacidad
 

@@ -16,6 +16,8 @@ Vous pouvez pré-accorder la permission de **capture d'écran (MediaProjection)*
 
 Elle est aussi indispensable pour **Dupliquer seulement cette application** (Android 15+), qui ne fonctionne pas sans elle.
 
+Avec Shizuku ou root, l'option [**Ne pas demander au démarrage de la duplication**](/docs/fr/settings/#root_skip_consent) fait la même chose sans ordinateur.
+
 ## Prérequis
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) installé sur votre ordinateur

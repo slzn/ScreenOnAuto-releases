@@ -43,7 +43,7 @@ With this on, mirroring can be started from the car. Here is what happens (steps
 5. Mirroring starts and the phone's screen appears on the car.
 
 > **💡 Tip**
-> - **Don't want to allow it every time?** [Grant the mirror permission via ADB](/docs/en/grant-mirror-permission-via-adb/) once and the dialog stops appearing, which removes step 4 (until you unlock the phone, the car shows its lock screen).
+> - **Don't want to allow it every time?** [Grant the mirror permission via ADB](/docs/en/grant-mirror-permission-via-adb/) once and the dialog stops appearing, which removes step 4 (until you unlock the phone, the car shows its lock screen). With Shizuku or root, the [Don't ask when mirroring starts](#root_skip_consent) switch does the same without a computer.
 > - **Don't want the settings screen to come up?** Turn on [Start mirroring in the background](#silent_car_start) under Advanced: in step 3 the phone goes straight to the capture dialog without opening ScreenOnAuto. With both, step 1 is all you do, and nothing shows on the phone at all.
 
 With it off, step 3 is yours: tapping an entry on the car only shows the "Start mirroring on your phone" waiting screen, and you open ScreenOnAuto on the phone and tap <span class="sp-ui-go">Start mirroring</span> yourself, then step 4 as above.
@@ -77,7 +77,7 @@ Opens an app on the phone — say a map or a music player — as soon as mirrori
 
 Sends only the [Auto Launch App](#auto_launch_package) above to the car instead of the whole phone screen. Switch to another app on the phone and the car screen goes blank until you come back — useful when passengers or notifications should not show up on the car.
 
-The row appears only on **Android 15 and above**, after you have [granted the mirror permission via ADB](/docs/en/grant-mirror-permission-via-adb/). It is greyed out until an Auto Launch App is chosen.
+The row appears only on **Android 15 and above**, after you have [granted the mirror permission via ADB](/docs/en/grant-mirror-permission-via-adb/). It is greyed out until an Auto Launch App is chosen. With Shizuku or root, the [Don't ask when mirroring starts](#root_skip_consent) switch does the same without a computer.
 
 **When you need it:**
 
@@ -293,7 +293,7 @@ When mirroring [starts from the car](#auto_start_mirror), ScreenOnAuto's setting
 
 > **💡 Tip**
 >
-> Add the [mirror permission granted via ADB](/docs/en/grant-mirror-permission-via-adb/) and the capture dialog goes too: tap an entry on the car and nothing comes up on the phone at all — mirroring just starts, without touching the phone. Until you unlock the phone, the car shows its lock screen.
+> Add the [mirror permission granted via ADB](/docs/en/grant-mirror-permission-via-adb/) and the capture dialog goes too: tap an entry on the car and nothing comes up on the phone at all — mirroring just starts, without touching the phone. Until you unlock the phone, the car shows its lock screen. With Shizuku or root, the [Don't ask when mirroring starts](#root_skip_consent) switch does the same without a computer.
 
 #### Share the entire screen only {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Still seeing both choices? Android 16 has a compatibility override in Developer 
 
 ## Privileged Features {#root_features}
 
-The features on this page need [Shizuku](https://shizuku.rikka.app/) or root, because they change system settings an ordinary app cannot touch. Each one puts the phone's own setting back when mirroring ends.
+The features on this page need [Shizuku](https://shizuku.rikka.app/) or root, because they change system settings an ordinary app cannot touch. Each one puts the phone's own setting back when mirroring ends. The exception is [Don't ask when mirroring starts](#root_skip_consent), which stays as you set it.
 
 ### Connection {#root_status}
 
@@ -318,6 +318,14 @@ Starting Shizuku again is enough — ScreenOnAuto reconnects on its own. To skip
 If the root manager is hidden or renamed, the app cannot see root, and the connection box never offers it. Tapping this row asks su for root directly. It shows only while root is not detected and nothing is connected.
 
 ### Features {#category_root_features}
+
+#### Don't ask when mirroring starts {#root_skip_consent}
+
+Lets ScreenOnAuto start capturing the screen without Android's dialog, the same as [Grant Mirror Permission via ADB](/docs/en/grant-mirror-permission-via-adb/) but with no computer. Needs Android 10 or above.
+
+- Shizuku or root has to be connected only to change this switch. After that, mirroring starts without the dialog even when Shizuku isn't running.
+- Some phones (MIUI / HyperOS) drop the permission at a restart. The app restores it the next time Shizuku or root connects, so the dialog may appear once.
+- With it on, Android 14 and above no longer offer to share just one app. On Android 15 and above, use [Mirror only this app](#single_app_mirror) for that.
 
 #### Turn the phone screen off {#root_screen_off}
 

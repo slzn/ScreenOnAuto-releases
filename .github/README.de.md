@@ -49,6 +49,7 @@ Optional – erfordert [Shizuku](https://shizuku.rikka.app/) (empfohlen: [Shizuk
 
 Außerdem mit Shizuku oder Root:
 
+- **Beim Start der Spiegelung nicht fragen** *(Android 10+)* – Überspringt bei jedem Start die Systemabfrage zur Bildschirmaufnahme, ganz ohne Computer
 - **Navigationsschaltflächen des Telefons** – Zurück / Startbildschirm / Letzte Apps ohne aktivierten Bedienungshilfen-Dienst; aktiviere sie unter **Bildschirm-Schaltflächen → Funktionsschaltflächen**
 - **Tag-/Nachtmodus des Autos folgen** *(Android 10+)* – Schaltet das Telefon während der Spiegelung zusammen mit Android Auto zwischen hellem und dunklem Design um
 - **Schriftgröße während der Spiegelung** – Gibt dem Telefon während der Spiegelung eine andere Schriftgröße
@@ -129,7 +130,7 @@ Startklar? Siehe **[Verwendung](https://github.com/slzn/ScreenOnAuto-releases/wi
 | Systemeinstellungen ändern | Ausrichtung sperren ab Android 16 im Tablet-Modus |
 | Bedienungshilfen-Dienst | Touch-Weiterleitung und die Schaltflächen Zurück / Startseite / Letzte Apps (mit den privilegierten Funktionen nicht nötig) |
 
-> **Tipp:** Um den Berechtigungsdialog für die Bildschirmaufnahme nicht bei jedem Start zu sehen, kannst du die Berechtigung einmalig per ADB erteilen – siehe [Spiegelungsberechtigung per ADB erteilen](https://github.com/slzn/ScreenOnAuto-releases/wiki/Spiegelungsberechtigung-per-ADB-erteilen). Damit wird auch **Nur diese App spiegeln** freigeschaltet.
+> **Tipp:** Um den Berechtigungsdialog für die Bildschirmaufnahme nicht bei jedem Start zu sehen, kannst du die Berechtigung einmalig per ADB erteilen – siehe [Spiegelungsberechtigung per ADB erteilen](https://github.com/slzn/ScreenOnAuto-releases/wiki/Spiegelungsberechtigung-per-ADB-erteilen). Damit wird auch **Nur diese App spiegeln** freigeschaltet. Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [**Beim Start der Spiegelung nicht fragen**](https://screenonauto.lzn.idv.tw/docs/de/settings/#root_skip_consent).
 
 ## Datenschutz
 

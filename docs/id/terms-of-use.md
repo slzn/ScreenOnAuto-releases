@@ -40,6 +40,8 @@ Pengembalian bisa gagal, misalnya jika koneksi ke Shizuku terputus tepat saat An
 
 Matikan layar ponsel, yang juga memerlukan Shizuku atau root, mematikan layar ponsel selama pencerminan. Jika layar tidak menyala kembali, tekan tombol daya ponsel dua kali.
 
+[Jangan tanya saat memulai pencerminan](/docs/id/settings/#root_skip_consent), juga dengan Shizuku atau root, membuat aplikasi dapat mulai merekam layar tanpa dialog Android. Ini tidak dibatalkan saat pencerminan berakhir: tetap berlaku sampai Anda menonaktifkan sakelar atau mencopot aplikasi.
+
 ## Android Auto dan Google Play
 
 Proyek ini tidak berafiliasi dengan, tidak didukung oleh, dan tidak disponsori oleh Google. Android Auto adalah merek dagang Google LLC.

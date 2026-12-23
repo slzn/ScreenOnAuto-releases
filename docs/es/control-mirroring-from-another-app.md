@@ -65,6 +65,7 @@ cuanto la pantalla del coche está disponible.
 > Android sigue pidiendo el permiso de captura de pantalla cuando arranca la duplicación.
 > Para que sea realmente automático, concédelo una vez por adelantado con ADB — consulta
 > [Conceder Permiso de Duplicación por ADB](/docs/es/grant-mirror-permission-via-adb/).
+> Con Shizuku o root, el interruptor [**No preguntar al iniciar la duplicación**](/docs/es/settings/#root_skip_consent) hace lo mismo sin ordenador.
 
 ## Enviar un broadcast
 

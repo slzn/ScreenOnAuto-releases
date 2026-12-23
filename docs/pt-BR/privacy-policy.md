@@ -31,7 +31,7 @@ Tudo o que está abaixo acontece no seu celular. O que sai dele vai apenas para 
 | Serviço de acessibilidade | Transformar toques na tela do carro em toques no celular, e os botões Voltar / Início / Recentes. Ele não lê o conteúdo da tela e não usa os eventos de acessibilidade que recebe. |
 | Sobrepor a outros apps | As sobreposições de Escurecimento automático, Travar orientação e Escurecimento noturno. |
 | Modificar configurações do sistema | Travar a rotação da tela durante o espelhamento, no Android 16 e posteriores em modo tablet. |
-| Shizuku ou root (opcional) | Os recursos privilegiados: desligar a tela do celular, injeção de toque, os botões de navegação do celular e alterar o tamanho da tela, a densidade, o tema, o tamanho da fonte, o modo de navegação e o launcher padrão (app de tela inicial) do celular durante o espelhamento. Os valores originais do celular são restaurados quando o espelhamento termina. |
+| Shizuku ou root (opcional) | Os recursos privilegiados: desligar a tela do celular, injeção de toque, os botões de navegação do celular e alterar o tamanho da tela, a densidade, o tema, o tamanho da fonte, o modo de navegação e o launcher padrão (app de tela inicial) do celular durante o espelhamento. Os valores originais do celular são restaurados quando o espelhamento termina. Se você ativar a opção correspondente, o app também pode iniciar a captura de tela sem o aviso do Android; isso permanece até você desativar a opção ou desinstalar o app. |
 
 ### O que é armazenado
 

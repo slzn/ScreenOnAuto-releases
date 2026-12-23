@@ -49,6 +49,7 @@ Opsional — memerlukan [Shizuku](https://shizuku.rikka.app/) (disarankan: [Shiz
 
 Juga dengan Shizuku atau root:
 
+- **Jangan tanya saat memulai pencerminan** *(Android 10+)* — Selalu melewati dialog perekaman layar dari sistem, tanpa perlu komputer
 - **Tombol navigasi ponsel** — Kembali / Beranda / Aplikasi terbaru tanpa mengaktifkan Layanan Aksesibilitas; aktifkan di **Tombol layar → Tombol fungsi**
 - **Ikuti mode siang/malam mobil** *(Android 10+)* — Selama pencerminan, ponsel beralih antara tema terang dan gelap bersama Android Auto
 - **Ukuran font saat pencerminan** — Gunakan ukuran font lain di ponsel selama pencerminan
@@ -129,7 +130,7 @@ Siap? Lihat **[Cara Menggunakan](https://github.com/slzn/ScreenOnAuto-releases/w
 | Ubah setelan sistem | Kunci orientasi di Android 16 dan yang lebih baru dalam mode tablet |
 | Layanan Aksesibilitas | Penerusan sentuhan & tombol Kembali / Beranda / Aplikasi terbaru (tidak diperlukan dengan fitur istimewa) |
 
-> **Tips:** Agar dialog izin Perekaman layar tidak muncul setiap kali aplikasi dibuka, Anda bisa memberikan izin itu lebih dulu lewat ADB — lihat [Berikan Izin Pencerminan melalui ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Berikan-Izin-Pencerminan-melalui-ADB). Cara ini juga yang membuka fitur **Cerminkan aplikasi ini saja**.
+> **Tips:** Agar dialog izin Perekaman layar tidak muncul setiap kali aplikasi dibuka, Anda bisa memberikan izin itu lebih dulu lewat ADB — lihat [Berikan Izin Pencerminan melalui ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Berikan-Izin-Pencerminan-melalui-ADB). Cara ini juga yang membuka fitur **Cerminkan aplikasi ini saja**. Dengan Shizuku atau root, sakelar [**Jangan tanya saat memulai pencerminan**](https://screenonauto.lzn.idv.tw/docs/id/settings/#root_skip_consent) melakukan hal yang sama tanpa komputer.
 
 ## Privasi
 

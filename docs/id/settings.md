@@ -43,7 +43,7 @@ Jika ini aktif, pencerminan bisa dimulai dari mobil. Inilah yang terjadi (langka
 5. Pencerminan dimulai dan layar ponsel tampil di mobil.
 
 > **💡 Tips**
-> - **Tidak mau mengizinkan setiap kali?** [Berikan izin pencerminan melalui ADB](/docs/id/grant-mirror-permission-via-adb/) sekali saja dan dialog tidak muncul lagi, sehingga langkah 4 hilang (sampai Anda membuka kunci ponsel, mobil menampilkan layar kuncinya).
+> - **Tidak mau mengizinkan setiap kali?** [Berikan izin pencerminan melalui ADB](/docs/id/grant-mirror-permission-via-adb/) sekali saja dan dialog tidak muncul lagi, sehingga langkah 4 hilang (sampai Anda membuka kunci ponsel, mobil menampilkan layar kuncinya). Dengan Shizuku atau root, sakelar [Jangan tanya saat memulai pencerminan](#root_skip_consent) melakukan hal yang sama tanpa komputer.
 > - **Tidak mau layar pengaturan muncul?** Aktifkan [Mulai pencerminan di latar belakang](#silent_car_start) di Lanjutan: pada langkah 3, ponsel langsung menampilkan dialog perekaman tanpa membuka ScreenOnAuto. Dengan keduanya, Anda cukup melakukan langkah 1, dan tidak ada apa pun yang muncul di ponsel.
 
 Jika nonaktif, langkah 3 menjadi bagian Anda: mengetuk entri di mobil hanya menampilkan layar tunggu “Mulai pencerminan di ponsel”, lalu Anda sendiri yang membuka ScreenOnAuto di ponsel dan mengetuk <span class="sp-ui-go">Mulai pencerminan</span>, kemudian langkah 4 seperti di atas.
@@ -77,7 +77,7 @@ Membuka sebuah aplikasi di ponsel — misalnya peta atau pemutar musik — begit
 
 Hanya mengirim aplikasi dari [Luncurkan aplikasi otomatis](#auto_launch_package) di atas ke mobil, bukan seluruh layar ponsel. Beralih ke aplikasi lain di ponsel dan layar mobil menjadi kosong sampai Anda kembali — berguna jika penumpang atau notifikasi tidak boleh tampil di mobil.
 
-Baris ini hanya muncul di **Android 15 dan yang lebih baru**, setelah Anda [memberikan izin pencerminan melalui ADB](/docs/id/grant-mirror-permission-via-adb/). Baris ini berwarna abu-abu sampai aplikasi untuk Luncurkan aplikasi otomatis dipilih.
+Baris ini hanya muncul di **Android 15 dan yang lebih baru**, setelah Anda [memberikan izin pencerminan melalui ADB](/docs/id/grant-mirror-permission-via-adb/). Baris ini berwarna abu-abu sampai aplikasi untuk Luncurkan aplikasi otomatis dipilih. Dengan Shizuku atau root, sakelar [Jangan tanya saat memulai pencerminan](#root_skip_consent) melakukan hal yang sama tanpa komputer.
 
 **Kapan Anda memerlukannya:**
 
@@ -293,7 +293,7 @@ Saat pencerminan [dimulai dari mobil](#auto_start_mirror), layar pengaturan Scre
 
 > **💡 Tips**
 >
-> Tambahkan [izin pencerminan yang diberikan melalui ADB](/docs/id/grant-mirror-permission-via-adb/) dan dialog perekaman juga hilang: ketuk entri di mobil dan tidak ada apa pun yang muncul di ponsel — pencerminan langsung dimulai, tanpa menyentuh ponsel. Sampai Anda membuka kunci ponsel, mobil menampilkan layar kuncinya.
+> Tambahkan [izin pencerminan yang diberikan melalui ADB](/docs/id/grant-mirror-permission-via-adb/) dan dialog perekaman juga hilang: ketuk entri di mobil dan tidak ada apa pun yang muncul di ponsel — pencerminan langsung dimulai, tanpa menyentuh ponsel. Sampai Anda membuka kunci ponsel, mobil menampilkan layar kuncinya. Dengan Shizuku atau root, sakelar [Jangan tanya saat memulai pencerminan](#root_skip_consent) melakukan hal yang sama tanpa komputer.
 
 #### Bagikan seluruh layar saja {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Masih melihat kedua pilihan? Android 16 punya penggantian kompatibilitas di Opsi
 
 ## Fitur istimewa {#root_features}
 
-Fitur di halaman ini memerlukan [Shizuku](https://shizuku.rikka.app/) atau root, karena fitur-fitur ini mengubah setelan sistem yang tidak bisa disentuh aplikasi biasa. Masing-masing mengembalikan setelan ponsel ke semula saat pencerminan berakhir.
+Fitur di halaman ini memerlukan [Shizuku](https://shizuku.rikka.app/) atau root, karena fitur-fitur ini mengubah setelan sistem yang tidak bisa disentuh aplikasi biasa. Masing-masing mengembalikan setelan ponsel ke semula saat pencerminan berakhir. Pengecualiannya adalah [Jangan tanya saat memulai pencerminan](#root_skip_consent), yang tetap seperti yang Anda atur.
 
 ### Koneksi {#root_status}
 
@@ -318,6 +318,14 @@ Cukup jalankan Shizuku lagi, dan ScreenOnAuto akan tersambung kembali dengan sen
 Jika pengelola root disembunyikan atau diganti namanya, aplikasi tidak bisa melihat root, dan kotak koneksi tidak pernah menawarkannya. Mengetuk baris ini meminta root langsung ke su. Baris ini hanya tampil selama root tidak terdeteksi dan tidak ada yang terhubung.
 
 ### Fitur {#category_root_features}
+
+#### Jangan tanya saat memulai pencerminan {#root_skip_consent}
+
+Membuat ScreenOnAuto mulai merekam layar tanpa dialog Android. Efeknya sama dengan [Berikan Izin Pencerminan melalui ADB](/docs/id/grant-mirror-permission-via-adb/), tetapi tanpa komputer. Memerlukan Android 10 atau yang lebih baru.
+
+- Shizuku atau root hanya perlu terhubung saat mengubah sakelar ini. Setelah itu, pencerminan dimulai tanpa dialog meskipun Shizuku tidak berjalan.
+- Beberapa ponsel (MIUI / HyperOS) menghapus izin ini saat dimulai ulang. Aplikasi memulihkannya saat Shizuku atau root terhubung lagi, jadi dialog bisa muncul sekali.
+- Saat aktif, Android 14 dan yang lebih baru tidak lagi menawarkan berbagi satu aplikasi saja. Di Android 15 dan yang lebih baru, gunakan [Cerminkan aplikasi ini saja](#single_app_mirror) untuk itu.
 
 #### Matikan layar ponsel {#root_screen_off}
 

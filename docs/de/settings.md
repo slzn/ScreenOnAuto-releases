@@ -43,7 +43,7 @@ Ist diese Option an, lässt sich die Spiegelung vom Auto aus starten. So läuft 
 5. Die Spiegelung startet, und der Telefonbildschirm erscheint im Auto.
 
 > **💡 Tipp**
-> - **Du willst nicht jedes Mal zustimmen?** [Erteile die Spiegelungsberechtigung einmal per ADB](/docs/de/grant-mirror-permission-via-adb/), dann erscheint der Dialog nicht mehr und Schritt 4 entfällt (bis du das Telefon entsperrst, zeigt das Auto den Sperrbildschirm).
+> - **Du willst nicht jedes Mal zustimmen?** [Erteile die Spiegelungsberechtigung einmal per ADB](/docs/de/grant-mirror-permission-via-adb/), dann erscheint der Dialog nicht mehr und Schritt 4 entfällt (bis du das Telefon entsperrst, zeigt das Auto den Sperrbildschirm). Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [Beim Start der Spiegelung nicht fragen](#root_skip_consent).
 > - **Der Einstellungsbildschirm soll nicht aufgehen?** Schalte unter Erweitert [Spiegelung im Hintergrund starten](#silent_car_start) ein: In Schritt 3 geht das Telefon direkt zum Aufnahme-Dialog, ohne ScreenOnAuto zu öffnen. Mit beidem bleibt dir nur Schritt 1, und auf dem Telefon erscheint überhaupt nichts.
 
 Ist die Option aus, ist Schritt 3 deine Sache: Ein Tippen auf einen Eintrag im Auto zeigt nur den Wartebildschirm „Spiegelung auf dem Handy starten“, und du öffnest ScreenOnAuto auf dem Telefon und tippst selbst auf <span class="sp-ui-go">Spiegelung starten</span>; danach folgt Schritt 4 wie oben.
@@ -77,7 +77,7 @@ Wie lange das Telefon unbenutzt sein muss, bevor es gedimmt wird: 15, 30 (Standa
 
 Schickt statt des ganzen Telefonbildschirms nur die oben gewählte [App automatisch starten](#auto_launch_package) ins Auto. Wechselst du am Telefon zu einer anderen App, bleibt der Autobildschirm leer, bis du zurückkommst – praktisch, wenn Mitfahrende oder Benachrichtigungen nicht im Auto auftauchen sollen.
 
-Die Zeile erscheint nur ab **Android 15**, nachdem du die [Spiegelungsberechtigung per ADB erteilt](/docs/de/grant-mirror-permission-via-adb/) hast. Sie ist ausgegraut, bis eine App für App automatisch starten gewählt ist.
+Die Zeile erscheint nur ab **Android 15**, nachdem du die [Spiegelungsberechtigung per ADB erteilt](/docs/de/grant-mirror-permission-via-adb/) hast. Sie ist ausgegraut, bis eine App für App automatisch starten gewählt ist. Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [Beim Start der Spiegelung nicht fragen](#root_skip_consent).
 
 **Wann du sie brauchst:**
 
@@ -293,7 +293,7 @@ Wird die Spiegelung [vom Auto aus gestartet](#auto_start_mirror), kommt der Eins
 
 > **💡 Tipp**
 >
-> Kommt die [per ADB erteilte Spiegelungsberechtigung](/docs/de/grant-mirror-permission-via-adb/) dazu, entfällt auch der Aufnahme-Dialog: Tippe im Auto auf einen Eintrag, und auf dem Telefon erscheint überhaupt nichts – die Spiegelung startet einfach, ohne dass du das Telefon anfasst. Bis du das Telefon entsperrst, zeigt das Auto den Sperrbildschirm.
+> Kommt die [per ADB erteilte Spiegelungsberechtigung](/docs/de/grant-mirror-permission-via-adb/) dazu, entfällt auch der Aufnahme-Dialog: Tippe im Auto auf einen Eintrag, und auf dem Telefon erscheint überhaupt nichts – die Spiegelung startet einfach, ohne dass du das Telefon anfasst. Bis du das Telefon entsperrst, zeigt das Auto den Sperrbildschirm. Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [Beim Start der Spiegelung nicht fragen](#root_skip_consent).
 
 #### Nur den gesamten Bildschirm teilen {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Siehst du trotzdem beide Auswahlmöglichkeiten? Android 16 hat in den Entwickler
 
 ## Privilegierte Funktionen {#root_features}
 
-Die Funktionen auf dieser Seite brauchen [Shizuku](https://shizuku.rikka.app/) oder Root, weil sie Systemeinstellungen ändern, an die eine normale App nicht herankommt. Jede stellt die eigene Einstellung des Telefons wieder her, wenn die Spiegelung endet.
+Die Funktionen auf dieser Seite brauchen [Shizuku](https://shizuku.rikka.app/) oder Root, weil sie Systemeinstellungen ändern, an die eine normale App nicht herankommt. Jede stellt die eigene Einstellung des Telefons wieder her, wenn die Spiegelung endet. Die Ausnahme ist [Beim Start der Spiegelung nicht fragen](#root_skip_consent): Dieser Schalter bleibt so, wie du ihn einstellst.
 
 ### Verbindung {#root_status}
 
@@ -318,6 +318,14 @@ Shizuku einfach neu zu starten genügt – ScreenOnAuto verbindet sich von selbs
 Ist die Root-Verwaltung versteckt oder umbenannt, kann die App Root nicht erkennen, und das Verbindungsfeld bietet es nie an. Ein Tippen auf diese Zeile fordert Root direkt über su an. Sie erscheint nur, solange Root nicht erkannt und nichts verbunden ist.
 
 ### Funktionen {#category_root_features}
+
+#### Beim Start der Spiegelung nicht fragen {#root_skip_consent}
+
+ScreenOnAuto startet die Bildschirmaufnahme ohne die Abfrage von Android. Die Wirkung ist dieselbe wie bei [Spiegelungsberechtigung per ADB erteilen](/docs/de/grant-mirror-permission-via-adb/), nur ohne Computer. Benötigt Android 10 oder höher.
+
+- Shizuku oder Root muss nur verbunden sein, um diesen Schalter zu ändern. Danach startet die Spiegelung ohne Abfrage, auch wenn Shizuku nicht läuft.
+- Manche Telefone (MIUI / HyperOS) löschen die Berechtigung bei einem Neustart. Die App stellt sie wieder her, sobald Shizuku oder Root das nächste Mal verbunden ist; die Abfrage kann also einmal erscheinen.
+- Ist der Schalter an, bieten Android 14 und höher nicht mehr an, nur eine App zu teilen. Nutze dafür ab Android 15 [Nur diese App spiegeln](#single_app_mirror).
 
 #### Telefonbildschirm ausschalten {#root_screen_off}
 

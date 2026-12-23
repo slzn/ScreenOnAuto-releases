@@ -31,7 +31,7 @@ All of the following happens on your phone. Whatever leaves it goes only to your
 | Accessibility Service | Turning taps on the car screen into taps on the phone, and the Back / Home / Recent apps buttons. It does not read screen content and does not use the accessibility events it receives. |
 | Display Over Other Apps | The Auto Dim, Lock Orientation and Night Dim overlays. |
 | Modify System Settings | Locking the screen rotation while mirroring, on Android 16 and later in tablet mode. |
-| Shizuku or root (optional) | The privileged features: turning the phone screen off, touch injection, the phone navigation buttons, and changing the phone's screen size, density, theme, font size, navigation mode and default launcher (home app) while mirroring. The phone's own values are put back when mirroring ends. |
+| Shizuku or root (optional) | The privileged features: turning the phone screen off, touch injection, the phone navigation buttons, and changing the phone's screen size, density, theme, font size, navigation mode and default launcher (home app) while mirroring. The phone's own values are put back when mirroring ends. If you turn on the switch for it, the app may also start screen capture without Android's dialog; this stays until you turn the switch off or uninstall the app. |
 
 ### What is stored
 

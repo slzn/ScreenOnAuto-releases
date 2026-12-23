@@ -40,6 +40,8 @@ ScreenOnAuto 可免費使用。你不得修改或反編譯這個 app 後再發�
 
 同樣需要 Shizuku 或 root 的「關閉手機螢幕」，會在鏡像期間關閉手機的螢幕。如果螢幕沒有重新亮起，請連按手機電源鍵兩次。
 
+[開始鏡像時不再詢問](/docs/zh-TW/settings/#root_skip_consent)（同樣需要 Shizuku 或 root）讓 app 開始擷取螢幕時不顯示 Android 的確認視窗。鏡像結束後不會還原，會保留到你關閉開關或移除 app 為止。
+
 ## Android Auto 與 Google Play
 
 ScreenOnAuto 與 Google 無任何關聯，亦未獲其認可或贊助。Android Auto 為 Google LLC 之商標。

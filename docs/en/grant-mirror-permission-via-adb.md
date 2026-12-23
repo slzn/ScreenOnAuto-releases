@@ -16,6 +16,8 @@ You can pre-grant the **Screen Capture (MediaProjection)** permission with ADB s
 
 It is also required for **Mirror only this app** (Android 15+), which does not work without it.
 
+With Shizuku or root, the [**Don't ask when mirroring starts**](/docs/en/settings/#root_skip_consent) switch does the same without a computer.
+
 ## Prerequisites
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) installed on your computer

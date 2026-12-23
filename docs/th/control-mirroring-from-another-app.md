@@ -51,6 +51,7 @@ adb shell am start -a idv.lzn.screenonauto.action.START_MIRROR \
 
 > **ℹ️ หมายเหตุ**
 > Android ยังคงขอสิทธิ์บันทึกหน้าจอเมื่อเริ่มสะท้อนหน้าจอ หากต้องการให้ไม่ต้องแตะอะไรเลยจริงๆ ให้มอบสิทธิ์ล่วงหน้าหนึ่งครั้งผ่าน ADB — ดู[ให้สิทธิ์สะท้อนหน้าจอผ่าน ADB](/docs/th/grant-mirror-permission-via-adb/)
+> หากมี Shizuku หรือ root สวิตช์ [**ไม่ต้องถามเมื่อเริ่มสะท้อนหน้าจอ**](/docs/th/settings/#root_skip_consent) ให้ผลเหมือนกันโดยไม่ต้องใช้คอมพิวเตอร์
 
 ## ส่ง broadcast
 

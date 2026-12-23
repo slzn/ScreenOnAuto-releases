@@ -49,6 +49,7 @@ Tùy chọn — cần [Shizuku](https://shizuku.rikka.app/) (khuyên dùng [Shiz
 
 Cũng với Shizuku hoặc root:
 
+- **Không hỏi khi bắt đầu phản chiếu** *(Android 10+)* — Luôn bỏ qua hộp thoại ghi màn hình của hệ thống, không cần máy tính
 - **Nút điều hướng của điện thoại** — Quay lại / Màn hình chính / Ứng dụng gần đây mà không cần bật Dịch vụ hỗ trợ tiếp cận; bật các nút trong **Nút trên màn hình → Nút chức năng**
 - **Theo chế độ ngày/đêm của xe** *(Android 10+)* — Trong khi phản chiếu, điện thoại chuyển giữa giao diện sáng và tối cùng với Android Auto
 - **Cỡ chữ khi phản chiếu** — Dùng một cỡ chữ khác trên điện thoại trong khi phản chiếu
@@ -129,7 +130,7 @@ Sẵn sàng rồi? Xem **[Cách sử dụng](https://github.com/slzn/ScreenOnAut
 | Sửa đổi các tùy chọn cài đặt hệ thống | Khóa hướng xoay trên Android 16 trở lên ở chế độ máy tính bảng |
 | Dịch vụ hỗ trợ tiếp cận | Chuyển tiếp cảm ứng & các nút Quay lại / Màn hình chính / Ứng dụng gần đây (không cần khi dùng tính năng đặc quyền) |
 
-> **Mẹo:** Để hộp thoại xin quyền Ghi màn hình không hiện ra mỗi lần mở, bạn có thể cấp trước quyền này qua ADB — xem [Cấp quyền phản chiếu qua ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Cấp-quyền-phản-chiếu-qua-ADB). Đây cũng là điều kiện để dùng **Chỉ phản chiếu ứng dụng này**.
+> **Mẹo:** Để hộp thoại xin quyền Ghi màn hình không hiện ra mỗi lần mở, bạn có thể cấp trước quyền này qua ADB — xem [Cấp quyền phản chiếu qua ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Cấp-quyền-phản-chiếu-qua-ADB). Đây cũng là điều kiện để dùng **Chỉ phản chiếu ứng dụng này**. Nếu có Shizuku hoặc root, công tắc [**Không hỏi khi bắt đầu phản chiếu**](https://screenonauto.lzn.idv.tw/docs/vi/settings/#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
 
 ## Quyền riêng tư
 

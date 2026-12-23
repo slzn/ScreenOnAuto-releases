@@ -65,6 +65,7 @@ non appena lo schermo dell'auto è disponibile.
 > Android continua a chiedere l'autorizzazione di cattura schermo quando il mirroring parte.
 > Per renderlo davvero a mani libere, concedila una volta in anticipo via ADB — vedi
 > [Concedere il permesso di mirroring via ADB](/docs/it/grant-mirror-permission-via-adb/).
+> Con Shizuku o root, l'opzione [**Non chiedere all'avvio del mirroring**](/docs/it/settings/#root_skip_consent) fa la stessa cosa senza computer.
 
 ## Inviare un broadcast
 

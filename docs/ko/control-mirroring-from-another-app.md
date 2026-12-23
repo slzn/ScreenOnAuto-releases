@@ -64,6 +64,7 @@ adb shell am start -a idv.lzn.screenonauto.action.START_MIRROR \
 > 미러링이 시작될 때 Android는 여전히 화면 캡처 권한을 요청합니다. 완전히 손대지 않게
 > 하려면 ADB로 한 번 미리 부여하십시오 —
 > [ADB로 미러링 권한 부여](/docs/ko/grant-mirror-permission-via-adb/) 참조.
+> Shizuku 또는 루트가 있으면 컴퓨터 없이 [**미러링을 시작할 때 묻지 않기**](/docs/ko/settings/#root_skip_consent) 스위치로 같은 효과를 얻을 수 있습니다.
 
 ## 브로드캐스트 보내기
 

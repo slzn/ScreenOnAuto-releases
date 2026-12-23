@@ -40,6 +40,8 @@ La restauración puede fallar, por ejemplo si se pierde la conexión con Shizuku
 
 Apagar la pantalla del teléfono, también con Shizuku o root, apaga la pantalla del teléfono durante la duplicación. Si la pantalla no vuelve a encenderse, pulsa dos veces el botón de encendido del teléfono.
 
+[No preguntar al iniciar la duplicación](/docs/es/settings/#root_skip_consent), también con Shizuku o root, permite que la app inicie la captura de pantalla sin el aviso de Android. No se deshace al terminar la duplicación: se mantiene hasta que desactives el interruptor o desinstales la app.
+
 ## Android Auto y Google Play
 
 Este proyecto no está afiliado, respaldado ni patrocinado por Google. Android Auto es una marca de Google LLC.

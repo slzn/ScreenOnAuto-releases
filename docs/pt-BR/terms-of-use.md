@@ -40,6 +40,8 @@ A restauração pode falhar, por exemplo se a conexão com o Shizuku cair no mom
 
 Desligar a tela do telefone, também com Shizuku ou root, desliga a tela do celular durante o espelhamento. Se a tela não voltar a acender, pressione o botão liga/desliga do celular duas vezes.
 
+[Não perguntar ao iniciar o espelhamento](/docs/pt-BR/settings/#root_skip_consent), também com Shizuku ou root, permite que o app inicie a captura de tela sem o aviso do Android. Isso não é desfeito quando o espelhamento termina: permanece até você desativar a opção ou desinstalar o app.
+
 ## Android Auto e Google Play
 
 Este projeto não é afiliado, endossado ou patrocinado pelo Google. Android Auto é uma marca registrada da Google LLC.

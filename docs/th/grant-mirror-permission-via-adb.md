@@ -15,6 +15,8 @@ last_modified_at: 2026-11-18
 
 สิทธิ์นี้ยังจำเป็นสำหรับ **สะท้อนเฉพาะแอปนี้** (Android 15 ขึ้นไป) ซึ่งใช้งานไม่ได้หากไม่มีสิทธิ์นี้
 
+หากมี Shizuku หรือ root สวิตช์ [**ไม่ต้องถามเมื่อเริ่มสะท้อนหน้าจอ**](/docs/th/settings/#root_skip_consent) ให้ผลเหมือนกันโดยไม่ต้องใช้คอมพิวเตอร์
+
 ## สิ่งที่ต้องมี
 
 - ติดตั้ง [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) ในคอมพิวเตอร์แล้ว

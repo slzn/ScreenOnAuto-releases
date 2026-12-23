@@ -15,6 +15,8 @@ last_modified_at: 2026-10-14
 
 這也是使用**只鏡像這個應用程式**（Android 15+）的必要條件——沒有預先授權，這項功能無法運作。
 
+有 Shizuku 或 root 的話，開啟[**開始鏡像時不再詢問**](/docs/zh-TW/settings/#root_skip_consent)就有同樣的效果，不需要電腦。
+
 ## 前置需求
 
 - 在電腦上安裝 [ADB（Android Debug Bridge）](https://developer.android.com/tools/releases/platform-tools)

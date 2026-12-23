@@ -16,6 +16,8 @@ ADB로 **화면 캡처 (MediaProjection)** 권한을 미리 부여해 두면 이
 
 **이 앱만 미러링**(Android 15 이상)을 쓰려면 이 권한 부여가 반드시 필요합니다. 권한이 없으면 이 기능은 동작하지 않습니다.
 
+Shizuku 또는 루트가 있으면 컴퓨터 없이 [**미러링을 시작할 때 묻지 않기**](/docs/ko/settings/#root_skip_consent) 스위치로 같은 효과를 얻을 수 있습니다.
+
 ## 사전 준비
 
 - 컴퓨터에 [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) 설치

@@ -73,6 +73,8 @@ Android Auto のアプリランチャーには、ミラーリングの項目が 
 
 毎回ダイアログが出るのが面倒な場合は、ADB で一度だけ権限を事前に付与できます。[ADB でミラーリング権限を付与](/docs/ja/grant-mirror-permission-via-adb/) を参照してください。さらに [**バックグラウンドでミラーリングを開始**](/docs/ja/settings/#silent_car_start) をオンにすると、ScreenOnAuto の設定画面もスマホに表示されません。車で項目をタップすると、スマホには何も表示されずにミラーリングが始まります。
 
+Shizuku または root があれば、[**ミラーリング開始時に確認しない**](/docs/ja/settings/#root_skip_consent) をオンにするだけで、パソコンなしで同じことができます。
+
 ## ミラーリングを停止する
 
 次のどの方法でも停止できます。

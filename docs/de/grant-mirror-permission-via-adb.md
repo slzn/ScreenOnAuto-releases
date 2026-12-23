@@ -17,6 +17,8 @@ einen Berechtigungsdialog. Du kannst die Berechtigung **Bildschirmaufnahme
 
 Sie ist außerdem Voraussetzung für **Nur diese App spiegeln** (Android 15+), das ohne sie nicht funktioniert.
 
+Mit Shizuku oder Root erreichst du dasselbe ohne Computer über den Schalter [**Beim Start der Spiegelung nicht fragen**](/docs/de/settings/#root_skip_consent).
+
 ## Voraussetzungen
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) auf dem Computer installiert

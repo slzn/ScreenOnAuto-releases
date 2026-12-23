@@ -31,7 +31,7 @@ Tutto quanto segue avviene sul telefono. Ciò che ne esce va solo all'auto, tram
 | Servizio di accessibilità | Trasformare i tocchi sullo schermo dell'auto in tocchi sul telefono, oltre ai pulsanti Indietro / Home / Recenti. Non legge il contenuto dello schermo e non usa gli eventi di accessibilità che riceve. |
 | Mostra sopra le altre app | Le sovrapposizioni di Oscuramento automatico, Blocca orientamento e Oscuramento notturno. |
 | Modifica impostazioni di sistema | Bloccare la rotazione dello schermo durante il mirroring, su Android 16 e versioni successive in modalità tablet. |
-| Shizuku o root (facoltativo) | Le funzioni privilegiate: spegnere lo schermo del telefono, l'iniezione tocco, i pulsanti di navigazione del telefono e modificare dimensioni dello schermo, densità, tema, dimensione del carattere, modalità di navigazione e launcher predefinito (app per la schermata Home) del telefono durante il mirroring. I valori originali del telefono vengono ripristinati al termine del mirroring. |
+| Shizuku o root (facoltativo) | Le funzioni privilegiate: spegnere lo schermo del telefono, l'iniezione tocco, i pulsanti di navigazione del telefono e modificare dimensioni dello schermo, densità, tema, dimensione del carattere, modalità di navigazione e launcher predefinito (app per la schermata Home) del telefono durante il mirroring. I valori originali del telefono vengono ripristinati al termine del mirroring. Se attivi l'opzione corrispondente, l'app può anche avviare l'acquisizione dello schermo senza la richiesta di Android; resta così finché non disattivi l'opzione o disinstalli l'app. |
 
 ### Cosa viene salvato
 

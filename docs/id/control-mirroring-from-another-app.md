@@ -65,6 +65,7 @@ menunggu, lalu berjalan sendiri begitu layar mobil tersedia.
 > Android tetap meminta izin perekaman layar saat pencerminan dimulai. Agar benar-benar tanpa
 > sentuhan tangan, berikan izin itu sekali lewat ADB — lihat
 > [Berikan Izin Pencerminan melalui ADB](/docs/id/grant-mirror-permission-via-adb/).
+> Dengan Shizuku atau root, sakelar [**Jangan tanya saat memulai pencerminan**](/docs/id/settings/#root_skip_consent) melakukan hal yang sama tanpa komputer.
 
 ## Mengirim broadcast
 

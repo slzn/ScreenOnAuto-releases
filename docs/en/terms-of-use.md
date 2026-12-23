@@ -40,6 +40,8 @@ Putting them back can fail, for example if the connection to Shizuku is lost at 
 
 Turn the Phone Screen Off, also with Shizuku or root, switches the phone's display off while mirroring. If the screen doesn't come back on, press the phone's power button twice.
 
+[Don't ask when mirroring starts](/docs/en/settings/#root_skip_consent), also with Shizuku or root, lets the app start screen capture without Android's dialog. It is not undone when mirroring ends: it stays until you turn the switch off or uninstall the app.
+
 ## Android Auto and Google Play
 
 ScreenOnAuto is not affiliated with, endorsed by, or sponsored by Google. Android Auto is a trademark of Google LLC.

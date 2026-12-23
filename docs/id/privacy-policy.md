@@ -31,7 +31,7 @@ Semua hal di bawah ini terjadi di ponsel Anda. Apa pun yang keluar dari ponsel h
 | Layanan Aksesibilitas | Mengubah sentuhan di layar mobil menjadi sentuhan di ponsel, serta tombol Kembali / Beranda / Aplikasi terbaru. Layanan ini tidak membaca isi layar dan tidak menggunakan peristiwa aksesibilitas yang diterimanya. |
 | Tampilkan di atas aplikasi lain | Overlay untuk Peredupan otomatis, Kunci orientasi, dan Peredupan malam. |
 | Ubah setelan sistem | Mengunci rotasi layar selama pencerminan, di Android 16 dan yang lebih baru dalam mode tablet. |
-| Shizuku atau root (opsional) | Fitur istimewa: mematikan layar ponsel, injeksi sentuh, tombol navigasi ponsel, serta mengubah ukuran layar, kepadatan, tema, ukuran font, mode navigasi, dan peluncur default (aplikasi layar utama) ponsel selama pencerminan. Nilai asli ponsel dikembalikan saat pencerminan berakhir. |
+| Shizuku atau root (opsional) | Fitur istimewa: mematikan layar ponsel, injeksi sentuh, tombol navigasi ponsel, serta mengubah ukuran layar, kepadatan, tema, ukuran font, mode navigasi, dan peluncur default (aplikasi layar utama) ponsel selama pencerminan. Nilai asli ponsel dikembalikan saat pencerminan berakhir. Jika Anda mengaktifkan sakelarnya, aplikasi juga dapat mulai merekam layar tanpa dialog Android; ini tetap berlaku sampai Anda menonaktifkan sakelar atau mencopot aplikasi. |
 
 ### Apa yang disimpan
 

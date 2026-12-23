@@ -43,7 +43,7 @@ Khi bật, bạn có thể bắt đầu phản chiếu từ xe. Diễn biến nh
 5. Phản chiếu bắt đầu và màn hình điện thoại xuất hiện trên xe.
 
 > **💡 Mẹo**
-> - **Không muốn lần nào cũng phải cho phép?** [Cấp quyền phản chiếu qua ADB](/docs/vi/grant-mirror-permission-via-adb/) một lần là hộp thoại không hiện nữa, bỏ được bước 4 (cho đến khi bạn mở khóa điện thoại, xe sẽ hiển thị màn hình khóa).
+> - **Không muốn lần nào cũng phải cho phép?** [Cấp quyền phản chiếu qua ADB](/docs/vi/grant-mirror-permission-via-adb/) một lần là hộp thoại không hiện nữa, bỏ được bước 4 (cho đến khi bạn mở khóa điện thoại, xe sẽ hiển thị màn hình khóa). Nếu có Shizuku hoặc root, công tắc [Không hỏi khi bắt đầu phản chiếu](#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
 > - **Không muốn màn hình cài đặt hiện lên?** Bật [Bắt đầu phản chiếu ở chế độ nền](#silent_car_start) trong Nâng cao: ở bước 3, điện thoại đi thẳng tới hộp thoại ghi màn hình mà không mở ScreenOnAuto. Bật cả hai thì bạn chỉ cần làm bước 1, và trên điện thoại không hiện gì cả.
 
 Khi tắt, bước 3 là việc của bạn: nhấn vào một mục trên xe chỉ hiện màn hình chờ “Bắt đầu phản chiếu trên điện thoại”, và bạn tự mở ScreenOnAuto trên điện thoại rồi nhấn <span class="sp-ui-go">Bắt đầu phản chiếu</span>, sau đó là bước 4 như trên.
@@ -77,7 +77,7 @@ Mở một ứng dụng trên điện thoại — chẳng hạn bản đồ hay 
 
 Chỉ gửi ứng dụng đã chọn ở [Tự động mở ứng dụng](#auto_launch_package) phía trên lên xe, thay vì toàn bộ màn hình điện thoại. Chuyển sang ứng dụng khác trên điện thoại thì màn hình xe để trống cho đến khi bạn quay lại — hữu ích khi không muốn hành khách hay thông báo hiện lên xe.
 
-Mục này chỉ xuất hiện trên **Android 15 trở lên**, sau khi bạn đã [cấp quyền phản chiếu qua ADB](/docs/vi/grant-mirror-permission-via-adb/). Mục bị làm mờ cho đến khi chọn một ứng dụng ở Tự động mở ứng dụng.
+Mục này chỉ xuất hiện trên **Android 15 trở lên**, sau khi bạn đã [cấp quyền phản chiếu qua ADB](/docs/vi/grant-mirror-permission-via-adb/). Mục bị làm mờ cho đến khi chọn một ứng dụng ở Tự động mở ứng dụng. Nếu có Shizuku hoặc root, công tắc [Không hỏi khi bắt đầu phản chiếu](#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
 
 **Khi nào bạn cần đến:**
 
@@ -293,7 +293,7 @@ Khi phản chiếu [bắt đầu từ xe](#auto_start_mirror), màn hình cài �
 
 > **💡 Mẹo**
 >
-> Thêm [quyền phản chiếu cấp qua ADB](/docs/vi/grant-mirror-permission-via-adb/) thì hộp thoại ghi màn hình cũng không còn: nhấn vào một mục trên xe và trên điện thoại không hiện gì cả — phản chiếu cứ thế bắt đầu, không cần chạm vào điện thoại. Cho đến khi bạn mở khóa điện thoại, xe sẽ hiển thị màn hình khóa.
+> Thêm [quyền phản chiếu cấp qua ADB](/docs/vi/grant-mirror-permission-via-adb/) thì hộp thoại ghi màn hình cũng không còn: nhấn vào một mục trên xe và trên điện thoại không hiện gì cả — phản chiếu cứ thế bắt đầu, không cần chạm vào điện thoại. Cho đến khi bạn mở khóa điện thoại, xe sẽ hiển thị màn hình khóa. Nếu có Shizuku hoặc root, công tắc [Không hỏi khi bắt đầu phản chiếu](#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
 
 #### Chỉ chia sẻ toàn bộ màn hình {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Vẫn thấy cả hai lựa chọn? Android 16 có một tùy chọn ghi đè t�
 
 ## Tính năng đặc quyền {#root_features}
 
-Các tính năng trong trang này cần [Shizuku](https://shizuku.rikka.app/) hoặc root, vì chúng thay đổi những cài đặt hệ thống mà ứng dụng thông thường không thể đụng tới. Mỗi tính năng đều trả cài đặt của điện thoại về như cũ khi kết thúc phản chiếu.
+Các tính năng trong trang này cần [Shizuku](https://shizuku.rikka.app/) hoặc root, vì chúng thay đổi những cài đặt hệ thống mà ứng dụng thông thường không thể đụng tới. Mỗi tính năng đều trả cài đặt của điện thoại về như cũ khi kết thúc phản chiếu. Ngoại lệ là [Không hỏi khi bắt đầu phản chiếu](#root_skip_consent), mục này giữ nguyên như bạn đã đặt.
 
 ### Kết nối {#root_status}
 
@@ -318,6 +318,14 @@ Chỉ cần khởi động lại Shizuku, ScreenOnAuto sẽ tự kết nối l�
 Nếu trình quản lý root bị ẩn hoặc đổi tên, ứng dụng không thấy được root, và ô kết nối sẽ không bao giờ đưa ra lựa chọn root. Nhấn vào dòng này sẽ xin quyền root trực tiếp từ su. Dòng này chỉ hiện khi chưa phát hiện được root và chưa có kết nối nào.
 
 ### Tính năng {#category_root_features}
+
+#### Không hỏi khi bắt đầu phản chiếu {#root_skip_consent}
+
+Cho phép ScreenOnAuto bắt đầu ghi màn hình mà không hiện hộp thoại của Android. Tác dụng giống như [Cấp quyền phản chiếu qua ADB](/docs/vi/grant-mirror-permission-via-adb/) nhưng không cần máy tính. Cần Android 10 trở lên.
+
+- Chỉ cần kết nối Shizuku hoặc root khi thay đổi công tắc này. Sau đó, phản chiếu bắt đầu mà không hiện hộp thoại, kể cả khi Shizuku không chạy.
+- Một số điện thoại (MIUI / HyperOS) xóa quyền này khi khởi động lại. Ứng dụng sẽ khôi phục vào lần kết nối Shizuku hoặc root tiếp theo, nên hộp thoại có thể hiện một lần.
+- Khi bật, Android 14 trở lên không còn cho chọn chia sẻ một ứng dụng. Trên Android 15 trở lên, hãy dùng [Chỉ phản chiếu ứng dụng này](#single_app_mirror) cho việc đó.
 
 #### Tắt màn hình điện thoại {#root_screen_off}
 

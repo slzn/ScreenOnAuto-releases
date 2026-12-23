@@ -43,7 +43,7 @@ Con questa opzione attiva, il mirroring si può avviare dall'auto. Ecco cosa suc
 5. Il mirroring parte e lo schermo del telefono compare in auto.
 
 > **💡 Suggerimento**
-> - **Non vuoi consentirlo ogni volta?** [Concedi il permesso di mirroring via ADB](/docs/it/grant-mirror-permission-via-adb/) una volta sola e la finestra non compare più, eliminando il passaggio 4 (finché non sblocchi il telefono, l'auto mostra la sua schermata di blocco).
+> - **Non vuoi consentirlo ogni volta?** [Concedi il permesso di mirroring via ADB](/docs/it/grant-mirror-permission-via-adb/) una volta sola e la finestra non compare più, eliminando il passaggio 4 (finché non sblocchi il telefono, l'auto mostra la sua schermata di blocco). Con Shizuku o root, l'opzione [Non chiedere all'avvio del mirroring](#root_skip_consent) fa la stessa cosa senza computer.
 > - **Non vuoi che compaia la schermata delle impostazioni?** Attiva [Avvia il mirroring in background](#silent_car_start) in Avanzate: al passaggio 3 il telefono va direttamente alla finestra di acquisizione senza aprire ScreenOnAuto. Con entrambe, il passaggio 1 è l'unica cosa da fare e sul telefono non compare nulla.
 
 Con l'opzione disattivata, il passaggio 3 spetta a te: toccando una voce in auto compare solo la schermata di attesa «Avvia il mirroring sul telefono», e sei tu ad aprire ScreenOnAuto sul telefono e toccare <span class="sp-ui-go">Avvia mirroring</span>; poi segue il passaggio 4 come sopra.
@@ -77,7 +77,7 @@ Apre un'app sul telefono — per esempio una mappa o un lettore musicale — app
 
 Invia all'auto solo l'app di [Avvio automatico app](#auto_launch_package) qui sopra, invece dell'intero schermo del telefono. Se passi a un'altra app sul telefono, lo schermo dell'auto resta vuoto finché non torni indietro: utile quando passeggeri o notifiche non devono comparire in auto.
 
-La riga compare solo su **Android 15 e versioni successive**, dopo che hai [concesso il permesso di mirroring via ADB](/docs/it/grant-mirror-permission-via-adb/). Resta disattivata (in grigio) finché non scegli un'app in Avvio automatico app.
+La riga compare solo su **Android 15 e versioni successive**, dopo che hai [concesso il permesso di mirroring via ADB](/docs/it/grant-mirror-permission-via-adb/). Resta disattivata (in grigio) finché non scegli un'app in Avvio automatico app. Con Shizuku o root, l'opzione [Non chiedere all'avvio del mirroring](#root_skip_consent) fa la stessa cosa senza computer.
 
 **Quando ti serve:**
 
@@ -293,7 +293,7 @@ Quando il mirroring [parte dall'auto](#auto_start_mirror), la schermata delle im
 
 > **💡 Suggerimento**
 >
-> Aggiungi il [permesso di mirroring concesso via ADB](/docs/it/grant-mirror-permission-via-adb/) e sparisce anche la finestra di acquisizione: tocca una voce in auto e sul telefono non compare nulla — il mirroring parte e basta, senza toccare il telefono. Finché non sblocchi il telefono, l'auto mostra la sua schermata di blocco.
+> Aggiungi il [permesso di mirroring concesso via ADB](/docs/it/grant-mirror-permission-via-adb/) e sparisce anche la finestra di acquisizione: tocca una voce in auto e sul telefono non compare nulla — il mirroring parte e basta, senza toccare il telefono. Finché non sblocchi il telefono, l'auto mostra la sua schermata di blocco. Con Shizuku o root, l'opzione [Non chiedere all'avvio del mirroring](#root_skip_consent) fa la stessa cosa senza computer.
 
 #### Condividi solo l'intero schermo {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Vedi ancora entrambe le scelte? Android 16 ha, nelle Opzioni sviluppatore, un ov
 
 ## Funzioni privilegiate {#root_features}
 
-Le funzioni di questa pagina richiedono [Shizuku](https://shizuku.rikka.app/) o root, perché modificano impostazioni di sistema che un'app normale non può toccare. Ognuna ripristina l'impostazione originale del telefono quando il mirroring finisce.
+Le funzioni di questa pagina richiedono [Shizuku](https://shizuku.rikka.app/) o root, perché modificano impostazioni di sistema che un'app normale non può toccare. Ognuna ripristina l'impostazione originale del telefono quando il mirroring finisce. L'eccezione è [Non chiedere all'avvio del mirroring](#root_skip_consent), che resta come l'hai impostata.
 
 ### Connessione {#root_status}
 
@@ -318,6 +318,14 @@ Basta riavviare Shizuku: ScreenOnAuto si riconnette da solo. Per evitare anche q
 Se il gestore root è nascosto o rinominato, l'app non vede il root e il riquadro di connessione non lo propone mai. Toccando questa riga si chiede il root direttamente a su. Compare solo finché il root non viene rilevato e nulla è connesso.
 
 ### Funzioni {#category_root_features}
+
+#### Non chiedere all'avvio del mirroring {#root_skip_consent}
+
+Permette a ScreenOnAuto di avviare l'acquisizione dello schermo senza la richiesta di Android. L'effetto è lo stesso di [Concedere il permesso di mirroring via ADB](/docs/it/grant-mirror-permission-via-adb/), ma senza computer. Richiede Android 10 o versioni successive.
+
+- Shizuku o root deve essere connesso solo per cambiare questa opzione. Dopo, il mirroring parte senza la richiesta anche se Shizuku non è in esecuzione.
+- Alcuni telefoni (MIUI / HyperOS) cancellano l'autorizzazione al riavvio. L'app la ripristina alla successiva connessione di Shizuku o root, quindi la richiesta può comparire una volta.
+- Con l'opzione attiva, Android 14 e versioni successive non offrono più di condividere una sola app. Su Android 15 e versioni successive usa [Esegui il mirroring solo di questa app](#single_app_mirror).
 
 #### Spegni lo schermo del telefono {#root_screen_off}
 

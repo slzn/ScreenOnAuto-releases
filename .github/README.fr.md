@@ -49,6 +49,7 @@ Facultatif — nécessite [Shizuku](https://shizuku.rikka.app/) (recommandé : [
 
 Également avec Shizuku ou root :
 
+- **Ne pas demander au démarrage de la duplication** *(Android 10+)* — Ignore à chaque fois la demande de capture d'écran du système, sans ordinateur
 - **Boutons de navigation du téléphone** — Retour / Accueil / Apps récentes sans aucun service d'accessibilité activé ; activez-les dans **Boutons à l'écran → Boutons de fonction**
 - **Suivre le mode jour/nuit de la voiture** *(Android 10+)* — Fait passer le téléphone du thème clair au thème sombre en même temps qu'Android Auto pendant la duplication
 - **Taille de police pendant la duplication** — Donne au téléphone une autre taille de police pendant la duplication
@@ -129,7 +130,7 @@ Prêt ? Consultez **[Comment utiliser](https://github.com/slzn/ScreenOnAuto-rel
 | Modifier les paramètres système | Verrouiller l'orientation sur Android 16 et versions ultérieures en mode tablette |
 | Service d'accessibilité | Transfert tactile et boutons Retour / Accueil / Récents (inutile avec les fonctions privilégiées) |
 
-> **Astuce :** pour éviter la boîte de dialogue de capture d'écran à chaque lancement, vous pouvez pré-accorder la permission via ADB — voir [Accorder la permission de duplication via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Accorder-la-permission-de-duplication-via-ADB). C'est aussi ce qui débloque **Dupliquer seulement cette application**.
+> **Astuce :** pour éviter la boîte de dialogue de capture d'écran à chaque lancement, vous pouvez pré-accorder la permission via ADB — voir [Accorder la permission de duplication via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Accorder-la-permission-de-duplication-via-ADB). C'est aussi ce qui débloque **Dupliquer seulement cette application**. Avec Shizuku ou root, l'option [**Ne pas demander au démarrage de la duplication**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#root_skip_consent) fait la même chose sans ordinateur.
 
 ## Confidentialité
 

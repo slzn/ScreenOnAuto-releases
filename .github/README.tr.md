@@ -49,6 +49,7 @@
 
 Shizuku veya root ile ayrıca:
 
+- **Yansıtma başlarken sorma** *(Android 10+)* — Sistemin ekran yakalama onayını her seferinde atlar, bilgisayar gerekmez
 - **Telefon gezinme düğmeleri** — Hiçbir Erişilebilirlik Hizmeti etkin olmadan Geri / Ana ekran / Son uygulamalar; düğmeleri **Ekran düğmeleri → İşlev düğmeleri** bölümünden açın
 - **Aracın gündüz/gece modunu izle** *(Android 10+)* — Yansıtma sırasında telefon, Android Auto ile birlikte açık ve koyu tema arasında geçiş yapar
 - **Yansıtma sırasında yazı tipi boyutu** — Yansıtma sırasında telefona farklı bir yazı tipi boyutu verin
@@ -129,7 +130,7 @@ Hazır mısınız? Arabada yansıtmayı başlatmak için **[Nasıl Kullanılır]
 | Sistem ayarlarını değiştirme | Android 16 ve sonrasında tablet modunda Yönü Kilitle |
 | Erişilebilirlik Hizmeti | Dokunma aktarımı ve Geri / Ana ekran / Son uygulamalar düğmeleri (ayrıcalıklı özelliklerle gerekmez) |
 
-> **İpucu:** Her başlatmada Ekran Kaydı izin penceresiyle karşılaşmamak için izni ADB ile önceden verebilirsiniz — bkz. [ADB ile Yansıtma İzni Verme](https://github.com/slzn/ScreenOnAuto-releases/wiki/ADB-ile-Yansıtma-İzni-Verme). Bu aynı zamanda **Yalnızca bu uygulamayı yansıt** özelliğini de açar.
+> **İpucu:** Her başlatmada Ekran Kaydı izin penceresiyle karşılaşmamak için izni ADB ile önceden verebilirsiniz — bkz. [ADB ile Yansıtma İzni Verme](https://github.com/slzn/ScreenOnAuto-releases/wiki/ADB-ile-Yansıtma-İzni-Verme). Bu aynı zamanda **Yalnızca bu uygulamayı yansıt** özelliğini de açar. Shizuku veya root varsa [**Yansıtma başlarken sorma**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
 
 ## Gizlilik
 

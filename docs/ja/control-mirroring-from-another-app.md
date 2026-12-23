@@ -50,6 +50,7 @@ adb shell am start -a idv.lzn.screenonauto.action.START_MIRROR \
 
 > **ℹ️ メモ**
 > ミラーリングの開始時には、引き続き Android が画面キャプチャの許可を求めます。完全にハンズフリーにするには、ADB で一度だけ事前に付与してください。[ADB でミラーリング権限を付与](/docs/ja/grant-mirror-permission-via-adb/) を参照してください。
+> Shizuku または root があれば、[**ミラーリング開始時に確認しない**](/docs/ja/settings/#root_skip_consent) をオンにするだけで、パソコンなしで同じことができます。
 
 ## ブロードキャストを送る
 

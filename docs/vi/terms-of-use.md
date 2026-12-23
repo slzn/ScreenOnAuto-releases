@@ -40,6 +40,8 @@ Việc khôi phục có thể thất bại, ví dụ khi kết nối với Shizu
 
 Tắt màn hình điện thoại, cũng cần Shizuku hoặc root, sẽ tắt màn hình điện thoại trong khi phản chiếu. Nếu màn hình không sáng lại, hãy nhấn nút nguồn của điện thoại hai lần.
 
+[Không hỏi khi bắt đầu phản chiếu](/docs/vi/settings/#root_skip_consent), cũng cần Shizuku hoặc root, cho phép ứng dụng bắt đầu ghi màn hình mà không hiện hộp thoại của Android. Điều này không được hoàn tác khi kết thúc phản chiếu mà giữ nguyên cho đến khi bạn tắt công tắc hoặc gỡ ứng dụng.
+
 ## Android Auto và Google Play
 
 Dự án này không liên kết với, không được Google xác nhận hay tài trợ. Android Auto là nhãn hiệu của Google LLC.

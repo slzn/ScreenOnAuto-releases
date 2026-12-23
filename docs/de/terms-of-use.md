@@ -40,6 +40,8 @@ Das Wiederherstellen kann fehlschlagen, etwa wenn die Verbindung zu Shizuku gena
 
 Telefonbildschirm ausschalten, ebenfalls mit Shizuku oder Root, schaltet das Display des Telefons während der Spiegelung aus. Geht der Bildschirm nicht wieder an, drücke die Ein/Aus-Taste des Telefons zweimal.
 
+[Beim Start der Spiegelung nicht fragen](/docs/de/settings/#root_skip_consent), ebenfalls mit Shizuku oder Root, lässt die App die Bildschirmaufnahme ohne die Abfrage von Android starten. Das wird am Ende der Spiegelung nicht rückgängig gemacht: Es bleibt, bis du den Schalter ausschaltest oder die App deinstallierst.
+
 ## Android Auto und Google Play
 
 Dieses Projekt ist nicht mit Google verbunden und wird von Google weder unterstützt noch gesponsert. Android Auto ist eine Marke von Google LLC.

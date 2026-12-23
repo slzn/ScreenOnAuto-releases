@@ -74,6 +74,8 @@ Android Auto 的 app 啟動器中有**兩個**鏡像入口：<span class="icon-n
 
 不想每個工作階段都跳對話框？可以用 ADB 預先授權一次——見 [使用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)。再開啟[**在背景開始鏡像**](/docs/zh-TW/settings/#silent_car_start)，ScreenOnAuto 的設定頁也不會跳到手機前景：在車機上點入口後，手機上什麼都不會出現，鏡像直接開始。
 
+有 Shizuku 或 root 的話，開啟[**開始鏡像時不再詢問**](/docs/zh-TW/settings/#root_skip_consent)就有同樣的效果，不需要電腦。
+
 ## 停止鏡像
 
 以下任一方式都可以：

@@ -40,6 +40,8 @@ ScreenOnAuto は無料で使えます。アプリを改変または逆コンパ�
 
 同じく Shizuku または root が必要な「スマホの画面を消灯する」は、ミラーリング中にスマホの画面を消灯します。画面が再び点灯しない場合は、スマホの電源ボタンを 2 回押してください。
 
+[ミラーリング開始時に確認しない](/docs/ja/settings/#root_skip_consent)（同じく Shizuku または root が必要）は、Android の確認画面なしで画面キャプチャを開始できるようにします。ミラーリングが終わっても元には戻らず、スイッチをオフにするかアプリをアンインストールするまで残ります。
+
 ## Android Auto と Google Play
 
 このプロジェクトは Google と提携しておらず、Google による承認や後援を受けていません。Android Auto は Google LLC の商標です。

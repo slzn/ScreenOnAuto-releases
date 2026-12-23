@@ -88,6 +88,8 @@ Android Auto의 앱 런처에는 미러링 항목이 **두 개**(<span class="ic
 매번 대화상자가 나오는 것이 번거롭다면 ADB로 한 번만 미리 권한을 부여할 수 있습니다 —
 [ADB로 미러링 권한 부여](/docs/ko/grant-mirror-permission-via-adb/)를 참고하세요. 여기에 [**백그라운드에서 미러링 시작**](/docs/ko/settings/#silent_car_start)까지 켜면 ScreenOnAuto 설정 화면도 휴대전화에 뜨지 않습니다. 차량에서 항목을 누르면 휴대전화에는 아무것도 나타나지 않고 바로 미러링이 시작됩니다.
 
+Shizuku 또는 루트가 있으면 컴퓨터 없이 [**미러링을 시작할 때 묻지 않기**](/docs/ko/settings/#root_skip_consent) 스위치로 같은 효과를 얻을 수 있습니다.
+
 ## 미러링 중지하기
 
 다음 중 아무 방법이나 사용할 수 있습니다:

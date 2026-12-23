@@ -92,6 +92,8 @@ Si vous préférez laisser le **démarrage automatique** désactivé :
 Fatigué de voir la boîte de dialogue à chaque fois ? Vous pouvez pré-accorder la
 permission une fois via ADB — voir [Accorder la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/). Activez en plus [**Lancer la duplication en arrière-plan**](/docs/fr/settings/#silent_car_start) et l'écran des réglages de ScreenOnAuto ne s'affiche pas non plus sur le téléphone : vous touchez l'entrée dans la voiture, rien n'apparaît sur le téléphone et la duplication démarre.
 
+Avec Shizuku ou root, l'option [**Ne pas demander au démarrage de la duplication**](/docs/fr/settings/#root_skip_consent) fait la même chose sans ordinateur.
+
 ## Arrêter la duplication
 
 Au choix :

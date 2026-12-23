@@ -40,6 +40,8 @@ Il ripristino può non riuscire, per esempio se la connessione con Shizuku si in
 
 Spegni lo schermo del telefono, anch'essa con Shizuku o root, spegne lo schermo del telefono durante il mirroring. Se lo schermo non si riaccende, premi due volte il tasto di accensione del telefono.
 
+[Non chiedere all'avvio del mirroring](/docs/it/settings/#root_skip_consent), sempre con Shizuku o root, permette all'app di avviare l'acquisizione dello schermo senza la richiesta di Android. Non viene annullata al termine del mirroring: resta finché non disattivi l'opzione o disinstalli l'app.
+
 ## Android Auto e Google Play
 
 Questo progetto non è affiliato, approvato o sponsorizzato da Google. Android Auto è un marchio di Google LLC.

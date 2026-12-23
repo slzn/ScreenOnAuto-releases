@@ -49,6 +49,7 @@ Optional — needs [Shizuku](https://shizuku.rikka.app/) (recommended: [Shizuku-
 
 Also with Shizuku or root:
 
+- **Don't Ask When Mirroring Starts** *(Android 10+)* — Skip the system's screen capture dialog each time, with no computer needed
 - **Phone Navigation Buttons** — Back / Home / Recent apps with no Accessibility Service enabled; turn them on in **On-screen buttons → Control buttons**
 - **Follow the Car's Day/Night Mode** *(Android 10+)* — Switch the phone between light and dark theme with Android Auto while mirroring
 - **Font Size While Mirroring** — Give the phone a different font size while mirroring
@@ -129,7 +130,7 @@ Ready to go? See **[How to Use](https://github.com/slzn/ScreenOnAuto-releases/wi
 | Modify System Settings | Lock Orientation on Android 16 and later in tablet mode |
 | Accessibility Service | Touch Forwarding & the Back / Home / Recent apps buttons (not needed with the privileged features) |
 
-> **Tip:** To avoid the Screen Capture permission dialog on every launch, you can pre-grant it via ADB — see [Grant Mirror Permission via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Grant-Mirror-Permission-via-ADB). This is also what unlocks **Mirror only this app**.
+> **Tip:** To avoid the Screen Capture permission dialog on every launch, you can pre-grant it via ADB — see [Grant Mirror Permission via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Grant-Mirror-Permission-via-ADB). This is also what unlocks **Mirror only this app**. With Shizuku or root, the [**Don't ask when mirroring starts**](https://screenonauto.lzn.idv.tw/docs/en/settings/#root_skip_consent) switch does the same without a computer.
 
 ## Privacy
 

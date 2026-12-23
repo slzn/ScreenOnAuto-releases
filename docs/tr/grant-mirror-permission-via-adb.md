@@ -16,6 +16,8 @@ Android, varsayılan olarak ScreenOnAuto ekran yansıtmayı her başlattığınd
 
 Bu izin, **Yalnızca bu uygulamayı yansıt** (Android 15+) özelliği için de gereklidir; izin olmadan özellik çalışmaz.
 
+Shizuku veya root varsa [**Yansıtma başlarken sorma**](/docs/tr/settings/#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
+
 ## Ön Koşullar
 
 - Bilgisayarınızda [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) kurulu

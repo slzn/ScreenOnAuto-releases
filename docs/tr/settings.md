@@ -43,7 +43,7 @@ Bu açıkken yansıtma araçtan başlatılabilir. Olanlar şöyledir (“Siz” 
 5. Yansıtma başlar ve telefonun ekranı araçta görünür.
 
 > **💡 İpucu**
-> - **Her seferinde izin vermek istemiyor musunuz?** [Yansıtma iznini bir kez ADB ile verin](/docs/tr/grant-mirror-permission-via-adb/); pencere artık çıkmaz ve 4. adım ortadan kalkar (telefonun kilidini açana kadar araçta kilit ekranı görünür).
+> - **Her seferinde izin vermek istemiyor musunuz?** [Yansıtma iznini bir kez ADB ile verin](/docs/tr/grant-mirror-permission-via-adb/); pencere artık çıkmaz ve 4. adım ortadan kalkar (telefonun kilidini açana kadar araçta kilit ekranı görünür). Shizuku veya root varsa [Yansıtma başlarken sorma](#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
 > - **Ayarlar ekranının açılmasını istemiyor musunuz?** Gelişmiş altındaki [Yansıtmayı arka planda başlat](#silent_car_start) seçeneğini açın: 3. adımda telefon, ScreenOnAuto'yu açmadan doğrudan kayıt penceresine geçer. İkisi birlikteyken yapmanız gereken tek şey 1. adımdır ve telefonda hiçbir şey görünmez.
 
 Kapalıyken 3. adım size kalır: araçta bir girişe dokunmak yalnızca “Yansıtmayı telefonda başlatın” bekleme ekranını gösterir; telefonda ScreenOnAuto'yu açıp <span class="sp-ui-go">Yansıtmayı başlat</span>'a kendiniz dokunursunuz, ardından 4. adım yukarıdaki gibidir.
@@ -77,7 +77,7 @@ Yansıtma ve Android Auto birlikte etkin olur olmaz telefonda bir uygulama açar
 
 Telefon ekranının tamamı yerine araca yalnızca yukarıdaki [Uygulamayı otomatik başlat](#auto_launch_package) ile seçilen uygulamayı gönderir. Telefonda başka bir uygulamaya geçerseniz siz geri dönene kadar araç ekranı boş kalır — yolcuların veya bildirimlerin araçta görünmemesi gerektiğinde işe yarar.
 
-Bu satır yalnızca **Android 15 ve üzerinde**, [yansıtma iznini ADB ile verdikten](/docs/tr/grant-mirror-permission-via-adb/) sonra görünür. Uygulamayı otomatik başlat için bir uygulama seçilene kadar soluk kalır.
+Bu satır yalnızca **Android 15 ve üzerinde**, [yansıtma iznini ADB ile verdikten](/docs/tr/grant-mirror-permission-via-adb/) sonra görünür. Uygulamayı otomatik başlat için bir uygulama seçilene kadar soluk kalır. Shizuku veya root varsa [Yansıtma başlarken sorma](#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
 
 **Ne zaman gerekir:**
 
@@ -293,7 +293,7 @@ Yansıtma [araçtan başlatıldığında](#auto_start_mirror) ScreenOnAuto'nun a
 
 > **💡 İpucu**
 >
-> Buna [ADB ile verilen yansıtma iznini](/docs/tr/grant-mirror-permission-via-adb/) eklerseniz kayıt penceresi de ortadan kalkar: araçta bir girişe dokunun, telefonda hiçbir şey açılmaz — yansıtma telefona dokunmadan başlar. Telefonun kilidini açana kadar araçta kilit ekranı görünür.
+> Buna [ADB ile verilen yansıtma iznini](/docs/tr/grant-mirror-permission-via-adb/) eklerseniz kayıt penceresi de ortadan kalkar: araçta bir girişe dokunun, telefonda hiçbir şey açılmaz — yansıtma telefona dokunmadan başlar. Telefonun kilidini açana kadar araçta kilit ekranı görünür. Shizuku veya root varsa [Yansıtma başlarken sorma](#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
 
 #### Yalnızca tüm ekranı paylaş {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Hâlâ iki seçeneği de mi görüyorsunuz? Android 16'da Geliştirici seçenekl
 
 ## Ayrıcalıklı özellikler {#root_features}
 
-Bu sayfadaki özellikler [Shizuku](https://shizuku.rikka.app/) veya root gerektirir, çünkü sıradan bir uygulamanın dokunamayacağı sistem ayarlarını değiştirirler. Her biri yansıtma bittiğinde telefonun kendi ayarını geri yükler.
+Bu sayfadaki özellikler [Shizuku](https://shizuku.rikka.app/) veya root gerektirir, çünkü sıradan bir uygulamanın dokunamayacağı sistem ayarlarını değiştirirler. Her biri yansıtma bittiğinde telefonun kendi ayarını geri yükler. Bunun istisnası [Yansıtma başlarken sorma](#root_skip_consent) seçeneğidir; ayarladığınız gibi kalır.
 
 ### Bağlantı {#root_status}
 
@@ -318,6 +318,14 @@ Shizuku'yu yeniden başlatmanız yeterli, ScreenOnAuto kendiliğinden yeniden ba
 Root yöneticisi gizlenmiş veya yeniden adlandırılmışsa uygulama root'u göremez ve bağlantı kutusu onu hiç sunmaz. Bu satıra dokunmak root'u doğrudan su üzerinden ister. Yalnızca root algılanmamışken ve hiçbir şey bağlı değilken görünür.
 
 ### Özellikler {#category_root_features}
+
+#### Yansıtma başlarken sorma {#root_skip_consent}
+
+ScreenOnAuto'nun ekranı Android'in onay penceresi olmadan yakalamaya başlamasını sağlar. [ADB ile Yansıtma İzni Verme](/docs/tr/grant-mirror-permission-via-adb/) ile aynı etkiyi bilgisayar olmadan verir. Android 10 veya üzeri gerekir.
+
+- Shizuku veya root'un yalnızca bu seçeneği değiştirirken bağlı olması gerekir. Sonrasında Shizuku çalışmıyor olsa bile yansıtma onay penceresi olmadan başlar.
+- Bazı telefonlar (MIUI / HyperOS) yeniden başlatınca bu izni siler. Uygulama, Shizuku veya root bir sonraki bağlandığında izni geri verir; bu yüzden pencere bir kez görünebilir.
+- Açıkken Android 14 ve üzeri artık yalnızca tek bir uygulamayı paylaşmayı önermez. Android 15 ve üzerinde bunun için [Yalnızca bu uygulamayı yansıt](#single_app_mirror) özelliğini kullanın.
 
 #### Telefon ekranını kapat {#root_screen_off}
 

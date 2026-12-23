@@ -65,6 +65,7 @@ itself once the car screen is there.
 > Android still asks for screen-capture permission when mirroring starts. To make this
 > properly hands-free, pre-grant it once via ADB — see
 > [Grant Mirror Permission via ADB](/docs/en/grant-mirror-permission-via-adb/).
+> With Shizuku or root, the [**Don't ask when mirroring starts**](/docs/en/settings/#root_skip_consent) switch does the same without a computer.
 
 ## Sending a broadcast
 

@@ -43,7 +43,7 @@
       legacy_buttons_left: false, legacy_buttons_dodge_nav: false,
       force_landscape: false, force_landscape_reverse: false, self_draw: false, cluster_mirror: false, nav_fixed_size: false, nav_ignore_strip: true,
       vd_width_gap: false, vd_height_gap: false, night_dim: false, silent_car_start: false, full_screen_share_only: false,
-      root_screen_off: false, root_touch_injection: false, root_virtual_touch: false, root_follow_car_night: false,
+      root_skip_consent: false, root_screen_off: false, root_touch_injection: false, root_virtual_touch: false, root_follow_car_night: false,
       root_car_night_from_aa: false, root_display_override: false,
     },
   };
@@ -141,6 +141,7 @@
         { type: "conn", doc: "root_status" },
         { doc: "root_force", title: str("pref_root_force_title"), sum: str("pref_root_force_summary"), chev: true },
         { type: "cat", doc: "category_root_features", title: str("pref_root_features_category") },
+        { key: "root_skip_consent", title: str("pref_root_skip_consent_title"), sum: str("pref_root_skip_consent_summary"), off: off },
         { key: "root_screen_off", title: str("pref_root_screen_off_title"), sum: str("pref_root_screen_off_summary"), off: off },
         { key: "root_touch_injection", title: str("pref_root_touch_injection_title"), sum: str("pref_root_touch_injection_summary"), tags: ["legacy"], off: off },
         { key: "root_virtual_touch", title: str("pref_root_virtual_touch_title"), sum: str("pref_root_virtual_touch_summary"), off: off || !on("root_touch_injection") },

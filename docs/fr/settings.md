@@ -43,7 +43,7 @@ Lorsque cette option est activée, la duplication peut être lancée depuis la v
 5. La duplication démarre et l'écran du téléphone apparaît dans la voiture.
 
 > **💡 Astuce**
-> - **Vous ne voulez pas autoriser à chaque fois ?** [Accordez la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/) une fois et la boîte de dialogue n'apparaît plus, ce qui supprime l'étape 4 (tant que vous n'avez pas déverrouillé le téléphone, la voiture affiche son écran de verrouillage).
+> - **Vous ne voulez pas autoriser à chaque fois ?** [Accordez la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/) une fois et la boîte de dialogue n'apparaît plus, ce qui supprime l'étape 4 (tant que vous n'avez pas déverrouillé le téléphone, la voiture affiche son écran de verrouillage). Avec Shizuku ou root, l'option [Ne pas demander au démarrage de la duplication](#root_skip_consent) fait la même chose sans ordinateur.
 > - **Vous ne voulez pas que l'écran des réglages s'affiche ?** Activez [Lancer la duplication en arrière-plan](#silent_car_start) dans Avancé : à l'étape 3, le téléphone passe directement à la boîte de dialogue de capture sans ouvrir ScreenOnAuto. Avec les deux, l'étape 1 est la seule chose à faire, et rien ne s'affiche sur le téléphone.
 
 Lorsque l'option est désactivée, l'étape 3 vous revient : toucher une entrée dans la voiture affiche seulement l'écran d'attente « Lancez la duplication sur le téléphone », puis vous ouvrez ScreenOnAuto sur le téléphone et touchez vous-même <span class="sp-ui-go">Démarrer la duplication</span>, puis l'étape 4 comme ci-dessus.
@@ -77,7 +77,7 @@ Ouvre une app sur le téléphone — une carte ou un lecteur de musique, par exe
 
 N'envoie à la voiture que l'app choisie dans [Lancer une app automatiquement](#auto_launch_package) ci-dessus, au lieu de tout l'écran du téléphone. Si vous passez à une autre app sur le téléphone, l'écran de la voiture reste vide jusqu'à votre retour — utile quand les passagers ou les notifications ne doivent pas apparaître dans la voiture.
 
-La ligne n'apparaît que sur **Android 15 et versions ultérieures**, après que vous avez [accordé la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/). Elle reste grisée tant qu'aucune app n'est choisie dans Lancer une app automatiquement.
+La ligne n'apparaît que sur **Android 15 et versions ultérieures**, après que vous avez [accordé la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/). Elle reste grisée tant qu'aucune app n'est choisie dans Lancer une app automatiquement. Avec Shizuku ou root, l'option [Ne pas demander au démarrage de la duplication](#root_skip_consent) fait la même chose sans ordinateur.
 
 **Quand en avez-vous besoin ?**
 
@@ -293,7 +293,7 @@ Quand la duplication [démarre depuis la voiture](#auto_start_mirror), l'écran 
 
 > **💡 Astuce**
 >
-> Ajoutez la [permission de duplication accordée via ADB](/docs/fr/grant-mirror-permission-via-adb/) et la boîte de dialogue de capture disparaît aussi : touchez une entrée dans la voiture et rien ne s'affiche sur le téléphone — la duplication démarre simplement, sans toucher au téléphone. Tant que vous n'avez pas déverrouillé le téléphone, la voiture affiche son écran de verrouillage.
+> Ajoutez la [permission de duplication accordée via ADB](/docs/fr/grant-mirror-permission-via-adb/) et la boîte de dialogue de capture disparaît aussi : touchez une entrée dans la voiture et rien ne s'affiche sur le téléphone — la duplication démarre simplement, sans toucher au téléphone. Tant que vous n'avez pas déverrouillé le téléphone, la voiture affiche son écran de verrouillage. Avec Shizuku ou root, l'option [Ne pas demander au démarrage de la duplication](#root_skip_consent) fait la même chose sans ordinateur.
 
 #### Partager uniquement l'écran entier {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Vous voyez encore les deux choix ? Android 16 a, dans les Options pour les dév
 
 ## Fonctions privilégiées {#root_features}
 
-Les fonctions de cette page nécessitent [Shizuku](https://shizuku.rikka.app/) ou root, car elles modifient des paramètres système auxquels une app ordinaire ne peut pas toucher. Chacune rétablit le réglage d'origine du téléphone à la fin de la duplication.
+Les fonctions de cette page nécessitent [Shizuku](https://shizuku.rikka.app/) ou root, car elles modifient des paramètres système auxquels une app ordinaire ne peut pas toucher. Chacune rétablit le réglage d'origine du téléphone à la fin de la duplication. L'exception est [Ne pas demander au démarrage de la duplication](#root_skip_consent), qui reste tel que vous l'avez réglé.
 
 ### Connexion {#root_status}
 
@@ -318,6 +318,14 @@ Relancer Shizuku suffit : ScreenOnAuto se reconnecte tout seul. Pour vous éparg
 Si le gestionnaire root est masqué ou renommé, l'app ne voit pas le root, et le cadre de connexion ne le propose jamais. Toucher cette ligne demande directement le root à su. Elle ne s'affiche que tant que le root n'est pas détecté et que rien n'est connecté.
 
 ### Fonctions {#category_root_features}
+
+#### Ne pas demander au démarrage de la duplication {#root_skip_consent}
+
+Permet à ScreenOnAuto de démarrer la capture d'écran sans la demande d'Android. L'effet est le même que [Accorder la permission de duplication via ADB](/docs/fr/grant-mirror-permission-via-adb/), mais sans ordinateur. Nécessite Android 10 ou une version ultérieure.
+
+- Shizuku ou root ne doit être connecté que pour modifier cette option. Ensuite, la duplication démarre sans la demande, même si Shizuku n'est pas lancé.
+- Certains téléphones (MIUI / HyperOS) effacent l'autorisation au redémarrage. L'application la rétablit à la prochaine connexion de Shizuku ou de root, la demande peut donc apparaître une fois.
+- Quand l'option est activée, Android 14 et les versions ultérieures ne proposent plus de partager une seule application. Sur Android 15 et versions ultérieures, utilisez [Dupliquer seulement cette application](#single_app_mirror) pour cela.
 
 #### Éteindre l'écran du téléphone {#root_screen_off}
 

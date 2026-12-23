@@ -40,6 +40,8 @@ Le rétablissement peut échouer, par exemple si la connexion à Shizuku est per
 
 Éteindre l'écran du téléphone, également avec Shizuku ou root, éteint l'écran du téléphone pendant la duplication. Si l'écran ne se rallume pas, appuyez deux fois sur le bouton marche/arrêt du téléphone.
 
+[Ne pas demander au démarrage de la duplication](/docs/fr/settings/#root_skip_consent), également avec Shizuku ou root, permet à l'application de démarrer la capture d'écran sans la demande d'Android. Ce n'est pas annulé à la fin de la duplication : cela reste en place jusqu'à ce que vous désactiviez l'option ou désinstalliez l'application.
+
 ## Android Auto et Google Play
 
 Ce projet n'est ni affilié à, ni approuvé, ni sponsorisé par Google. Android Auto est une marque de Google LLC.

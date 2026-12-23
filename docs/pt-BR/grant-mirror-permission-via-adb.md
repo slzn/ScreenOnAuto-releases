@@ -17,6 +17,8 @@ o espelhamento de tela. Você pode conceder previamente a permissão de **Captur
 
 Ela também é obrigatória para **Espelhar apenas este app** (Android 15+), que não funciona sem ela.
 
+Com Shizuku ou root, a opção [**Não perguntar ao iniciar o espelhamento**](/docs/pt-BR/settings/#root_skip_consent) faz o mesmo sem computador.
+
 ## Pré-requisitos
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) instalado no computador

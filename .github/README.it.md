@@ -49,6 +49,7 @@ Facoltativo — richiede [Shizuku](https://shizuku.rikka.app/) (consigliato: [Sh
 
 Inoltre, con Shizuku o root:
 
+- **Non chiedere all'avvio del mirroring** *(Android 10+)* — Salta ogni volta la richiesta di acquisizione schermo del sistema, senza bisogno di un computer
 - **Pulsanti di navigazione del telefono** — Indietro / Home / App recenti senza alcun Servizio di accessibilità attivo; attivali in **Pulsanti sullo schermo → Pulsanti funzione**
 - **Segui la modalità giorno/notte dell'auto** *(Android 10+)* — Durante il mirroring, il telefono passa dal tema chiaro a quello scuro insieme ad Android Auto
 - **Dimensione carattere durante il mirroring** — Usa una diversa dimensione del carattere sul telefono durante il mirroring
@@ -129,7 +130,7 @@ Pronto? Consulta **[Come si usa](https://github.com/slzn/ScreenOnAuto-releases/w
 | Modifica impostazioni di sistema | Blocca orientamento su Android 16 e versioni successive in modalità tablet |
 | Servizio di accessibilità | Inoltro tocco e pulsanti Indietro / Home / Recenti (non serve con le funzioni privilegiate) |
 
-> **Suggerimento:** per evitare la finestra di richiesta di cattura schermo a ogni avvio, puoi pre-concedere l'autorizzazione via ADB — vedi [Concedere il permesso di mirroring via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Concedere-il-permesso-di-mirroring-via-ADB). È anche ciò che sblocca **Esegui il mirroring solo di questa app**.
+> **Suggerimento:** per evitare la finestra di richiesta di cattura schermo a ogni avvio, puoi pre-concedere l'autorizzazione via ADB — vedi [Concedere il permesso di mirroring via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Concedere-il-permesso-di-mirroring-via-ADB). È anche ciò che sblocca **Esegui il mirroring solo di questa app**. Con Shizuku o root, l'opzione [**Non chiedere all'avvio del mirroring**](https://screenonauto.lzn.idv.tw/docs/it/settings/#root_skip_consent) fa la stessa cosa senza computer.
 
 ## Privacy
 

@@ -31,7 +31,7 @@ Todo lo siguiente ocurre en tu teléfono. Lo que sale de él va solo a tu coche,
 | Servicio de accesibilidad | Convertir los toques en la pantalla del coche en toques en el teléfono, y los botones Atrás / Inicio / Recientes. No lee el contenido de la pantalla ni usa los eventos de accesibilidad que recibe. |
 | Mostrar sobre otras apps | Las superposiciones de Atenuación automática, Bloquear orientación y Atenuación nocturna. |
 | Modificar ajustes del sistema | Bloquear la rotación de la pantalla durante la duplicación, en Android 16 y posteriores en modo tablet. |
-| Shizuku o root (opcional) | Las funciones privilegiadas: apagar la pantalla del teléfono, la inyección táctil, los botones de navegación del teléfono y cambiar el tamaño de pantalla, la densidad, el tema, el tamaño de fuente, el modo de navegación y el launcher predeterminado (aplicación de pantalla de inicio) del teléfono durante la duplicación. Los valores propios del teléfono se restauran al terminar la duplicación. |
+| Shizuku o root (opcional) | Las funciones privilegiadas: apagar la pantalla del teléfono, la inyección táctil, los botones de navegación del teléfono y cambiar el tamaño de pantalla, la densidad, el tema, el tamaño de fuente, el modo de navegación y el launcher predeterminado (aplicación de pantalla de inicio) del teléfono durante la duplicación. Los valores propios del teléfono se restauran al terminar la duplicación. Si activas el interruptor correspondiente, la app también puede iniciar la captura de pantalla sin el aviso de Android; esto se mantiene hasta que desactives el interruptor o desinstales la app. |
 
 ### Qué se guarda
 

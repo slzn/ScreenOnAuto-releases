@@ -40,6 +40,8 @@ Geri yükleme başarısız olabilir; örneğin kabloyu çıkardığınız anda S
 
 Yine Shizuku veya root gerektiren Telefon ekranını kapat özelliği, yansıtma sırasında telefonun ekranını kapatır. Ekran yeniden açılmazsa telefonun güç düğmesine iki kez basın.
 
+Yine Shizuku veya root gerektiren [Yansıtma başlarken sorma](/docs/tr/settings/#root_skip_consent), uygulamanın ekran yakalamayı Android'in onay penceresi olmadan başlatmasını sağlar. Yansıtma bitince geri alınmaz; seçeneği kapatana veya uygulamayı kaldırana kadar geçerli kalır.
+
 ## Android Auto ve Google Play
 
 Bu proje Google ile bağlantılı değildir; Google tarafından onaylanmamış veya desteklenmemiştir. Android Auto, Google LLC'nin ticari markasıdır.

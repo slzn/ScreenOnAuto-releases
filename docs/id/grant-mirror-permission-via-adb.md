@@ -15,6 +15,8 @@ Anda bisa memberikan izin **Perekaman layar (MediaProjection)** lebih dulu lewat
 
 Izin ini juga diperlukan untuk **Cerminkan aplikasi ini saja** (Android 15+), yang tidak berfungsi tanpanya.
 
+Dengan Shizuku atau root, sakelar [**Jangan tanya saat memulai pencerminan**](/docs/id/settings/#root_skip_consent) melakukan hal yang sama tanpa komputer.
+
 ## Prasyarat
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) terinstal di komputer Anda

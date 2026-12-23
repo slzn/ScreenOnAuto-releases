@@ -43,7 +43,7 @@ last_modified_at: 2026-12-23
 5. 開始鏡像，手機畫面出現在車機上。
 
 > **💡 小技巧**
-> - **不想每次都按允許**：[用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)一次，就不會再跳出對話框，省掉第 4 步（手機解鎖之前，車機上顯示的是鎖定畫面）。
+> - **不想每次都按允許**：[用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)一次，就不會再跳出對話框，省掉第 4 步（手機解鎖之前，車機上顯示的是鎖定畫面）。有 Shizuku 或 root 的話，開啟[開始鏡像時不再詢問](#root_skip_consent)就有同樣的效果，不需要電腦。
 > - **不想讓設定畫面跑出來**：開啟進階的[在背景開始鏡像](#silent_car_start)，第 3 步就不會打開 ScreenOnAuto 的設定畫面，而是直接跳出權限對話框。兩個一起用的話，你只需要做第 1 步，手機上什麼都不會出現。
 
 關閉時，第 3 步變成手動：在車機上點入口只會顯示「在手機上開始鏡像」的等待畫面，要你自己在手機上打開 ScreenOnAuto 並按 <span class="sp-ui-go">開始鏡像</span>，接著一樣是第 4 步。
@@ -77,7 +77,7 @@ Android Auto 斷線時自動停止鏡像（預設開啟）。關閉的話，下�
 
 只把上面選的[自動啟動 app](#auto_launch_package) 送到車機，而不是整個手機畫面。你在手機上切到其他 app 時，車機畫面會變成空白，切回來就恢復，適合不想讓乘客或通知內容出現在車機上的情況。
 
-這一列只在 **Android 15 以上**、而且已經[用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)後才會出現。沒有選自動啟動 app 時會變灰。
+這一列只在 **Android 15 以上**、而且已經[用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)後才會出現。沒有選自動啟動 app 時會變灰。有 Shizuku 或 root 的話，開啟[開始鏡像時不再詢問](#root_skip_consent)就有同樣的效果，不需要電腦。
 
 **什麼時候需要它：**
 
@@ -293,7 +293,7 @@ Android Auto 斷線時自動停止鏡像（預設開啟）。關閉的話，下�
 
 > **💡 小技巧**
 >
-> 再搭配[用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)，連權限對話框也不會出現：在車機上點入口後，手機上什麼都不會跳出來，鏡像直接開始，完全不用碰手機。手機解鎖之前，車機上顯示的是鎖定畫面。
+> 再搭配[用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)，連權限對話框也不會出現：在車機上點入口後，手機上什麼都不會跳出來，鏡像直接開始，完全不用碰手機。手機解鎖之前，車機上顯示的是鎖定畫面。有 Shizuku 或 root 的話，開啟[開始鏡像時不再詢問](#root_skip_consent)就有同樣的效果，不需要電腦。
 
 #### 只分享整個螢幕 {#full_screen_share_only}
 
@@ -303,7 +303,7 @@ Android 14 起，擷取權限對話框會先問要「分享單一應用程式」
 
 ## 特權功能 {#root_features}
 
-這一頁的功能需要 [Shizuku](https://shizuku.rikka.app/) 或 Root：它們會改動一般 app 碰不到的系統設定。每一項在鏡像結束後都會還原手機原本的設定。
+這一頁的功能需要 [Shizuku](https://shizuku.rikka.app/) 或 Root：它們會改動一般 app 碰不到的系統設定。每一項在鏡像結束後都會還原手機原本的設定。只有[開始鏡像時不再詢問](#root_skip_consent)例外，會維持你設定的狀態。
 
 ### 連線 {#root_status}
 
@@ -318,6 +318,14 @@ Android 14 起，擷取權限對話框會先問要「分享單一應用程式」
 如果 Root 管理器被隱藏或改了名稱，app 就偵測不到 Root，連線框也不會提供 Root 選項。點這一列會直接向 su 要求權限。只在偵測不到 Root、而且還沒連線時出現。
 
 ### 功能 {#category_root_features}
+
+#### 開始鏡像時不再詢問 {#root_skip_consent}
+
+讓 ScreenOnAuto 開始擷取螢幕時不再跳出 Android 的確認視窗，效果和[使用 ADB 授予鏡像權限](/docs/zh-TW/grant-mirror-permission-via-adb/)相同，但不需要電腦。需要 Android 10 以上。
+
+- 只有切換這個開關時需要連上 Shizuku 或 root。開啟之後，即使 Shizuku 沒有執行，開始鏡像也不會再詢問。
+- 部分手機（MIUI / HyperOS）重新開機後會清掉這項授權。下次連上 Shizuku 或 root 時 app 會自動補回，所以可能會再詢問一次。
+- 開啟後，Android 14 以上不會再讓你選擇只分享單一 app。Android 15 以上請改用[只鏡像這個應用程式](#single_app_mirror)。
 
 #### 關閉手機螢幕 {#root_screen_off}
 

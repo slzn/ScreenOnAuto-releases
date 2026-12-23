@@ -49,6 +49,7 @@ Opcional — requer [Shizuku](https://shizuku.rikka.app/) (recomendado: [Shizuku
 
 Também com Shizuku ou root:
 
+- **Não perguntar ao iniciar o espelhamento** *(Android 10+)* — Pula sempre o aviso de captura de tela do sistema, sem precisar de computador
 - **Botões de navegação do celular** — Voltar / Início / Apps recentes sem nenhum Serviço de acessibilidade ativado; ative-os em **Botões na tela → Botões de função**
 - **Seguir o modo dia/noite do carro** *(Android 10+)* — Alterna o celular entre o tema claro e o escuro junto com o Android Auto durante o espelhamento
 - **Tamanho da fonte durante o espelhamento** — Usa outro tamanho de fonte no celular durante o espelhamento
@@ -129,7 +130,7 @@ Tudo pronto? Veja **[Como Usar](https://github.com/slzn/ScreenOnAuto-releases/wi
 | Modificar configurações do sistema | Travar orientação no Android 16 e posteriores em modo tablet |
 | Serviço de acessibilidade | Encaminhamento de toque e botões Voltar / Início / Recentes (desnecessário com os recursos privilegiados) |
 
-> **Dica:** para evitar o diálogo de permissão de captura de tela a cada início, você pode conceder a permissão uma única vez via ADB — veja [Conceder Permissão de Espelhamento via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Conceder-Permissão-de-Espelhamento-via-ADB). Isso também é o que libera **Espelhar apenas este app**.
+> **Dica:** para evitar o diálogo de permissão de captura de tela a cada início, você pode conceder a permissão uma única vez via ADB — veja [Conceder Permissão de Espelhamento via ADB](https://github.com/slzn/ScreenOnAuto-releases/wiki/Conceder-Permissão-de-Espelhamento-via-ADB). Isso também é o que libera **Espelhar apenas este app**. Com Shizuku ou root, a opção [**Não perguntar ao iniciar o espelhamento**](https://screenonauto.lzn.idv.tw/docs/pt-BR/settings/#root_skip_consent) faz o mesmo sem computador.
 
 ## Privacidade
 

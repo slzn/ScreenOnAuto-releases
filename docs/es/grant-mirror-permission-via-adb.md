@@ -17,6 +17,8 @@ pantalla (MediaProjection)** vía ADB para que el diálogo no vuelva a aparecer.
 
 También es imprescindible para **Duplicar solo esta app** (Android 15+), que no funciona sin él.
 
+Con Shizuku o root, el interruptor [**No preguntar al iniciar la duplicación**](/docs/es/settings/#root_skip_consent) hace lo mismo sin ordenador.
+
 ## Requisitos previos
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) instalado en el ordenador

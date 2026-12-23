@@ -16,6 +16,8 @@ Puoi pre-concedere l'autorizzazione di **cattura schermo (MediaProjection)** con
 
 È anche indispensabile per **Esegui il mirroring solo di questa app** (Android 15+), che senza questa autorizzazione non funziona.
 
+Con Shizuku o root, l'opzione [**Non chiedere all'avvio del mirroring**](/docs/it/settings/#root_skip_consent) fa la stessa cosa senza computer.
+
 ## Prerequisiti
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) installato sul computer
