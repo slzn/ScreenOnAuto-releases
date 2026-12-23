@@ -273,8 +273,10 @@
     <string name="pref_mirror_crop_title">Recortar la duplicación</string>
     <string name="pref_mirror_crop_summary">Corta los bordes de la imagen del teléfono y amplía el resto</string>
     <string name="crop_enable">Usar este recorte</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">Mantener el recorte con la forma de la pantalla del coche</string>
     <string name="crop_lock_summary">Tiene la misma proporción que la pantalla del coche, por eso no hay franjas negras</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Llenar la pantalla del coche</string>
     <string name="crop_fill_summary">Ajusta el tamaño de pantalla del teléfono para que lo que queda tras recortar tenga la proporción de la pantalla del coche, sin franjas negras. Se aplica al salir de esta página, y la zona visible también cambia</string>
     <string name="crop_fill_impossible">Este recorte es demasiado grande para llenar la pantalla del coche</string>
