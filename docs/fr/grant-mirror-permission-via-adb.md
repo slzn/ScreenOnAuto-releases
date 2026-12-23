@@ -5,7 +5,7 @@ lang: fr
 slug: grant-mirror-permission-via-adb
 permalink: /docs/fr/grant-mirror-permission-via-adb/
 date: 2026-07-17
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 ---
 
 # Accorder la permission de duplication via ADB

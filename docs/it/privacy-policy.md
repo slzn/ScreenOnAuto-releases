@@ -5,7 +5,7 @@ lang: it
 slug: privacy-policy
 permalink: /docs/it/privacy-policy/
 date: 2026-11-18
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Informativa sulla privacy

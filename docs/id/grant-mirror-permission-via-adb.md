@@ -5,7 +5,7 @@ lang: id
 slug: grant-mirror-permission-via-adb
 permalink: /docs/id/grant-mirror-permission-via-adb/
 date: 2026-10-15
-last_modified_at: 2026-10-15
+last_modified_at: 2026-12-23
 ---
 
 # Berikan Izin Pencerminan melalui ADB

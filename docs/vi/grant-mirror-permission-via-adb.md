@@ -5,7 +5,7 @@ lang: vi
 slug: grant-mirror-permission-via-adb
 permalink: /docs/vi/grant-mirror-permission-via-adb/
 date: 2026-10-15
-last_modified_at: 2026-10-15
+last_modified_at: 2026-12-23
 ---
 
 # Cấp quyền phản chiếu qua ADB

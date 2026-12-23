@@ -5,7 +5,7 @@ lang: it
 slug: grant-mirror-permission-via-adb
 permalink: /docs/it/grant-mirror-permission-via-adb/
 date: 2026-07-17
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-23
 ---
 
 # Concedere il permesso di mirroring via ADB

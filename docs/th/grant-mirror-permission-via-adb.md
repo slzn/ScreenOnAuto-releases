@@ -5,7 +5,7 @@ lang: th
 slug: grant-mirror-permission-via-adb
 permalink: /docs/th/grant-mirror-permission-via-adb/
 date: 2026-11-18
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-23
 ---
 
 # ให้สิทธิ์สะท้อนหน้าจอผ่าน ADB

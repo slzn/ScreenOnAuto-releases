@@ -5,7 +5,7 @@ lang: ja
 slug: grant-mirror-permission-via-adb
 permalink: /docs/ja/grant-mirror-permission-via-adb/
 date: 2026-10-15
-last_modified_at: 2026-10-15
+last_modified_at: 2026-12-23
 ---
 
 # ADB でミラーリング権限を付与

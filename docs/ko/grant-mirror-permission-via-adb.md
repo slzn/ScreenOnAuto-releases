@@ -5,7 +5,7 @@ lang: ko
 slug: grant-mirror-permission-via-adb
 permalink: /docs/ko/grant-mirror-permission-via-adb/
 date: 2026-08-14
-last_modified_at: 2026-09-23
+last_modified_at: 2026-12-23
 ---
 
 # ADB로 미러링 권한 부여
