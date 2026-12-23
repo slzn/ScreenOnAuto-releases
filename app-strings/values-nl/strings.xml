@@ -273,6 +273,7 @@
     <string name="pref_mirror_crop_title">Spiegelbeeld bijsnijden</string>
     <string name="pref_mirror_crop_summary">Snijdt de randen van het telefoonbeeld af en vergroot de rest</string>
     <string name="crop_enable">Bijsnijden gebruiken</string>
+    <string name="crop_lock">Vorm van het autoscherm behouden</string>
     <string name="crop_shape_title">Schermvorm</string>
     <string name="crop_shape_original">Die van de telefoon zelf</string>
     <string name="crop_shape_nav">Afgestemd op de auto: spiegelen ScreenOnAuto</string>

@@ -273,6 +273,7 @@
     <string name="pref_mirror_crop_title">Recortar la duplicación</string>
     <string name="pref_mirror_crop_summary">Corta los bordes de la imagen del teléfono y amplía el resto</string>
     <string name="crop_enable">Usar este recorte</string>
+    <string name="crop_lock">Mantener la forma de la pantalla del coche</string>
     <string name="crop_shape_title">Forma de la pantalla</string>
     <string name="crop_shape_original">La propia del teléfono</string>
     <string name="crop_shape_nav">Ajustada al coche: duplicación ScreenOnAuto</string>

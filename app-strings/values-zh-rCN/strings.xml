@@ -272,6 +272,7 @@
     <string name="pref_mirror_crop_title">裁剪镜像画面</string>
     <string name="pref_mirror_crop_summary">切掉手机画面的边缘，其余部分放大</string>
     <string name="crop_enable">使用裁剪</string>
+    <string name="crop_lock">锁定车机屏幕比例</string>
     <string name="crop_shape_title">屏幕形状</string>
     <string name="crop_shape_original">手机原本的形状</string>
     <string name="crop_shape_nav">匹配车机：ScreenOnAuto 镜像</string>

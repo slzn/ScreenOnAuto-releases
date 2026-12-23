@@ -277,6 +277,7 @@
     <string name="pref_mirror_crop_title">اقتصاص النسخ المطابق</string>
     <string name="pref_mirror_crop_summary">يقص حواف صورة الهاتف ويكبّر الباقي</string>
     <string name="crop_enable">استخدام هذا الاقتصاص</string>
+    <string name="crop_lock">الحفاظ على شكل شاشة السيارة</string>
     <string name="crop_shape_title">شكل الشاشة</string>
     <string name="crop_shape_original">شكل الهاتف الأصلي</string>
     <string name="crop_shape_nav">مطابق للسيارة: النسخ المطابق ScreenOnAuto</string>

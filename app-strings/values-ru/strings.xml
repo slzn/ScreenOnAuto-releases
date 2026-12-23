@@ -275,6 +275,7 @@
     <string name="pref_mirror_crop_title">Обрезка изображения</string>
     <string name="pref_mirror_crop_summary">Обрезает края изображения с телефона и увеличивает остальное</string>
     <string name="crop_enable">Использовать обрезку</string>
+    <string name="crop_lock">Сохранять форму экрана автомобиля</string>
     <string name="crop_shape_title">Форма экрана</string>
     <string name="crop_shape_original">Собственная форма телефона</string>
     <string name="crop_shape_nav">Под автомобиль: дублирование ScreenOnAuto</string>

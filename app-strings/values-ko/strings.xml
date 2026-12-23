@@ -272,6 +272,7 @@
     <string name="pref_mirror_crop_title">미러링 화면 자르기</string>
     <string name="pref_mirror_crop_summary">휴대전화 화면의 가장자리를 잘라내고 나머지를 확대</string>
     <string name="crop_enable">자르기 사용</string>
+    <string name="crop_lock">차량 화면 비율 유지</string>
     <string name="crop_shape_title">화면 모양</string>
     <string name="crop_shape_original">휴대전화 원래 모양</string>
     <string name="crop_shape_nav">차량에 맞춤: ScreenOnAuto 미러링</string>

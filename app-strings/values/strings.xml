@@ -304,6 +304,8 @@
     <string name="pref_mirror_crop_title">Crop the mirror</string>
     <string name="pref_mirror_crop_summary">Cuts off the edges of the phone\'s picture and enlarges the rest</string>
     <string name="crop_enable">Use this crop</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
+    <string name="crop_lock">Keep the car screen\'s shape</string>
     <string name="crop_shape_title">Screen shape</string>
     <string name="crop_shape_original">The phone\'s own</string>
     <string name="crop_shape_nav">Matched to the car: ScreenOnAuto mirror</string>

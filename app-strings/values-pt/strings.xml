@@ -273,6 +273,7 @@
     <string name="pref_mirror_crop_title">Cortar o espelhamento</string>
     <string name="pref_mirror_crop_summary">Corta as bordas da imagem do telefone e amplia o restante</string>
     <string name="crop_enable">Usar este corte</string>
+    <string name="crop_lock">Manter o formato da tela do carro</string>
     <string name="crop_shape_title">Formato da tela</string>
     <string name="crop_shape_original">O do próprio telefone</string>
     <string name="crop_shape_nav">Ajustado ao carro: espelhamento ScreenOnAuto</string>

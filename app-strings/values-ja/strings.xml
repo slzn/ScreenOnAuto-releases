@@ -272,6 +272,7 @@
     <string name="pref_mirror_crop_title">ミラーの切り抜き</string>
     <string name="pref_mirror_crop_summary">スマホ画面の端を切り取り、残りを拡大します</string>
     <string name="crop_enable">この切り抜きを使う</string>
+    <string name="crop_lock">車の画面比に固定</string>
     <string name="crop_shape_title">画面の形</string>
     <string name="crop_shape_original">スマホ本来の形</string>
     <string name="crop_shape_nav">車に合わせた形：ScreenOnAuto ミラー</string>

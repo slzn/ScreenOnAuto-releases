@@ -272,6 +272,7 @@
     <string name="pref_mirror_crop_title">ครอบตัดภาพสะท้อนหน้าจอ</string>
     <string name="pref_mirror_crop_summary">ตัดขอบภาพโทรศัพท์ออกแล้วขยายส่วนที่เหลือ</string>
     <string name="crop_enable">ใช้การครอบตัดนี้</string>
+    <string name="crop_lock">คงสัดส่วนหน้าจอรถ</string>
     <string name="crop_shape_title">รูปทรงหน้าจอ</string>
     <string name="crop_shape_original">รูปทรงเดิมของโทรศัพท์</string>
     <string name="crop_shape_nav">ปรับให้เข้ากับรถ: สะท้อนหน้าจอ ScreenOnAuto</string>

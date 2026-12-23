@@ -272,6 +272,7 @@
     <string name="pref_mirror_crop_title">Pangkas pencerminan</string>
     <string name="pref_mirror_crop_summary">Memotong tepi gambar ponsel dan memperbesar sisanya</string>
     <string name="crop_enable">Gunakan pangkasan ini</string>
+    <string name="crop_lock">Pertahankan bentuk layar mobil</string>
     <string name="crop_shape_title">Bentuk layar</string>
     <string name="crop_shape_original">Bentuk asli ponsel</string>
     <string name="crop_shape_nav">Disamakan dengan mobil: pencerminan ScreenOnAuto</string>

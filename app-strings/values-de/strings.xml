@@ -273,6 +273,7 @@
     <string name="pref_mirror_crop_title">Spiegelung zuschneiden</string>
     <string name="pref_mirror_crop_summary">Schneidet die Ränder des Telefonbilds ab und vergrößert den Rest</string>
     <string name="crop_enable">Zuschnitt verwenden</string>
+    <string name="crop_lock">Form des Autobildschirms beibehalten</string>
     <string name="crop_shape_title">Bildschirmform</string>
     <string name="crop_shape_original">Die des Telefons</string>
     <string name="crop_shape_nav">An das Auto angepasst: Spiegelung ScreenOnAuto</string>

@@ -272,6 +272,7 @@
     <string name="pref_mirror_crop_title">Cắt hình phản chiếu</string>
     <string name="pref_mirror_crop_summary">Cắt bỏ các cạnh của hình điện thoại và phóng to phần còn lại</string>
     <string name="crop_enable">Dùng phần cắt này</string>
+    <string name="crop_lock">Giữ tỷ lệ màn hình xe</string>
     <string name="crop_shape_title">Hình dạng màn hình</string>
     <string name="crop_shape_original">Hình dạng gốc của điện thoại</string>
     <string name="crop_shape_nav">Khớp với xe: phản chiếu ScreenOnAuto</string>
