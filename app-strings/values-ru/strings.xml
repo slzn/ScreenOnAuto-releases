@@ -275,8 +275,10 @@
     <string name="pref_mirror_crop_title">Обрезка изображения</string>
     <string name="pref_mirror_crop_summary">Обрезает края изображения с телефона и увеличивает остальное</string>
     <string name="crop_enable">Использовать обрезку</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">Сохранять рамку обрезки в форме экрана автомобиля</string>
     <string name="crop_lock_summary">Те же пропорции, что у экрана автомобиля, поэтому чёрных полос нет</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Заполнить экран автомобиля</string>
     <string name="crop_fill_summary">Меняет размер экрана телефона, чтобы оставшаяся после обрезки часть имела пропорции экрана автомобиля, без чёрных полос. Вступает в силу, когда вы покидаете эту страницу; видимая область при этом тоже меняется</string>
     <string name="crop_fill_impossible">Обрезка слишком велика, чтобы заполнить экран автомобиля</string>
