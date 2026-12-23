@@ -216,6 +216,9 @@ Recorta los bordes de la imagen del teléfono, como la barra de estado o la de n
 - Arrastra el marco en la vista previa (un borde, una esquina o el centro para moverlo entero) o indica cada borde en píxeles debajo. **Elegir una captura** muestra exactamente lo que se recorta.
 - Horizontal y vertical tienen sus propios valores. También cada forma de pantalla ajustada mientras [Ajustar la pantalla del teléfono a la del coche](#root_display_override) está activado.
 - Lo que queda conserva sus proporciones, así que siguen quedando franjas negras si no coinciden con las de la pantalla del coche.
+- **Mantener el recorte con la forma de la pantalla del coche** mantiene el marco con la proporción de la pantalla del coche, así que no quedan franjas negras. Al mover un borde, los demás también se mueven.
+- **Llenar la pantalla del coche** cambia en su lugar el tamaño de pantalla del teléfono, para que lo que queda tenga la proporción de la pantalla del coche. Los valores del recorte no cambian; el tamaño cambia al salir de la página, y con él la zona visible. Necesita Shizuku o root y solo aparece con [Ajustar la pantalla del teléfono a la del coche](#root_display_override) activado, para una forma de pantalla ajustada con la misma orientación que la pantalla del coche.
+- **Llenar la pantalla del coche** va mejor para las barras de estado y de navegación, que siempre están en los bordes. Una ventana de forma libre puede moverse al cambiar el tamaño del teléfono; para eso usa **Mantener el recorte con la forma de la pantalla del coche**. En la <span class="sp-mirror nav">duplicación «ScreenOnAuto»</span>, la barra de Android Auto puede tapar el borde de la app si recortas la barra de navegación del teléfono.
 - Lo recortado no se puede tocar desde el coche.
 
 #### Duplicación en el cuadro de instrumentos {#cluster_page}

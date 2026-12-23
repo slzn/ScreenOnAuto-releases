@@ -216,6 +216,9 @@ Cuts off the edges of the phone's picture, such as the status bar or the navigat
 - Drag the frame on the preview (an edge, a corner, or the middle to move all of it), or set each edge in pixels below it. **Choose a screenshot** shows exactly what is cut off.
 - Landscape and portrait have their own values. So does each matched screen shape while [Match the phone screen to the car](#root_display_override) is on.
 - What is left keeps its proportions, so black bars remain where they differ from the car screen's.
+- **Keep the crop in the car screen's shape** holds the frame to the car screen's shape, so no black bars are left. Moving one edge moves the others too.
+- **Fill the car's screen** resizes the phone's screen instead, so that what is left has the car screen's shape. Your crop values stay the same, the resize happens when you leave the page, and the visible area changes with it. It needs Shizuku or root, and appears only with [Match the phone screen to the car](#root_display_override) on, for a matched screen shape in the same orientation as the car screen.
+- **Fill the car's screen** works best for the status bar and navigation bar, which stay at the edges. A freeform window may move when the phone is resized; use **Keep the crop in the car screen's shape** for that. In the <span class="sp-mirror nav">**ScreenOnAuto** mirror</span>, Android Auto's own bar can cover the edge of the app once the phone's navigation bar is cut off.
 - What is cut off can't be tapped from the car.
 
 #### Instrument cluster mirror {#cluster_page}

@@ -216,6 +216,9 @@ Cắt bỏ các cạnh của hình điện thoại, như thanh trạng thái ho�
 - Kéo khung trên bản xem trước (một cạnh, một góc, hoặc phần giữa để di chuyển cả khung), hoặc đặt từng cạnh theo pixel ở bên dưới. **Chọn ảnh chụp màn hình** cho thấy chính xác phần bị cắt.
 - Ngang và dọc có giá trị riêng. Mỗi hình dạng màn hình đã khớp cũng vậy khi [Khớp màn hình điện thoại với xe](#root_display_override) đang bật.
 - Phần còn lại giữ nguyên tỷ lệ, nên vẫn còn dải đen nếu tỷ lệ đó khác với màn hình xe.
+- **Giữ khung cắt theo tỷ lệ màn hình xe** giữ khung theo tỷ lệ màn hình xe nên không còn dải đen. Khi di chuyển một cạnh, các cạnh khác cũng di chuyển theo.
+- **Lấp đầy màn hình xe** thì thay đổi kích thước màn hình điện thoại để phần còn lại có tỷ lệ của màn hình xe. Các giá trị cắt vẫn giữ nguyên; kích thước thay đổi khi bạn rời trang và vùng hiển thị cũng thay đổi theo. Cần Shizuku hoặc root, và chỉ xuất hiện khi [Khớp màn hình điện thoại với xe](#root_display_override) đang bật, với hình dạng màn hình đã khớp có cùng hướng với màn hình xe.
+- **Lấp đầy màn hình xe** phù hợp nhất với thanh trạng thái và thanh điều hướng, vốn luôn nằm ở cạnh. Cửa sổ dạng tự do có thể dịch chuyển khi kích thước điện thoại thay đổi; hãy dùng **Giữ khung cắt theo tỷ lệ màn hình xe** cho trường hợp đó. Trong <span class="sp-mirror nav">phản chiếu “ScreenOnAuto”</span>, thanh của Android Auto có thể che cạnh ứng dụng nếu bạn cắt thanh điều hướng của điện thoại.
 - Không thể chạm từ xe vào phần đã bị cắt.
 
 #### Phản chiếu lên cụm đồng hồ {#cluster_page}

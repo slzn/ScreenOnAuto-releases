@@ -216,6 +216,9 @@ Coupe les bords de l'image du téléphone, comme la barre d'état ou la barre de
 - Faites glisser le cadre sur l'aperçu (un bord, un coin, ou le milieu pour le déplacer en entier), ou réglez chaque bord en pixels en dessous. **Choisir une capture** montre exactement ce qui est coupé.
 - Le paysage et le portrait ont chacun leurs valeurs. Chaque forme d'écran adaptée aussi, tant que [Adapter l'écran du téléphone à celui de la voiture](#root_display_override) est activé.
 - Ce qui reste garde ses proportions : des bandes noires subsistent si elles diffèrent de celles de l'écran de la voiture.
+- **Garder le rognage à la forme de l'écran de la voiture** maintient le cadre aux proportions de l'écran de la voiture : il ne reste donc pas de bandes noires. Déplacer un bord déplace aussi les autres.
+- **Remplir l'écran de la voiture** modifie plutôt la taille d'écran du téléphone, pour que ce qui reste ait les proportions de l'écran de la voiture. Vos valeurs de rognage ne changent pas ; la taille change lorsque vous quittez la page, et la zone visible avec elle. Nécessite Shizuku ou root, et n'apparaît que si [Adapter l'écran du téléphone à celui de la voiture](#root_display_override) est activé, pour une forme d'écran adaptée dans la même orientation que l'écran de la voiture.
+- **Remplir l'écran de la voiture** convient surtout à la barre d'état et à la barre de navigation, qui restent sur les bords. Une fenêtre de forme libre peut se déplacer quand la taille du téléphone change ; utilisez alors **Garder le rognage à la forme de l'écran de la voiture**. Dans la <span class="sp-mirror nav">duplication « ScreenOnAuto »</span>, la barre d'Android Auto peut recouvrir le bord de l'application si vous coupez la barre de navigation du téléphone.
 - Ce qui est coupé ne peut pas être touché depuis la voiture.
 
 #### Duplication sur le combiné d'instruments {#cluster_page}

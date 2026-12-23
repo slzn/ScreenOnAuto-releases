@@ -216,6 +216,9 @@ Memotong tepi gambar ponsel, seperti bilah status atau bilah navigasi, lalu memp
 - Seret bingkai di pratinjau (satu tepi, satu sudut, atau bagian tengah untuk memindahkan semuanya), atau atur tiap tepi dalam piksel di bawahnya. **Pilih screenshot** menunjukkan persis bagian yang terpotong.
 - Lanskap dan potret punya nilai sendiri. Begitu juga setiap bentuk layar yang disamakan selama [Samakan layar ponsel dengan mobil](#root_display_override) aktif.
 - Bagian yang tersisa mempertahankan proporsinya, jadi bilah hitam tetap ada jika proporsinya berbeda dari layar mobil.
+- **Pertahankan area pangkas sesuai bentuk layar mobil** menjaga bingkai tetap pada rasio layar mobil, jadi tidak ada bilah hitam yang tersisa. Saat satu tepi digeser, tepi lainnya ikut bergeser.
+- **Penuhi layar mobil** mengubah ukuran layar ponsel, bukan bingkainya, agar bagian yang tersisa memiliki rasio layar mobil. Nilai pangkasan tetap sama; ukuran berubah saat Anda keluar dari halaman, dan area yang terlihat ikut berubah. Memerlukan Shizuku atau root, dan hanya muncul saat [Samakan layar ponsel dengan mobil](#root_display_override) aktif, untuk bentuk layar yang disamakan dengan orientasi yang sama seperti layar mobil.
+- **Penuhi layar mobil** paling cocok untuk bilah status dan bilah navigasi yang selalu berada di tepi. Jendela bentuk bebas bisa bergeser saat ukuran layar ponsel berubah; untuk itu gunakan **Pertahankan area pangkas sesuai bentuk layar mobil**. Di <span class="sp-mirror nav">pencerminan “ScreenOnAuto”</span>, bilah Android Auto bisa menutupi tepi aplikasi jika bilah navigasi ponsel dipotong.
 - Bagian yang terpotong tidak bisa diketuk dari mobil.
 
 #### Pencerminan di panel instrumen {#cluster_page}

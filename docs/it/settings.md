@@ -216,6 +216,9 @@ Taglia i bordi dell'immagine del telefono, come la barra di stato o quella di na
 - Trascina la cornice sull'anteprima (un bordo, un angolo o il centro per spostarla tutta) oppure imposta ogni bordo in pixel qui sotto. **Scegli uno screenshot** mostra esattamente cosa viene tagliato.
 - Orizzontale e verticale hanno valori propri. Lo stesso vale per ogni forma dello schermo adattata mentre [Adattare lo schermo del telefono a quello dell'auto](#root_display_override) è attivo.
 - Ciò che resta mantiene le proporzioni, quindi rimangono bande nere se sono diverse da quelle dello schermo dell'auto.
+- **Mantieni il ritaglio nella forma dello schermo dell'auto** mantiene la cornice nelle proporzioni dello schermo dell'auto, quindi non restano bande nere. Spostando un bordo si spostano anche gli altri.
+- **Riempi lo schermo dell'auto** cambia invece le dimensioni dello schermo del telefono, in modo che ciò che resta abbia le proporzioni dello schermo dell'auto. I valori del ritaglio non cambiano; le dimensioni cambiano quando esci dalla pagina e con esse l'area visibile. Richiede Shizuku o root e compare solo con [Adattare lo schermo del telefono a quello dell'auto](#root_display_override) attivo, per una forma dello schermo adattata con lo stesso orientamento dello schermo dell'auto.
+- **Riempi lo schermo dell'auto** è ideale per la barra di stato e quella di navigazione, che restano ai bordi. Una finestra a forma libera può spostarsi quando cambiano le dimensioni del telefono; in quel caso usa **Mantieni il ritaglio nella forma dello schermo dell'auto**. Nel <span class="sp-mirror nav">mirroring «ScreenOnAuto»</span>, la barra di Android Auto può coprire il bordo dell'app se tagli la barra di navigazione del telefono.
 - Ciò che è tagliato non si può toccare dall'auto.
 
 #### Mirroring sul quadro strumenti {#cluster_page}

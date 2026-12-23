@@ -216,6 +216,9 @@ Telefon görüntüsünün durum çubuğu veya gezinme çubuğu gibi kenarların�
 - Önizlemedeki çerçeveyi sürükleyin (kenarından, köşesinden veya tamamını taşımak için ortasından) ya da altında her kenarı piksel olarak ayarlayın. **Ekran görüntüsü seç**, tam olarak neyin kesildiğini gösterir.
 - Yatay ve dikey için ayrı değerler vardır. [Telefon ekranını araca uydur](#root_display_override) açıkken uyarlanan her ekran şeklinin de kendi değerleri olur.
 - Kalan kısım oranlarını korur; bu oranlar araç ekranınınkinden farklıysa siyah şeritler kalır.
+- **Kırpmayı araç ekranının biçiminde tut**, çerçeveyi araç ekranının oranında tutar; böylece siyah şerit kalmaz. Bir kenarı taşıdığınızda diğerleri de hareket eder.
+- **Araç ekranını doldur** ise telefonun ekran boyutunu değiştirir; böylece kalan kısım araç ekranının oranında olur. Kırpma değerleriniz aynı kalır; boyut sayfadan çıktığınızda değişir ve görünen alan da onunla birlikte değişir. Shizuku veya root gerekir ve yalnızca [Telefon ekranını araca uydur](#root_display_override) açıkken, araç ekranıyla aynı yöndeki uyarlanmış bir ekran şekli için görünür.
+- **Araç ekranını doldur**, her zaman kenarda duran durum çubuğu ve gezinme çubuğu için en uygunudur. Serbest biçimli bir pencere, telefonun boyutu değişince yer değiştirebilir; bunun için **Kırpmayı araç ekranının biçiminde tut** seçeneğini kullanın. <span class="sp-mirror nav">“ScreenOnAuto” yansıtması</span> kullanılırken telefonun gezinme çubuğunu keserseniz Android Auto'nun kendi çubuğu uygulamanın kenarını kapatabilir.
 - Kesilen kısma araçtan dokunulamaz.
 
 #### Gösterge paneline yansıtma {#cluster_page}

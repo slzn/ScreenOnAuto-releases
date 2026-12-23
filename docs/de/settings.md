@@ -216,6 +216,9 @@ Schneidet die Ränder des Telefonbilds ab, etwa die Status- oder Navigationsleis
 - Ziehe den Rahmen in der Vorschau (an einer Kante, einer Ecke oder in der Mitte, um ihn ganz zu verschieben) oder stelle darunter jede Kante in Pixeln ein. **Screenshot auswählen** zeigt genau, was abgeschnitten wird.
 - Quer- und Hochformat haben eigene Werte. Ebenso jede angepasste Bildschirmform, solange [Telefonbildschirm an das Auto anpassen](#root_display_override) eingeschaltet ist.
 - Der Rest behält sein Seitenverhältnis. Weicht es von dem des Autobildschirms ab, bleiben schwarze Balken.
+- **Zuschnitt in der Form des Autobildschirms halten** hält den Rahmen im Seitenverhältnis des Autobildschirms, sodass keine schwarzen Balken bleiben. Verschiebst du eine Kante, bewegen sich die anderen mit.
+- **Autobildschirm ausfüllen** ändert stattdessen die Bildschirmgröße des Telefons, sodass der Rest das Seitenverhältnis des Autobildschirms hat. Deine Zuschnittwerte bleiben gleich; die Größe ändert sich, wenn du die Seite verlässt, und mit ihr der sichtbare Bereich. Benötigt Shizuku oder Root und erscheint nur, wenn [Telefonbildschirm an das Auto anpassen](#root_display_override) eingeschaltet ist, und zwar für eine angepasste Bildschirmform in derselben Ausrichtung wie der Autobildschirm.
+- **Autobildschirm ausfüllen** eignet sich am besten für die Status- und Navigationsleiste, die fest am Rand sitzen. Ein Freiform-Fenster kann sich verschieben, wenn sich die Größe des Telefonbildschirms ändert; nimm dafür **Zuschnitt in der Form des Autobildschirms halten**. In der <span class="sp-mirror nav">Spiegelung „ScreenOnAuto“</span> kann die Leiste von Android Auto den Rand der App verdecken, wenn die Navigationsleiste des Telefons abgeschnitten ist.
 - Was abgeschnitten ist, lässt sich vom Auto aus nicht antippen.
 
 #### Spiegelung im Kombiinstrument {#cluster_page}

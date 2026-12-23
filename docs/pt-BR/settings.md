@@ -216,6 +216,9 @@ Corta as bordas da imagem do celular, como a barra de status ou a barra de naveg
 - Arraste a moldura na prévia (uma borda, um canto ou o meio, para mover tudo) ou defina cada borda em pixels logo abaixo. **Escolher uma captura** mostra exatamente o que é cortado.
 - Paisagem e retrato têm valores próprios. Cada formato de tela ajustado também, enquanto [Ajustar a tela do telefone à do carro](#root_display_override) estiver ativado.
 - O que sobra mantém as proporções, então ainda há barras pretas quando elas são diferentes das da tela do carro.
+- **Manter o corte no formato da tela do carro** mantém a moldura na proporção da tela do carro, então não sobram barras pretas. Ao mover uma borda, as outras também se movem.
+- **Preencher a tela do carro** muda, em vez disso, o tamanho da tela do celular, para que o que sobra tenha a proporção da tela do carro. Os valores do corte continuam iguais; o tamanho muda quando você sai da página, e a área visível muda junto. Precisa de Shizuku ou root e só aparece com [Ajustar a tela do telefone à do carro](#root_display_override) ativado, para um formato de tela ajustado na mesma orientação da tela do carro.
+- **Preencher a tela do carro** funciona melhor para a barra de status e a barra de navegação, que ficam sempre nas bordas. Uma janela de forma livre pode se mover quando o tamanho da tela do celular muda; nesse caso, use **Manter o corte no formato da tela do carro**. No <span class="sp-mirror nav">espelhamento “ScreenOnAuto”</span>, a barra do Android Auto pode cobrir a borda do app se você cortar a barra de navegação do celular.
 - O que foi cortado não pode ser tocado pelo carro.
 
 #### Espelhamento no painel de instrumentos {#cluster_page}
