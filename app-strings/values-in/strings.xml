@@ -272,8 +272,10 @@
     <string name="pref_mirror_crop_title">Pangkas pencerminan</string>
     <string name="pref_mirror_crop_summary">Memotong tepi gambar ponsel dan memperbesar sisanya</string>
     <string name="crop_enable">Gunakan pangkasan ini</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">Pertahankan area pangkas sesuai bentuk layar mobil</string>
     <string name="crop_lock_summary">Rasionya sama dengan layar mobil, jadi tidak ada pita hitam</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Penuhi layar mobil</string>
     <string name="crop_fill_summary">Menyesuaikan ukuran layar ponsel agar gambar yang tersisa setelah dipangkas memiliki rasio yang sama dengan layar mobil, tanpa pita hitam. Berlaku saat Anda keluar dari halaman ini, dan area yang terlihat ikut berubah</string>
     <string name="crop_fill_impossible">Pangkasan ini terlalu besar untuk memenuhi layar mobil</string>
