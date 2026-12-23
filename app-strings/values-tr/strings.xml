@@ -273,8 +273,10 @@
     <string name="pref_mirror_crop_title">Yansıtmayı kırp</string>
     <string name="pref_mirror_crop_summary">Telefon görüntüsünün kenarlarını keser, kalanını büyütür</string>
     <string name="crop_enable">Bu kırpmayı kullan</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">Kırpmayı araç ekranının biçiminde tut</string>
     <string name="crop_lock_summary">Araç ekranıyla aynı oranda olduğu için siyah şerit kalmaz</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Araç ekranını doldur</string>
     <string name="crop_fill_summary">Kırpmadan sonra kalan görüntü araç ekranıyla aynı oranda olsun ve siyah şerit kalmasın diye telefonun ekran boyutunu ayarlar. Bu sayfadan çıktığınızda geçerli olur ve görünen alan da değişir</string>
     <string name="crop_fill_impossible">Bu kırpma, araç ekranını dolduramayacak kadar büyük</string>
