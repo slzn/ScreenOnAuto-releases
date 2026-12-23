@@ -274,6 +274,9 @@
     <string name="pref_mirror_crop_summary">Telefon görüntüsünün kenarlarını keser, kalanını büyütür</string>
     <string name="crop_enable">Bu kırpmayı kullan</string>
     <string name="crop_lock">Araç ekranının biçimini koru</string>
+    <string name="crop_fill">Araç ekranını doldur</string>
+    <string name="crop_fill_summary">Bu sayfadan çıktığınızda telefonun ekran boyutunu değiştirir. En çok durum ve gezinme çubuklarını kesmek için uygundur</string>
+    <string name="crop_fill_impossible">Bu kırpma, araç ekranını dolduramayacak kadar büyük</string>
     <string name="crop_shape_title">Ekran şekli</string>
     <string name="crop_shape_original">Telefonun kendi şekli</string>
     <string name="crop_shape_nav">Araca uydurulmuş: ScreenOnAuto yansıtması</string>

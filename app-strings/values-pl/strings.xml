@@ -276,6 +276,9 @@
     <string name="pref_mirror_crop_summary">Odcina krawędzie obrazu telefonu i powiększa resztę</string>
     <string name="crop_enable">Użyj tego przycięcia</string>
     <string name="crop_lock">Zachowaj kształt ekranu samochodu</string>
+    <string name="crop_fill">Wypełnij ekran samochodu</string>
+    <string name="crop_fill_summary">Zmienia rozmiar ekranu telefonu po opuszczeniu tej strony. Najlepsze do odcięcia paska stanu i paska nawigacji</string>
+    <string name="crop_fill_impossible">To przycięcie jest zbyt duże, aby wypełnić ekran samochodu</string>
     <string name="crop_shape_title">Kształt ekranu</string>
     <string name="crop_shape_original">Własny telefonu</string>
     <string name="crop_shape_nav">Dopasowany do samochodu: dublowanie ScreenOnAuto</string>

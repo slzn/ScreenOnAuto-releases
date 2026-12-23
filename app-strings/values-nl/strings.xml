@@ -274,6 +274,9 @@
     <string name="pref_mirror_crop_summary">Snijdt de randen van het telefoonbeeld af en vergroot de rest</string>
     <string name="crop_enable">Bijsnijden gebruiken</string>
     <string name="crop_lock">Vorm van het autoscherm behouden</string>
+    <string name="crop_fill">Autoscherm vullen</string>
+    <string name="crop_fill_summary">Wijzigt het schermformaat van de telefoon als je deze pagina verlaat. Vooral geschikt om de status- en navigatiebalk af te snijden</string>
+    <string name="crop_fill_impossible">Er is te veel afgesneden om het autoscherm te vullen</string>
     <string name="crop_shape_title">Schermvorm</string>
     <string name="crop_shape_original">Die van de telefoon zelf</string>
     <string name="crop_shape_nav">Afgestemd op de auto: spiegelen ScreenOnAuto</string>

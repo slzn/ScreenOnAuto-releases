@@ -278,6 +278,9 @@
     <string name="pref_mirror_crop_summary">يقص حواف صورة الهاتف ويكبّر الباقي</string>
     <string name="crop_enable">استخدام هذا الاقتصاص</string>
     <string name="crop_lock">الحفاظ على شكل شاشة السيارة</string>
+    <string name="crop_fill">ملء شاشة السيارة</string>
+    <string name="crop_fill_summary">يغيّر حجم شاشة الهاتف عند مغادرة هذه الصفحة. الأنسب لقص شريط الحالة وشريط التنقل</string>
+    <string name="crop_fill_impossible">هذا الاقتصاص أكبر من أن يملأ الباقي شاشة السيارة</string>
     <string name="crop_shape_title">شكل الشاشة</string>
     <string name="crop_shape_original">شكل الهاتف الأصلي</string>
     <string name="crop_shape_nav">مطابق للسيارة: النسخ المطابق ScreenOnAuto</string>

@@ -274,6 +274,9 @@
     <string name="pref_mirror_crop_summary">Taglia i bordi dell\'immagine del telefono e ingrandisce il resto</string>
     <string name="crop_enable">Usa questo ritaglio</string>
     <string name="crop_lock">Mantieni la forma dello schermo dell\'auto</string>
+    <string name="crop_fill">Riempi lo schermo dell\'auto</string>
+    <string name="crop_fill_summary">Cambia le dimensioni dello schermo del telefono quando esci da questa pagina. Ideale per tagliare le barre di stato e di navigazione</string>
+    <string name="crop_fill_impossible">Questo ritaglio è troppo grande per riempire lo schermo dell\'auto</string>
     <string name="crop_shape_title">Forma dello schermo</string>
     <string name="crop_shape_original">Quella del telefono</string>
     <string name="crop_shape_nav">Adattata all\'auto: mirroring ScreenOnAuto</string>
