@@ -277,7 +277,8 @@
     <string name="pref_mirror_crop_title">اقتصاص النسخ المطابق</string>
     <string name="pref_mirror_crop_summary">يقص حواف صورة الهاتف ويكبّر الباقي</string>
     <string name="crop_enable">استخدام هذا الاقتصاص</string>
-    <string name="crop_lock">الحفاظ على شكل شاشة السيارة</string>
+    <string name="crop_lock">إبقاء الاقتصاص بشكل شاشة السيارة</string>
+    <string name="crop_lock_summary">بنفس نسبة شاشة السيارة، لذلك لا تظهر أشرطة سوداء</string>
     <string name="crop_fill">ملء شاشة السيارة</string>
     <string name="crop_fill_summary">يغيّر حجم شاشة الهاتف عند مغادرة هذه الصفحة. الأنسب لقص شريط الحالة وشريط التنقل</string>
     <string name="crop_fill_impossible">هذا الاقتصاص أكبر من أن يملأ الباقي شاشة السيارة</string>

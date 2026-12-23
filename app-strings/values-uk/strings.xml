@@ -275,7 +275,8 @@
     <string name="pref_mirror_crop_title">Обрізання зображення</string>
     <string name="pref_mirror_crop_summary">Обрізає краї зображення з телефона й збільшує решту</string>
     <string name="crop_enable">Використовувати обрізання</string>
-    <string name="crop_lock">Зберігати форму екрана автомобіля</string>
+    <string name="crop_lock">Зберігати рамку обрізання у формі екрана автомобіля</string>
+    <string name="crop_lock_summary">Ті самі пропорції, що й в екрана автомобіля, тому чорних смуг немає</string>
     <string name="crop_fill">Заповнити екран автомобіля</string>
     <string name="crop_fill_summary">Змінює розмір екрана телефона, коли ви залишаєте цю сторінку. Найкраще підходить, щоб обрізати рядок стану й панель навігації</string>
     <string name="crop_fill_impossible">Обрізання завелике, щоб заповнити екран автомобіля</string>

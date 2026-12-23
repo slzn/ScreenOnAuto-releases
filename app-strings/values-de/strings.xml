@@ -273,7 +273,8 @@
     <string name="pref_mirror_crop_title">Spiegelung zuschneiden</string>
     <string name="pref_mirror_crop_summary">Schneidet die Ränder des Telefonbilds ab und vergrößert den Rest</string>
     <string name="crop_enable">Zuschnitt verwenden</string>
-    <string name="crop_lock">Form des Autobildschirms beibehalten</string>
+    <string name="crop_lock">Zuschnitt in der Form des Autobildschirms halten</string>
+    <string name="crop_lock_summary">Gleiches Seitenverhältnis wie der Autobildschirm, daher keine schwarzen Balken</string>
     <string name="crop_fill">Autobildschirm ausfüllen</string>
     <string name="crop_fill_summary">Ändert beim Verlassen dieser Seite die Bildschirmgröße des Telefons. Am besten zum Abschneiden von Status- und Navigationsleiste</string>
     <string name="crop_fill_impossible">Dieser Zuschnitt ist zu groß, um den Autobildschirm auszufüllen</string>

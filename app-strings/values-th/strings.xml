@@ -272,7 +272,8 @@
     <string name="pref_mirror_crop_title">ครอบตัดภาพสะท้อนหน้าจอ</string>
     <string name="pref_mirror_crop_summary">ตัดขอบภาพโทรศัพท์ออกแล้วขยายส่วนที่เหลือ</string>
     <string name="crop_enable">ใช้การครอบตัดนี้</string>
-    <string name="crop_lock">คงสัดส่วนหน้าจอรถ</string>
+    <string name="crop_lock">คงกรอบครอบตัดตามสัดส่วนหน้าจอรถ</string>
+    <string name="crop_lock_summary">สัดส่วนเดียวกับหน้าจอรถ จึงไม่มีแถบดำ</string>
     <string name="crop_fill">แสดงเต็มหน้าจอรถ</string>
     <string name="crop_fill_summary">เปลี่ยนขนาดหน้าจอโทรศัพท์เมื่อออกจากหน้านี้ เหมาะสำหรับตัดแถบสถานะและแถบนำทางออก</string>
     <string name="crop_fill_impossible">ครอบตัดมากเกินไปจนแสดงเต็มหน้าจอรถไม่ได้</string>

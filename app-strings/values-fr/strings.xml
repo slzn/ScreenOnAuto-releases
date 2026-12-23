@@ -273,7 +273,8 @@
     <string name="pref_mirror_crop_title">Rogner la duplication</string>
     <string name="pref_mirror_crop_summary">Coupe les bords de l\'image du téléphone et agrandit le reste</string>
     <string name="crop_enable">Utiliser ce rognage</string>
-    <string name="crop_lock">Conserver la forme de l\'écran de la voiture</string>
+    <string name="crop_lock">Garder le rognage à la forme de l\'écran de la voiture</string>
+    <string name="crop_lock_summary">Mêmes proportions que l\'écran de la voiture, donc pas de bandes noires</string>
     <string name="crop_fill">Remplir l\'écran de la voiture</string>
     <string name="crop_fill_summary">Modifie la taille d\'écran du téléphone lorsque vous quittez cette page. Idéal pour couper les barres d\'état et de navigation</string>
     <string name="crop_fill_impossible">Ce rognage est trop important pour remplir l\'écran de la voiture</string>

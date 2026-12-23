@@ -272,7 +272,8 @@
     <string name="pref_mirror_crop_title">Pangkas pencerminan</string>
     <string name="pref_mirror_crop_summary">Memotong tepi gambar ponsel dan memperbesar sisanya</string>
     <string name="crop_enable">Gunakan pangkasan ini</string>
-    <string name="crop_lock">Pertahankan bentuk layar mobil</string>
+    <string name="crop_lock">Pertahankan area pangkas sesuai bentuk layar mobil</string>
+    <string name="crop_lock_summary">Rasionya sama dengan layar mobil, jadi tidak ada pita hitam</string>
     <string name="crop_fill">Penuhi layar mobil</string>
     <string name="crop_fill_summary">Mengubah ukuran layar ponsel saat Anda keluar dari halaman ini. Paling cocok untuk memotong bilah status dan navigasi</string>
     <string name="crop_fill_impossible">Pangkasan ini terlalu besar untuk memenuhi layar mobil</string>

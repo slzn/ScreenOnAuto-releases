@@ -272,7 +272,8 @@
     <string name="pref_mirror_crop_title">Cắt hình phản chiếu</string>
     <string name="pref_mirror_crop_summary">Cắt bỏ các cạnh của hình điện thoại và phóng to phần còn lại</string>
     <string name="crop_enable">Dùng phần cắt này</string>
-    <string name="crop_lock">Giữ tỷ lệ màn hình xe</string>
+    <string name="crop_lock">Giữ khung cắt theo tỷ lệ màn hình xe</string>
+    <string name="crop_lock_summary">Cùng tỷ lệ với màn hình xe nên không có dải đen</string>
     <string name="crop_fill">Lấp đầy màn hình xe</string>
     <string name="crop_fill_summary">Thay đổi kích thước màn hình điện thoại khi bạn rời trang này. Phù hợp nhất để cắt bỏ thanh trạng thái và thanh điều hướng</string>
     <string name="crop_fill_impossible">Phần cắt quá lớn nên không thể lấp đầy màn hình xe</string>

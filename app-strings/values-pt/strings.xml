@@ -273,7 +273,8 @@
     <string name="pref_mirror_crop_title">Cortar o espelhamento</string>
     <string name="pref_mirror_crop_summary">Corta as bordas da imagem do telefone e amplia o restante</string>
     <string name="crop_enable">Usar este corte</string>
-    <string name="crop_lock">Manter o formato da tela do carro</string>
+    <string name="crop_lock">Manter o corte no formato da tela do carro</string>
+    <string name="crop_lock_summary">Tem a mesma proporção da tela do carro, por isso não há faixas pretas</string>
     <string name="crop_fill">Preencher a tela do carro</string>
     <string name="crop_fill_summary">Altera o tamanho da tela do telefone quando você sai desta página. Ideal para cortar as barras de status e de navegação</string>
     <string name="crop_fill_impossible">Este corte é grande demais para preencher a tela do carro</string>
