@@ -5,7 +5,7 @@ lang: ar
 slug: how-to-use
 permalink: /docs/ar/how-to-use/
 date: 2026-07-20
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # طريقة الاستخدام

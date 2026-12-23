@@ -5,7 +5,7 @@ lang: fr
 slug: how-to-use
 permalink: /docs/fr/how-to-use/
 date: 2026-07-17
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Comment utiliser

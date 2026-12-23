@@ -5,7 +5,7 @@ lang: zh-TW
 slug: how-to-use
 permalink: /docs/zh-TW/how-to-use/
 date: 2026-07-16
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 如何使用
