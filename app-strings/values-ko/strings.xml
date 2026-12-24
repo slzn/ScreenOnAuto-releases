@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">%1$s(으)로 연결 중 — 권한을 기다리는 중</string>
     <string name="pref_root_force_waiting">슈퍼유저 요청에 대한 응답을 기다리는 중</string>
     <string name="pref_root_features_category">기능</string>
+    <string name="pref_root_skip_consent_title">미러링을 시작할 때 묻지 않기</string>
+    <string name="pref_root_skip_consent_summary">미러링을 시작할 때마다 나오는 시스템의 화면 캡처 확인 창을 건너뜀</string>
+    <string name="pref_root_skip_consent_failed">이 휴대전화에서 화면 캡처 권한을 변경할 수 없습니다</string>
     <string name="pref_root_screen_off_title">휴대전화 화면 끄기</string>
     <string name="pref_root_screen_off_summary">자동 화면 어둡게가 작동하면 휴대폰 백라이트를 끄고, 차량 미러는 계속 실행</string>
     <string name="pref_root_screen_off_requires_auto_dim">‘자동 화면 어둡게’가 필요합니다 — 먼저 켜세요</string>
