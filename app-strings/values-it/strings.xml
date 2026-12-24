@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Connessione tramite %1$s — in attesa dell\'autorizzazione</string>
     <string name="pref_root_force_waiting">In attesa di una risposta alla richiesta di superutente</string>
     <string name="pref_root_features_category">Funzioni</string>
+    <string name="pref_root_skip_consent_title">Non chiedere all\'avvio del mirroring</string>
+    <string name="pref_root_skip_consent_summary">Saltare la richiesta di acquisizione schermo del sistema a ogni avvio del mirroring</string>
+    <string name="pref_root_skip_consent_failed">Impossibile modificare l\'autorizzazione di acquisizione schermo su questo telefono</string>
     <string name="pref_root_screen_off_title">Spegni lo schermo del telefono</string>
     <string name="pref_root_screen_off_summary">Quando interviene l\'oscuramento automatico, spegne la retroilluminazione del telefono; il mirroring prosegue in auto</string>
     <string name="pref_root_screen_off_requires_auto_dim">«Oscuramento automatico» è necessario — attivalo prima</string>
