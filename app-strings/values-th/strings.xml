@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">กำลังเชื่อมต่อผ่าน %1$s — รอการอนุญาต</string>
     <string name="pref_root_force_waiting">กำลังรอการตอบคำขอ superuser</string>
     <string name="pref_root_features_category">ฟีเจอร์</string>
+    <string name="pref_root_skip_consent_title">ไม่ต้องถามเมื่อเริ่มสะท้อนหน้าจอ</string>
+    <string name="pref_root_skip_consent_summary">ข้ามกล่องโต้ตอบการจับภาพหน้าจอของระบบทุกครั้งที่เริ่มสะท้อนหน้าจอ</string>
+    <string name="pref_root_skip_consent_failed">เปลี่ยนสิทธิ์การจับภาพหน้าจอบนโทรศัพท์เครื่องนี้ไม่ได้</string>
     <string name="pref_root_screen_off_title">ปิดหน้าจอโทรศัพท์</string>
     <string name="pref_root_screen_off_summary">เมื่อหรี่อัตโนมัติทำงาน จะปิดไฟหน้าจอโทรศัพท์ แต่การสะท้อนบนรถยังทำงานต่อ</string>
     <string name="pref_root_screen_off_requires_auto_dim">ต้องเปิด “หรี่หน้าจออัตโนมัติ” ก่อน</string>
