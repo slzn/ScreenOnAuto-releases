@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">%1$s üzerinden bağlanılıyor — izin bekleniyor</string>
     <string name="pref_root_force_waiting">Süper kullanıcı isteğinin yanıtlanması bekleniyor</string>
     <string name="pref_root_features_category">Özellikler</string>
+    <string name="pref_root_skip_consent_title">Yansıtma başlarken sorma</string>
+    <string name="pref_root_skip_consent_summary">Yansıtma her başladığında sistemin ekran yakalama onayını atla</string>
+    <string name="pref_root_skip_consent_failed">Bu telefonda ekran yakalama izni değiştirilemedi</string>
     <string name="pref_root_screen_off_title">Telefon ekranını kapat</string>
     <string name="pref_root_screen_off_summary">Otomatik karartma devreye girince telefonun arka ışığını kapatır; yansıtma araçta sürer</string>
     <string name="pref_root_screen_off_requires_auto_dim">“Ekranı otomatik karart” gereklidir — önce açın</string>
