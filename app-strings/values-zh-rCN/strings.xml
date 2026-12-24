@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">正在通过 %1$s 连接 — 等待授权</string>
     <string name="pref_root_force_waiting">正在等待超级用户请求被回应</string>
     <string name="pref_root_features_category">功能</string>
+    <string name="pref_root_skip_consent_title">开始镜像时不再询问</string>
+    <string name="pref_root_skip_consent_summary">每次开始镜像时，跳过系统的屏幕录制确认窗口</string>
+    <string name="pref_root_skip_consent_failed">无法在这部手机上更改屏幕录制权限</string>
     <string name="pref_root_screen_off_title">关闭手机屏幕</string>
     <string name="pref_root_screen_off_summary">自动调暗时改为关闭手机背光，车机镜像照常进行</string>
     <string name="pref_root_screen_off_requires_auto_dim">需要“自动调暗屏幕” — 请先开启</string>
