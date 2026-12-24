@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">Verbinden via %1$s — wachten op toestemming</string>
     <string name="pref_root_force_waiting">Wachten tot de superuser-vraag is beantwoord</string>
     <string name="pref_root_features_category">Functies</string>
+    <string name="pref_root_skip_consent_title">Niet vragen bij het starten van het spiegelen</string>
+    <string name="pref_root_skip_consent_summary">De systeemvraag over schermopname overslaan telkens als het spiegelen start</string>
+    <string name="pref_root_skip_consent_failed">De toestemming voor schermopname kon op deze telefoon niet worden gewijzigd</string>
     <string name="pref_root_screen_off_title">Telefoonscherm uitschakelen</string>
     <string name="pref_root_screen_off_summary">Als Automatisch dimmen ingrijpt, gaat de achtergrondverlichting van de telefoon uit; het spiegelen gaat door in de auto</string>
     <string name="pref_root_screen_off_requires_auto_dim">Vereist “Scherm automatisch dimmen” — zet dat eerst aan</string>
