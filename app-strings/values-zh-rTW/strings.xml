@@ -105,6 +105,9 @@
     <string name="pref_root_status_connecting">正在透過 %1$s 連線 — 等待授權</string>
     <string name="pref_root_force_waiting">正在等待超級使用者要求被回應</string>
     <string name="pref_root_features_category">功能</string>
+    <string name="pref_root_skip_consent_title">開始鏡像時不再詢問</string>
+    <string name="pref_root_skip_consent_summary">每次開始鏡像時，略過系統的螢幕擷取確認視窗</string>
+    <string name="pref_root_skip_consent_failed">無法在這支手機上變更螢幕擷取權限</string>
     <string name="pref_root_screen_off_title">關閉手機螢幕</string>
     <string name="pref_root_screen_off_summary">自動調暗時改為關閉手機背光，車機鏡像照常進行</string>
     <string name="pref_root_screen_off_requires_auto_dim">需要「自動調暗螢幕」— 請先開啟</string>
