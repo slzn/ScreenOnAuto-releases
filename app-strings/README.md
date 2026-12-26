@@ -55,6 +55,7 @@ You can run the same check locally: `python3 tools/check_strings.py` from the re
 - **A value cannot start with `@` or `?`** — write `\@` or `\?`.
 - **A literal percent sign** in a string with no placeholders needs `formatted="false"` on the
   `<string>` element, or write `%%`.
+- **Keep the English file's comments** (`<!-- … -->`), untranslated and in the same order.
 
 ## Style
 

@@ -14,7 +14,9 @@ What it checks, per locale folder (values-*) against the default folder (values/
   - no unescaped ' or " (Android's resource compiler rejects the first and silently drops
     the second), and no value starting with @ or ? (read as a resource reference);
   - a literal % in a string without format arguments carries formatted="false";
-  - string-arrays have as many items as the default's; plurals have an "other" form.
+  - string-arrays have as many items as the default's; plurals have an "other" form;
+  - the comments are the default file's, all of them and in the same order. Crowdin copies them
+    into every locale file it exports, so a missing one makes it open a pull request each day.
 """
 import re
 import sys
@@ -22,6 +24,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 FORMAT = re.compile(r"%(?:(\d+)\$)?[-#+ 0,(]*\d*(?:\.\d+)?([sdfxXoceEgGbBhH%])")
+COMMENT = re.compile(r"<!--(.*?)-->", re.S)
 
 
 def specs(text):
@@ -69,6 +72,20 @@ def load(path):
     return out
 
 
+def comments(path):
+    """Every XML comment in the file, in order, with runs of whitespace collapsed."""
+    return [" ".join(c.split()) for c in COMMENT.findall(path.read_text(encoding="utf-8"))]
+
+
+def comment_problems(got, want):
+    """How a locale file's comments differ from the default file's."""
+    problems = [f"missing comment <!-- {c} --> — copy it from the English file" for c in want if c not in got]
+    problems += [f"comment <!-- {c} --> is not in the English file — remove it" for c in got if c not in want]
+    if not problems and got != want:
+        problems.append("comments are repeated or in a different order than in the English file")
+    return problems
+
+
 def translatable(el):
     return el.get("translatable") != "false"
 
@@ -93,6 +110,9 @@ def check(base):
             except ET.ParseError as e:
                 errors.append(f"{rel}: XML does not parse: {e}")
                 continue
+            source = base / "values" / fname
+            if source.exists():
+                errors += [f"{rel}: {p}" for p in comment_problems(comments(f), comments(source))]
             for (kind, name), (el, vals) in entries.items():
                 where = f"{rel}:{name}"
                 seen.add((kind, name))

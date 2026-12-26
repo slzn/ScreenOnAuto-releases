@@ -127,7 +127,7 @@ whichever side changed, and stops on a conflict). So:
 - **String changes made in the app repo** go out through the same sync; commit them here as
   their own change.
 - `tools/check_strings.py` (CI: `.github/workflows/check-strings.yml`, on PRs touching
-  `app-strings/`) checks keys, format arguments and escaping against `values/`. A locale must
+  `app-strings/`) checks keys, format arguments, escaping and comments against `values/`. A locale must
   carry every translatable key — a missing one fails, since the app ships no English fallback.
 - `app-strings/README.md` is the public translation guide (style rules, terminology,
   punctuation per language). Keep it in step with the app's own string conventions, minus
@@ -150,9 +150,10 @@ not by hand:
   `l10n_main`; squash-merge it and delete the branch (Crowdin recreates it).
   **CI does not run on it:** every Crowdin commit message carries `[ci skip]`, so
   `check-strings.yml` is skipped on the PR, and on the squash commit too if its message keeps
-  the commit list. Before merging, run the check on the PR branch
-  (`git archive origin/l10n_main app-strings | tar -x -C <tmp>` then
-  `python3 tools/check_strings.py <tmp>/app-strings`), and merge with a fresh body
+  the commit list. Before merging, run the check on the **merged result**, not on the branch: a
+  branch behind `main` lacks its newest English strings and fails for that alone (#144)
+  (`git archive $(git merge-tree --write-tree origin/main origin/l10n_main) app-strings | tar -x -C <tmp>`
+  then `python3 tools/check_strings.py <tmp>/app-strings`), and merge with a fresh body
   (`gh pr merge <n> --squash --delete-branch --subject "…" --body "…"`) so the push check runs.
 - **Language codes** (Settings → Languages → custom language codes): `two_letters_code` is
   overridden for Indonesian → `in`, Chinese Simplified → `zh-rCN`, Chinese Traditional →
@@ -169,7 +170,10 @@ not by hand:
   needs that flag too, or Crowdin lists it for translation.
 - **Export format:** Crowdin rebuilds each locale file on the English skeleton — XML declaration,
   `xmlns:tools`, the English comments, English order, no blank lines. That was normalized once
-  (PR #111); don't "tidy" it back, or every Crowdin PR turns into a reformat. Its plural rules
+  (PR #111); don't "tidy" it back, or every Crowdin PR turns into a reformat. **An English
+  comment added, changed or removed in `values/` must be changed the same way in all 18 locale
+  files**, or Crowdin opens a PR for it every day until they match (#143 and #144, 2026-12-23/24);
+  `check_strings.py` fails on a difference. Its plural rules
   for es/fr/it/pt have no `many`, so those `<plurals>` carry only `one`/`other` (Android falls
   back to `other`, and the texts were identical).
 - **Free plan = 40,000 hosted words = English source words × target languages.** The app
