@@ -278,8 +278,10 @@
     <string name="pref_mirror_crop_title">Обрізання зображення</string>
     <string name="pref_mirror_crop_summary">Обрізає краї зображення з телефона й збільшує решту</string>
     <string name="crop_enable">Використовувати обрізання</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">Зберігати рамку обрізання у формі екрана автомобіля</string>
     <string name="crop_lock_summary">Ті самі пропорції, що й в екрана автомобіля, тому чорних смуг немає</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">Заповнити екран автомобіля</string>
     <string name="crop_fill_summary">Змінює розмір екрана телефона, щоб частина, яка залишилася після обрізання, мала пропорції екрана автомобіля, без чорних смуг. Набуває чинності, коли ви залишаєте цю сторінку; видима область при цьому теж змінюється</string>
     <string name="crop_fill_impossible">Обрізання завелике, щоб заповнити екран автомобіля</string>

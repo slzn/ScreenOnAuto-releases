@@ -275,8 +275,10 @@
     <string name="pref_mirror_crop_title">裁切鏡像畫面</string>
     <string name="pref_mirror_crop_summary">切掉手機畫面的邊緣，其餘部分放大</string>
     <string name="crop_enable">使用裁切</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">裁切框維持車機比例</string>
     <string name="crop_lock_summary">與車機螢幕的比例相同，因此不會有黑邊</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">填滿車機螢幕</string>
     <string name="crop_fill_summary">調整手機螢幕尺寸，讓裁切後的畫面與車機比例相同，因此不會有黑邊。離開此頁後才會生效，可視區域也會隨之變動</string>
     <string name="crop_fill_impossible">裁切的範圍太大，無法填滿車機螢幕</string>

@@ -275,8 +275,10 @@
     <string name="pref_mirror_crop_title">ミラーの切り抜き</string>
     <string name="pref_mirror_crop_summary">スマホ画面の端を切り取り、残りを拡大します</string>
     <string name="crop_enable">この切り抜きを使う</string>
+    <!-- Switch: the crop frame keeps the ratio of the car's screen, so no black bars are left. -->
     <string name="crop_lock">切り抜き枠を車の画面比に固定</string>
     <string name="crop_lock_summary">車の画面と同じ縦横比なので、黒帯が出ません</string>
+    <!-- Switch: size the phone so that what the crop leaves fills the car's screen. -->
     <string name="crop_fill">車の画面いっぱいに表示</string>
     <string name="crop_fill_summary">切り抜き後の画面が車と同じ縦横比になるようにスマホの画面サイズを変えるので、黒帯が出ません。このページを離れると反映され、表示される範囲も変わります</string>
     <string name="crop_fill_impossible">切り抜きが大きすぎるため、車の画面いっぱいに表示できません</string>
