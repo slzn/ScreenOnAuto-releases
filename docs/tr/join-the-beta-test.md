@@ -19,6 +19,8 @@ ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyi
 > Auto ile doğru çalışmasını sağlayan şeydir) — ayrı bir deneme ya da bitmemiş
 > sürüm **değildir**.
 
+{% include install-video.html %}
+
 ## Nasıl İşler
 
 - Kayıtlar, her birinde sınırlı sayıda yer bulunan **30 dakikalık turlar** hâlinde yapılır. Kayıt sayfası canlı bir geri sayım gösterir.

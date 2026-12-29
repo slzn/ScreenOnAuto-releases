@@ -18,6 +18,8 @@ Cài ScreenOnAuto qua danh sách người thử nghiệm của Google Play — *
 > đúng với Android Auto) — đây **không phải** bản dùng thử hay bản chưa hoàn thiện
 > nào khác.
 
+{% include install-video.html %}
+
 ## Cách hoạt động
 
 - Việc đăng ký diễn ra theo **từng lượt 30 phút**, mỗi lượt có số suất giới hạn. Trang đăng ký hiển thị đồng hồ đếm ngược trực tiếp.

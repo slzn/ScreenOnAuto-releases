@@ -18,6 +18,8 @@ Instala ScreenOnAuto mediante la lista de probadores beta de Google Play — **l
 > permite que funcione correctamente con Android Auto) — **no** es una versión de
 > prueba ni inacabada.
 
+{% include install-video.html %}
+
 ## Cómo funciona
 
 - Las inscripciones funcionan por **rondas de 30 minutos**, cada una con un número limitado de plazas. La página de inscripción muestra una cuenta atrás en directo.

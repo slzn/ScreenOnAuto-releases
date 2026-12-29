@@ -49,9 +49,13 @@ Para ser tester, inicias sesión con Google en la página de instalación. Solo 
 
 El inicio de sesión lo gestiona Google: la página carga el script de inicio de sesión de Google, que puede establecer cookies de Google y recibe tu dirección IP, conforme a la [Política de privacidad de Google](https://policies.google.com/privacy?hl=es). Tras iniciar sesión, el token que devuelve Google, que contiene datos de tu cuenta de Google como la dirección de correo, se guarda en el almacenamiento de sesión del navegador hasta que cierras la pestaña. La página lo envía al servidor de instalación (api.screenonauto.lzn.idv.tw), que recibe tu dirección IP en cada solicitud, pero no registra ni tu dirección IP ni tu correo.
 
+### Vídeo de la guía de instalación
+
+La guía de instalación incluye un vídeo alojado en YouTube. No se carga nada de YouTube hasta que pulsas reproducir. A partir de ese momento, Google recibe tu dirección IP y puede guardar datos en tu navegador, conforme a la [Política de privacidad de Google](https://policies.google.com/privacy?hl=es).
+
 ### Todo lo demás
 
-Aparte del inicio de sesión en la página de instalación, el sitio no usa analíticas, seguimiento ni cookies. Tu elección de tema claro/oscuro se guarda en el almacenamiento local del navegador. El sitio está alojado en GitHub Pages y carga sus fuentes desde Google Fonts, así que GitHub y Google reciben tu dirección IP al servir las páginas, conforme a sus propias políticas de privacidad.
+Aparte del inicio de sesión en la página de instalación y del vídeo de la guía de instalación, el sitio no usa analíticas, seguimiento ni cookies. Tu elección de tema claro/oscuro se guarda en el almacenamiento local del navegador. El sitio está alojado en GitHub Pages y carga sus fuentes desde Google Fonts, así que GitHub y Google reciben tu dirección IP al servir las páginas, conforme a sus propias políticas de privacidad.
 
 ## Informes de errores que envías
 

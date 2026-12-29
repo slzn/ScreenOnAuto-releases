@@ -1,0 +1,52 @@
+# The install video on docs/<lang>/join-the-beta-test (_includes/install-video.html).
+# Two uploads of the same 88 s video: wide for computers, tall for phones. Both carry the
+# subtitles and the dubbed audio of every language; title and ai repeat the YouTube texts.
+wide: qFg4OTLLkXg
+tall: Qjey1VKzO-0
+length: "1:28"
+text:
+  en:
+    title: "How to Install ScreenOnAuto from Google Play"
+    ai: "Narration is AI-generated."
+  zh-TW:
+    title: "如何從 Google Play 安裝 ScreenOnAuto"
+    ai: "本影片旁白由 AI 語音合成。"
+  pt-BR:
+    title: "Como instalar o ScreenOnAuto pelo Google Play"
+    ai: "Narração gerada por IA."
+  es:
+    title: "Cómo instalar ScreenOnAuto desde Google Play"
+    ai: "Narración generada por IA."
+  de:
+    title: "ScreenOnAuto über Google Play installieren"
+    ai: "Die Sprecherstimme ist KI-generiert."
+  fr:
+    title: "Comment installer ScreenOnAuto depuis Google Play"
+    ai: "Voix off générée par IA."
+  it:
+    title: "Come installare ScreenOnAuto da Google Play"
+    ai: "Voce narrante generata dall'IA."
+  tr:
+    title: "ScreenOnAuto Google Play'den Nasıl Yüklenir?"
+    ai: "Seslendirme yapay zekâ ile oluşturulmuştur."
+  ar:
+    title: "كيفية تثبيت ScreenOnAuto من Google Play"
+    ai: "التعليق الصوتي مُنشأ بالذكاء الاصطناعي."
+  ko:
+    title: "Google Play에서 ScreenOnAuto 설치하는 방법"
+    ai: "이 영상의 내레이션은 AI로 생성되었습니다."
+  ru:
+    title: "Как установить ScreenOnAuto из Google Play"
+    ai: "Закадровый голос создан с помощью ИИ."
+  vi:
+    title: "Cách cài đặt ScreenOnAuto từ Google Play"
+    ai: "Giọng thuyết minh được tạo bằng AI."
+  id:
+    title: "Cara Menginstal ScreenOnAuto dari Google Play"
+    ai: "Narasi dibuat dengan AI."
+  ja:
+    title: "Google Play から ScreenOnAuto をインストールする方法"
+    ai: "ナレーションは AI による合成音声です。"
+  th:
+    title: "วิธีติดตั้ง ScreenOnAuto จาก Google Play"
+    ai: "เสียงบรรยายสร้างด้วย AI"

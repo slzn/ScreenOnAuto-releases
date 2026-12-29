@@ -18,6 +18,8 @@ Install ScreenOnAuto through the Google Play beta-tester list — **the recommen
 > correctly with Android Auto) — it is **not** a separate trial or unfinished
 > version.
 
+{% include install-video.html %}
+
 ## How It Works
 
 - Sign-ups run in **30-minute rounds**, each with a limited number of spots. The sign-up page shows a live countdown.

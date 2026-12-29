@@ -18,6 +18,8 @@ Instal ScreenOnAuto melalui daftar penguji beta Google Play — **cara yang disa
 > berjalan dengan benar di Android Auto) — ini **bukan** versi uji coba atau versi yang
 > belum selesai.
 
+{% include install-video.html %}
+
 ## Cara Kerjanya
 
 - Pendaftaran berlangsung dalam **putaran 30 menit**, masing-masing dengan jumlah tempat terbatas. Halaman pendaftaran menampilkan hitung mundur secara langsung.

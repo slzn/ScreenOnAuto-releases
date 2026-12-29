@@ -49,9 +49,13 @@ ScreenOnAuto 不要求 Android 的網路權限，因此無法把資料傳出手�
 
 登入由 Google 處理：頁面會載入 Google 的登入程式，它可能會設定 Google 的 cookie，並收到你的 IP 位址，這部分依 [Google 隱私權政策](https://policies.google.com/privacy?hl=zh-TW)處理。登入後，Google 傳回的登入憑證（包含電子郵件地址等 Google 帳號資訊）會存放在瀏覽器的工作階段儲存空間，直到你關閉分頁為止。頁面會把它送到安裝伺服器（api.screenonauto.lzn.idv.tw），伺服器在處理每個請求時會收到你的 IP 位址，但不會記錄你的 IP 位址或電子郵件地址。
 
+### 安裝教學的影片
+
+安裝教學中有一段放在 YouTube 上的影片。在你按下播放之前，不會從 YouTube 載入任何內容。按下播放後，Google 會收到你的 IP 位址，並可能在你的瀏覽器中儲存資料，這部分依 [Google 隱私權政策](https://policies.google.com/privacy?hl=zh-TW)處理。
+
 ### 其他部分
 
-除了安裝頁面的登入之外，網站沒有分析、追蹤，也不使用 cookie。你選擇的淺色／深色主題會存在瀏覽器的本機儲存空間。網站由 GitHub Pages 代管，字型從 Google Fonts 載入，因此 GitHub 與 Google 在提供網頁時會收到你的 IP 位址，並依其各自的隱私權政策處理。
+除了安裝頁面的登入與安裝教學的影片之外，網站沒有分析、追蹤，也不使用 cookie。你選擇的淺色／深色主題會存在瀏覽器的本機儲存空間。網站由 GitHub Pages 代管，字型從 Google Fonts 載入，因此 GitHub 與 Google 在提供網頁時會收到你的 IP 位址，並依其各自的隱私權政策處理。
 
 ## 你寄來的錯誤報告
 

@@ -15,6 +15,8 @@ last_modified_at: 2026-10-27
 > **ℹ️ 說明**
 > 這是安裝**完整的正式版 ScreenOnAuto**。Google 的 beta 測試者名單只是它的**安裝／發佈方式**（也是讓它能在 Android Auto 正常運作的關鍵），**並不是**另一個試用或未完成的版本。
 
+{% include install-video.html %}
+
 ## 運作方式
 
 - 報名以**每 30 分鐘一輪**進行，每輪名額有限，報名頁上會即時倒數。

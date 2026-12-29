@@ -49,9 +49,13 @@ Nếu bạn cài ScreenOnAuto từ Google Play, Google có thể thu thập số
 
 Việc đăng nhập do Google xử lý: trang tải tập lệnh đăng nhập của Google, tập lệnh này có thể đặt cookie của Google và nhận địa chỉ IP của bạn, theo [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi). Sau khi bạn đăng nhập, mã đăng nhập do Google trả về, chứa thông tin Tài khoản Google như địa chỉ email, được giữ trong bộ nhớ phiên của trình duyệt cho đến khi bạn đóng thẻ. Trang gửi mã này tới máy chủ cài đặt (api.screenonauto.lzn.idv.tw); máy chủ nhận địa chỉ IP của bạn trong mỗi yêu cầu nhưng không ghi lại địa chỉ IP hay địa chỉ email của bạn.
 
+### Video trong hướng dẫn cài đặt
+
+Hướng dẫn cài đặt có một video được lưu trữ trên YouTube. Không có gì được tải từ YouTube cho đến khi bạn nhấn phát. Sau đó, Google nhận địa chỉ IP của bạn và có thể lưu dữ liệu trong trình duyệt của bạn, theo [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
+
 ### Mọi phần còn lại
 
-Ngoài việc đăng nhập trên trang cài đặt, trang web không dùng công cụ phân tích, theo dõi hay cookie. Lựa chọn giao diện sáng/tối của bạn được lưu trong bộ nhớ cục bộ của trình duyệt. Trang web được lưu trữ trên GitHub Pages và tải phông chữ từ Google Fonts, nên GitHub và Google nhận địa chỉ IP của bạn khi phục vụ trang, theo chính sách quyền riêng tư của riêng họ.
+Ngoài việc đăng nhập trên trang cài đặt và video trong hướng dẫn cài đặt, trang web không dùng công cụ phân tích, theo dõi hay cookie. Lựa chọn giao diện sáng/tối của bạn được lưu trong bộ nhớ cục bộ của trình duyệt. Trang web được lưu trữ trên GitHub Pages và tải phông chữ từ Google Fonts, nên GitHub và Google nhận địa chỉ IP của bạn khi phục vụ trang, theo chính sách quyền riêng tư của riêng họ.
 
 ## Báo cáo lỗi bạn gửi
 

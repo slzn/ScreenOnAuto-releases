@@ -416,6 +416,15 @@ Site-wide "night-drive" visual identity, shared with the hub (lzn.idv.tw):
     at the end of `settings-phone.css` handles what stays physical (number gutter on the right,
     switch thumb and slider, ↗ arrow, mirrored ← and ›). The diagrams are not mirrored: they show
     physical geometry (the mirror is anchored at the car area's top-left in every language).
+- **Install video** (added 2026-12-29, all 15 languages): `{% include install-video.html %}` before the first
+  `##` of every `docs/<lang>/join-the-beta-test.md`. Site-only: the wiki can't embed a player, so
+  keep the line when syncing that guide from the wiki. Two YouTube uploads of the same video, 16:9 and
+  vertical (≤640px); their ids, titles and the AI-narration line are in `_data/install_video.yml`, the
+  covers in `images/install-video/<lang>-{wide,tall}.webp`. **Only our own cover loads until play is
+  pressed** (`assets/install-video.js` then inserts the youtube-nocookie player with that language's
+  subtitles); the privacy policy says so, so never replace it with a plain `<iframe>`. The dub is
+  picked by YouTube from the viewer's own settings; the player has no parameter for it.
+  A new language needs a row in the data file, two covers and the privacy section.
 - GitHub Pages renders **any** root `.md` into `<name>.html` with the primer theme,
   front matter or not — verified 2026-07-27: `/README.zh-TW.html` was live, themed, and
   **self-canonical**, i.e. indexable duplicate content competing with `/zh-TW/`. Moving

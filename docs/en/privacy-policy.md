@@ -49,9 +49,13 @@ To become a tester you sign in with Google on the install page. Only your accoun
 
 Sign-in is handled by Google: the page loads Google's sign-in script, which may set Google cookies and receives your IP address, under the [Google Privacy Policy](https://policies.google.com/privacy). After you sign in, the sign-in token Google returns, which contains your Google account details such as your email address, is kept in your browser's session storage until you close the tab. The page sends it to the install server (api.screenonauto.lzn.idv.tw), which receives your IP address with each request but does not log your IP address or email address.
 
+### Video in the install guide
+
+The install guide has a video hosted on YouTube. Nothing is loaded from YouTube until you press play. After that, Google receives your IP address and may store data in your browser, under the [Google Privacy Policy](https://policies.google.com/privacy).
+
 ### Everything else
 
-Apart from the sign-in on the install page, the site uses no analytics, no tracking and no cookies. Your light/dark theme choice is kept in your browser's local storage. The site is hosted on GitHub Pages and loads its fonts from Google Fonts, so GitHub and Google receive your IP address as part of serving the pages, under their own privacy policies.
+Apart from the sign-in on the install page and the video in the install guide, the site uses no analytics, no tracking and no cookies. Your light/dark theme choice is kept in your browser's local storage. The site is hosted on GitHub Pages and loads its fonts from Google Fonts, so GitHub and Google receive your IP address as part of serving the pages, under their own privacy policies.
 
 ## Bug reports you send
 

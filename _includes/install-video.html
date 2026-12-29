@@ -1,0 +1,15 @@
+{%- comment -%}
+The install video, for the join guide. Only the cover (our own image) is shown until the
+reader presses play: the privacy policy promises nothing is loaded from YouTube before that,
+so never swap this for a plain <iframe>. Without JavaScript it is a link to the video.
+{%- endcomment -%}
+{%- assign v = site.data.install_video -%}
+{%- assign t = v.text[page.lang] -%}
+<figure class="ivideo" data-lang="{{ page.lang }}">
+<a href="https://youtu.be/{{ v.wide }}" data-wide="{{ v.wide }}" data-tall="{{ v.tall }}" aria-label="{{ t.title | escape }} (YouTube, {{ v.length }})">
+<picture><source media="(max-width: 640px)" srcset="/images/install-video/{{ page.lang }}-tall.webp"><img src="/images/install-video/{{ page.lang }}-wide.webp" alt=""></picture>
+<span class="play"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12.5-7.5z" fill="currentColor"/></svg><bdi>{{ v.length }} · YouTube</bdi></span>
+</a>
+<figcaption>{{ t.ai }}</figcaption>
+</figure>
+<script src="/assets/install-video.js" defer></script>

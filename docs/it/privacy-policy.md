@@ -49,9 +49,13 @@ Per diventare tester accedi con Google nella pagina di installazione. Viene usat
 
 L'accesso è gestito da Google: la pagina carica lo script di accesso di Google, che può impostare cookie di Google e riceve il tuo indirizzo IP, secondo le [Norme sulla privacy di Google](https://policies.google.com/privacy?hl=it). Dopo l'accesso, il token restituito da Google, che contiene dati del tuo account Google come l'indirizzo email, resta nella memoria di sessione del browser finché non chiudi la scheda. La pagina lo invia al server di installazione (api.screenonauto.lzn.idv.tw), che riceve il tuo indirizzo IP a ogni richiesta, ma non registra né il tuo indirizzo IP né il tuo indirizzo email.
 
+### Video nella guida all'installazione
+
+La guida all'installazione contiene un video ospitato su YouTube. Non viene caricato nulla da YouTube finché non avvii la riproduzione. Da quel momento Google riceve il tuo indirizzo IP e può memorizzare dati nel tuo browser, secondo le [Norme sulla privacy di Google](https://policies.google.com/privacy?hl=it).
+
 ### Tutto il resto
 
-A parte l'accesso nella pagina di installazione, il sito non usa statistiche, tracciamento né cookie. La scelta del tema chiaro/scuro viene salvata nella memoria locale del browser. Il sito è ospitato su GitHub Pages e carica i caratteri da Google Fonts, quindi GitHub e Google ricevono il tuo indirizzo IP quando servono le pagine, secondo le rispettive norme sulla privacy.
+A parte l'accesso nella pagina di installazione e il video nella guida all'installazione, il sito non usa statistiche, tracciamento né cookie. La scelta del tema chiaro/scuro viene salvata nella memoria locale del browser. Il sito è ospitato su GitHub Pages e carica i caratteri da Google Fonts, quindi GitHub e Google ricevono il tuo indirizzo IP quando servono le pagine, secondo le rispettive norme sulla privacy.
 
 ## Segnalazioni di bug che invii
 

@@ -322,6 +322,29 @@ footer .updated { border-top: 0; margin-top: 0; padding-top: 0; }
   .doc .entry-pair td + td { padding-inline-start: 0; }
 }
 
+/* Install video on the join guide: our own cover until play is pressed (_includes/install-video.html) */
+.ivideo { margin: 24px 0; }
+.ivideo > a { position: relative; display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--panel-line); box-shadow: var(--shadow); }
+.ivideo > a:hover .play { filter: brightness(1.12); }
+.doc .ivideo img { display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; border-radius: 0; }
+.ivideo .play {
+  position: absolute; bottom: 7%; inset-inline-start: 5.2%;
+  display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 999px;
+  background: #f2b84b; color: #14100a;   /* amber: the cover already shows a green Install button */
+  font: 600 1rem/1 "Chakra Petch", system-ui, sans-serif; white-space: nowrap;
+}
+.ivideo iframe { display: block; width: 100%; border: 0; border-radius: 14px; background: #000; }
+.ivideo iframe.wide { aspect-ratio: 16 / 9; }
+.ivideo iframe.tall { aspect-ratio: 9 / 16; max-width: 300px; margin: 0 auto; }
+.ivideo figcaption { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
+@media (max-width: 640px) {
+  .ivideo > a { max-width: 300px; margin: 0 auto; }
+  .doc .ivideo img { aspect-ratio: 9 / 16; }
+  .ivideo .play { inset-inline-start: 50%; translate: -50%; }
+  [dir="rtl"] .ivideo .play { translate: 50%; }
+  .ivideo figcaption { text-align: center; }
+}
+
 /* Beta-test form links. The 44-character form id was rendered in full and is pure noise
    to a reader — but the destination is not: this page asks people to sign in with their
    Google account, and a link that hides where it goes is the shape of a phishing page.

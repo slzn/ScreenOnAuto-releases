@@ -49,9 +49,13 @@ Para se tornar testador, você faz login com o Google na página de instalação
 
 O login é feito pelo Google: a página carrega o script de login do Google, que pode definir cookies do Google e recebe o seu endereço IP, de acordo com a [Política de Privacidade do Google](https://policies.google.com/privacy?hl=pt-BR). Depois do login, o token de login devolvido pelo Google, que contém dados da sua Conta do Google como o endereço de e-mail, fica guardado no armazenamento de sessão do navegador até você fechar a aba. A página o envia ao servidor de instalação (api.screenonauto.lzn.idv.tw), que recebe o seu endereço IP a cada solicitação, mas não registra o seu endereço IP nem o seu e-mail.
 
+### Vídeo no guia de instalação
+
+O guia de instalação tem um vídeo hospedado no YouTube. Nada é carregado do YouTube até você tocar em reproduzir. Depois disso, o Google recebe o seu endereço IP e pode armazenar dados no seu navegador, de acordo com a [Política de Privacidade do Google](https://policies.google.com/privacy?hl=pt-BR).
+
 ### Todo o resto
 
-Fora o login na página de instalação, o site não usa análises, rastreamento nem cookies. A sua escolha de tema claro/escuro fica guardada no armazenamento local do navegador. O site é hospedado no GitHub Pages e carrega as fontes do Google Fonts, então o GitHub e o Google recebem o seu endereço IP ao servir as páginas, de acordo com as respectivas políticas de privacidade.
+Fora o login na página de instalação e o vídeo do guia de instalação, o site não usa análises, rastreamento nem cookies. A sua escolha de tema claro/escuro fica guardada no armazenamento local do navegador. O site é hospedado no GitHub Pages e carrega as fontes do Google Fonts, então o GitHub e o Google recebem o seu endereço IP ao servir as páginas, de acordo com as respectivas políticas de privacidade.
 
 ## Relatórios de bugs que você envia
 

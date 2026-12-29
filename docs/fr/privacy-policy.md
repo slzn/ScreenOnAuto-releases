@@ -49,9 +49,13 @@ Pour devenir testeur, vous vous connectez avec Google sur la page d'installation
 
 La connexion est gérée par Google : la page charge le script de connexion de Google, qui peut déposer des cookies Google et reçoit votre adresse IP, conformément aux [Règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr). Après la connexion, le jeton renvoyé par Google, qui contient des informations de votre compte Google comme votre adresse e-mail, est conservé dans le stockage de session du navigateur jusqu'à la fermeture de l'onglet. La page l'envoie au serveur d'installation (api.screenonauto.lzn.idv.tw), qui reçoit votre adresse IP à chaque requête, mais n'enregistre ni votre adresse IP ni votre adresse e-mail.
 
+### Vidéo du guide d'installation
+
+Le guide d'installation contient une vidéo hébergée sur YouTube. Rien n'est chargé depuis YouTube tant que vous n'avez pas lancé la lecture. Ensuite, Google reçoit votre adresse IP et peut stocker des données dans votre navigateur, conformément aux [Règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr).
+
 ### Tout le reste
 
-En dehors de la connexion sur la page d'installation, le site n'utilise ni statistiques, ni suivi, ni cookies. Votre choix de thème clair/sombre est conservé dans le stockage local de votre navigateur. Le site est hébergé sur GitHub Pages et charge ses polices depuis Google Fonts : GitHub et Google reçoivent donc votre adresse IP lorsqu'ils servent les pages, conformément à leurs propres règles de confidentialité.
+En dehors de la connexion sur la page d'installation et de la vidéo du guide d'installation, le site n'utilise ni statistiques, ni suivi, ni cookies. Votre choix de thème clair/sombre est conservé dans le stockage local de votre navigateur. Le site est hébergé sur GitHub Pages et charge ses polices depuis Google Fonts : GitHub et Google reçoivent donc votre adresse IP lorsqu'ils servent les pages, conformément à leurs propres règles de confidentialité.
 
 ## Rapports de bug que vous envoyez
 

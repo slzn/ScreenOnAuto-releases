@@ -49,9 +49,13 @@ Test kullanıcısı olmak için kurulum sayfasında Google ile oturum açarsın�
 
 Oturum açma işlemini Google yürütür: Sayfa, Google çerezleri ayarlayabilen ve IP adresinizi alan Google oturum açma betiğini yükler; bu, [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr) kapsamındadır. Oturum açtıktan sonra Google'ın döndürdüğü ve e-posta adresiniz gibi Google hesabı bilgilerinizi içeren oturum açma jetonu, sekmeyi kapatana kadar tarayıcınızın oturum depolama alanında tutulur. Sayfa bu jetonu kurulum sunucusuna (api.screenonauto.lzn.idv.tw) gönderir; sunucu her istekte IP adresinizi alır, ancak IP adresinizi veya e-posta adresinizi kaydetmez.
 
+### Kurulum kılavuzundaki video
+
+Kurulum kılavuzunda YouTube'da barındırılan bir video vardır. Siz oynat düğmesine basana kadar YouTube'dan hiçbir şey yüklenmez. Bastıktan sonra Google, [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr) kapsamında IP adresinizi alır ve tarayıcınızda veri saklayabilir.
+
 ### Geri kalan her şey
 
-Kurulum sayfasındaki oturum açma dışında site analiz, izleme veya çerez kullanmaz. Açık/koyu tema tercihiniz tarayıcınızın yerel depolama alanında tutulur. Site GitHub Pages üzerinde barındırılır ve yazı tiplerini Google Fonts'tan yükler; bu nedenle GitHub ve Google, sayfaları sunarken kendi gizlilik politikaları kapsamında IP adresinizi alır.
+Kurulum sayfasındaki oturum açma ve kurulum kılavuzundaki video dışında site analiz, izleme veya çerez kullanmaz. Açık/koyu tema tercihiniz tarayıcınızın yerel depolama alanında tutulur. Site GitHub Pages üzerinde barındırılır ve yazı tiplerini Google Fonts'tan yükler; bu nedenle GitHub ve Google, sayfaları sunarken kendi gizlilik politikaları kapsamında IP adresinizi alır.
 
 ## Gönderdiğiniz hata raporları
 
