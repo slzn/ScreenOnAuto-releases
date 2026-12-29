@@ -164,6 +164,11 @@
 .faq summary:hover { color: var(--accent); }
 .faq details p { margin: 0 4px 16px; color: var(--muted); }
 .faq .report { margin: 20px 4px 0; font-size: 0.92rem; }
+.watch { margin: 0 0 18px; font-size: 0.95rem; }
+.watch a { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; }
+.watch svg { width: 14px; height: 14px; fill: currentColor; flex: none; }
+.watch .mono { font-size: 0.82em; color: var(--muted); }
+#watch-wait { margin: 14px 0 6px; }
 .linkish {
   background: none; border: 0; padding: 0; font: inherit; color: var(--accent);
   cursor: pointer; text-decoration: underline;

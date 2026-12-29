@@ -35,7 +35,7 @@ permalink: /join/
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/styles.css">
-<link rel="stylesheet" href="/assets/join.css?v=5">
+<link rel="stylesheet" href="/assets/join.css?v=6">
 </head>
 <body>
 
@@ -45,6 +45,7 @@ permalink: /join/
   <div class="wrap">
     <h1><a href="/" class="home"><img class="app-icon" src="/images/icon_launcher.png" alt="ScreenOnAuto"></a><span data-t="h1"></span></h1>
     <p class="tagline" data-t="lede"></p>
+    <p class="watch" id="watch"><a href="https://youtu.be/{{ site.data.install_video.wide }}" data-tall="https://www.youtube.com/shorts/{{ site.data.install_video.tall }}" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12.5-7.5z"/></svg><span data-t="watchVideo"></span> <bdi class="mono">{{ site.data.install_video.length }}</bdi></a></p>
   </div>
 </header>
 
@@ -95,6 +96,9 @@ permalink: /join/
 
   <section class="card" id="action" aria-live="polite"></section>
 
+  <!-- The same link, below the card while a signed-up visitor waits (join.js renderWatch); the one above hides then. -->
+  <p class="watch" id="watch-wait" hidden><a href="https://youtu.be/{{ site.data.install_video.wide }}" data-tall="https://www.youtube.com/shorts/{{ site.data.install_video.tall }}" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12.5-7.5z"/></svg><span data-t="watchVideo"></span> <bdi class="mono">{{ site.data.install_video.length }}</bdi></a></p>
+
   <p class="account" id="account" hidden>
     <span id="account-email"></span> ·
     <button type="button" class="linkish" id="switch" data-t="switchAccount"></button>
@@ -115,8 +119,8 @@ permalink: /join/
   </div>
 </footer>
 
-<script src="/assets/join-strings.js?v=9"></script>
-<script src="/assets/join.js?v=13"></script>
+<script src="/assets/join-strings.js?v=10"></script>
+<script src="/assets/join.js?v=14"></script>
 <script>
 document.querySelector(".theme-toggle").addEventListener("click", function () {
   var next = document.documentElement.dataset.theme === "light" ? "dark" : "light";

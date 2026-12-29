@@ -564,6 +564,17 @@
   // The action card is rebuilt at most once a second, and only when its text changes,
   // so the Google button iframe isn't torn down on every tick.
   var lastKey = "";
+  // The install-video link sits under the intro, and moves below the card while a signed-up
+  // visitor waits for the window. Outside the card, which is rebuilt every second.
+  // Phones get the vertical upload (the same 640px split as the join guide's player).
+  if (matchMedia("(max-width: 640px)").matches)
+    document.querySelectorAll(".watch a").forEach(function (a) { a.href = a.getAttribute("data-tall"); });
+  function renderWatch(n) {
+    var waiting = !!token && !!me && (me.state === "waiting" || syncing(n));
+    document.getElementById("watch").hidden = waiting;
+    document.getElementById("watch-wait").hidden = !waiting;
+  }
+
   function render() {
     renderClock();
     renderAccount();
@@ -573,6 +584,7 @@
     if (!token) key = [0, notice, collecting(n)].join("|");   // keep the sign-in button still
     if (key !== lastKey) { lastKey = key; renderAction(); }
     renderPrep(n);
+    renderWatch(n);
   }
 
   // The shared top-right language menu (_includes/tools.html, join mode) links every language

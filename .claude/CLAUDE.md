@@ -424,6 +424,8 @@ Site-wide "night-drive" visual identity, shared with the hub (lzn.idv.tw):
   pressed** (`assets/install-video.js` then inserts the youtube-nocookie player with that language's
   subtitles); the privacy policy says so, so never replace it with a plain `<iframe>`. The dub is
   picked by YouTube from the viewer's own settings; the player has no parameter for it.
+  `/join/` links straight to YouTube (vertical upload on phones, new tab) under its intro, or below the action card while
+  a signed-up visitor waits — a link, not a player, so `/join/` itself never contacts YouTube before the click.
   A new language needs a row in the data file, two covers and the privacy section.
 - GitHub Pages renders **any** root `.md` into `<name>.html` with the primer theme,
   front matter or not — verified 2026-07-27: `/README.zh-TW.html` was live, themed, and
