@@ -8,7 +8,7 @@
 >
 > **Free to use. No features require additional payment.**
 
-<p align="center"><img src="images/screenshot-legacy-split.png" alt="Phone screen mirrored on the Android Auto display, side-by-side with the map"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="images/intro-video/en-readme.webp" width="640" alt="Mirror Your Phone to Android Auto with ScreenOnAuto"><br>▶ Mirror Your Phone to Android Auto with ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **How to install:**

@@ -8,7 +8,7 @@
 >
 > **無料で使えます。追加の支払いが必要な機能はありません。**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="地図と並べて Android Auto のディスプレイにミラーリングされたスマホの画面"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/ja-readme.webp" width="640" alt="スマホの画面を Android Auto にミラーリング｜ScreenOnAuto"><br>▶ スマホの画面を Android Auto にミラーリング｜ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **インストール方法：**

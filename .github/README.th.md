@@ -8,7 +8,7 @@
 >
 > **ใช้ฟรี ไม่มีฟีเจอร์ใดที่ต้องจ่ายเงินเพิ่ม**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="หน้าจอโทรศัพท์ที่สะท้อนบนจอ Android Auto แสดงคู่กับแผนที่"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/th-readme.webp" width="640" alt="สะท้อนหน้าจอโทรศัพท์ไปยัง Android Auto ด้วย ScreenOnAuto"><br>▶ สะท้อนหน้าจอโทรศัพท์ไปยัง Android Auto ด้วย ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **วิธีติดตั้ง:**

@@ -8,7 +8,7 @@
 >
 > **Gratuita. Nessuna funzionalità richiede pagamenti aggiuntivi.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Schermo del telefono in mirroring sul display Android Auto, affiancato alla mappa"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/it-readme.webp" width="640" alt="Duplica lo schermo del telefono su Android Auto con ScreenOnAuto"><br>▶ Duplica lo schermo del telefono su Android Auto con ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Come installare:**

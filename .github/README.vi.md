@@ -8,7 +8,7 @@
 >
 > **Miễn phí. Không có tính năng nào yêu cầu trả thêm tiền.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Màn hình điện thoại được phản chiếu lên màn hình Android Auto, bên cạnh bản đồ"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/vi-readme.webp" width="640" alt="Phản chiếu màn hình điện thoại lên Android Auto với ScreenOnAuto"><br>▶ Phản chiếu màn hình điện thoại lên Android Auto với ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Cách cài đặt:**

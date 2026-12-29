@@ -8,7 +8,7 @@
 >
 > **Gratuito. Ninguna función requiere pago adicional.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Pantalla del teléfono duplicada en la pantalla de Android Auto, junto al mapa"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/es-readme.webp" width="640" alt="Duplica la pantalla del teléfono en Android Auto con ScreenOnAuto"><br>▶ Duplica la pantalla del teléfono en Android Auto con ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Cómo instalar:**

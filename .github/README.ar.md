@@ -8,7 +8,7 @@
 >
 > **مجاني بالكامل. لا تتطلب أي ميزة دفعًا إضافيًا.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="شاشة الهاتف منسوخة على شاشة Android Auto جنبًا إلى جنب مع الخريطة"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/ar-readme.webp" width="640" alt="اعرض شاشة هاتفك على Android Auto مع ScreenOnAuto"><br>▶ اعرض شاشة هاتفك على Android Auto مع ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **طريقة التثبيت:**

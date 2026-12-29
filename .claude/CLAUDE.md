@@ -427,6 +427,12 @@ Site-wide "night-drive" visual identity, shared with the hub (lzn.idv.tw):
   `/join/` links straight to YouTube (vertical upload on phones, new tab) under its intro, or below the action card while
   a signed-up visitor waits — a link, not a player, so `/join/` itself never contacts YouTube before the click.
   A new language needs a row in the data file, two covers and the privacy section.
+- **Introduction video** (added 2026-12-29, all 15 languages): `{% include intro-video.html lang="xx" %}` right after
+  the hero of every landing page (the carousel sits after Features, so two dark head units never touch), plus a
+  linked cover at the top of every README (GitHub can't embed a player; it replaced the screenshot there). Same click-to-load rule and script as the install video, but 16:9 on
+  phones too. Id, titles and the note under it: `_data/intro_video.yml`; covers: `images/intro-video/<lang>.webp`,
+  and `<lang>-readme.webp` with the play button drawn in.
+  The READMEs carry the YouTube link and title by hand, so a new upload means editing them as well.
 - GitHub Pages renders **any** root `.md` into `<name>.html` with the primer theme,
   front matter or not — verified 2026-07-27: `/README.zh-TW.html` was live, themed, and
   **self-canonical**, i.e. indexable duplicate content competing with `/zh-TW/`. Moving

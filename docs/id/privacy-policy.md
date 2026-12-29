@@ -49,13 +49,13 @@ Untuk menjadi penguji, Anda login dengan Google di halaman instal. Hanya alamat 
 
 Proses login ditangani Google: halaman memuat skrip login Google, yang dapat memasang cookie Google dan menerima alamat IP Anda, berdasarkan [Kebijakan Privasi Google](https://policies.google.com/privacy?hl=id). Setelah Anda login, token login yang dikembalikan Google, yang berisi detail Akun Google seperti alamat email, disimpan di penyimpanan sesi browser sampai Anda menutup tab. Halaman mengirim token itu ke server instal (api.screenonauto.lzn.idv.tw), yang menerima alamat IP Anda pada setiap permintaan, tetapi tidak mencatat alamat IP maupun alamat email Anda.
 
-### Video di panduan instalasi
+### Video di situs ini
 
-Panduan instalasi memuat video yang di-hosting di YouTube. Tidak ada yang dimuat dari YouTube sampai Anda menekan putar. Setelah itu, Google menerima alamat IP Anda dan dapat menyimpan data di browser Anda, sesuai [Kebijakan Privasi Google](https://policies.google.com/privacy?hl=id).
+Halaman beranda dan panduan instalasi masing-masing memuat video yang di-hosting di YouTube. Tidak ada yang dimuat dari YouTube sampai Anda menekan putar. Setelah itu, Google menerima alamat IP Anda dan dapat menyimpan data di browser Anda, sesuai [Kebijakan Privasi Google](https://policies.google.com/privacy?hl=id).
 
 ### Selebihnya
 
-Selain login di halaman instal dan video di panduan instalasi, situs ini tidak menggunakan analitik, pelacakan, atau cookie. Pilihan tema terang/gelap Anda disimpan di penyimpanan lokal browser. Situs ini di-hosting di GitHub Pages dan memuat font dari Google Fonts, sehingga GitHub dan Google menerima alamat IP Anda saat menyajikan halaman, sesuai kebijakan privasi masing-masing.
+Selain login di halaman instal dan video, situs ini tidak menggunakan analitik, pelacakan, atau cookie. Pilihan tema terang/gelap Anda disimpan di penyimpanan lokal browser. Situs ini di-hosting di GitHub Pages dan memuat font dari Google Fonts, sehingga GitHub dan Google menerima alamat IP Anda saat menyajikan halaman, sesuai kebijakan privasi masing-masing.
 
 ## Laporan bug yang Anda kirim
 

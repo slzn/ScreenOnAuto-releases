@@ -8,7 +8,7 @@
 >
 > **Gratis. Tidak ada fitur yang memerlukan pembayaran tambahan.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Layar ponsel dicerminkan di layar Android Auto, berdampingan dengan peta"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/id-readme.webp" width="640" alt="Cerminkan Layar Ponsel ke Android Auto dengan ScreenOnAuto"><br>▶ Cerminkan Layar Ponsel ke Android Auto dengan ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Cara instal:**

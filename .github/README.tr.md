@@ -8,7 +8,7 @@
 >
 > **Kullanımı ücretsizdir. Hiçbir özellik ek ödeme gerektirmez.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Android Auto ekranında haritayla yan yana yansıtılan telefon ekranı"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/tr-readme.webp" width="640" alt="ScreenOnAuto ile Telefon Ekranını Android Auto'ya Yansıtın"><br>▶ ScreenOnAuto ile Telefon Ekranını Android Auto'ya Yansıtın (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Nasıl kurulur:**

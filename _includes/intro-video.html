@@ -1,0 +1,16 @@
+{%- comment -%}
+The introduction video, for the landing pages: {% raw %}{% include intro-video.html lang="xx" %}{% endraw %}.
+Same rule as install-video.html: only our own cover loads until play is pressed (the privacy
+policy says so), so never swap this for a plain <iframe>. Always 16:9, also on phones.
+{%- endcomment -%}
+{%- assign v = site.data.intro_video -%}
+{%- assign t = v.text[include.lang] -%}
+<figure class="ivideo intro wrap" data-lang="{{ include.lang }}">
+<a href="https://youtu.be/{{ v.wide }}" data-wide="{{ v.wide }}" aria-label="{{ t.title | escape }} (YouTube, {{ v.length }})">
+<img src="/images/intro-video/{{ include.lang }}.webp" alt="" width="1280" height="720">
+<span class="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12.5-7.5z" fill="currentColor"/></svg></span>
+<bdi class="len">{{ v.length }} · YouTube</bdi>
+</a>
+<figcaption>{{ t.note }}</figcaption>
+</figure>
+<script src="/assets/install-video.js" defer></script>

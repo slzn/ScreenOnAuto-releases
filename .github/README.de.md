@@ -8,7 +8,7 @@
 >
 > **Kostenlos. Keine Funktion erfordert eine zusätzliche Zahlung.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Telefonbildschirm auf dem Android-Auto-Display gespiegelt, neben der Karte"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/de-readme.webp" width="640" alt="Handy-Bildschirm auf Android Auto spiegeln mit ScreenOnAuto"><br>▶ Handy-Bildschirm auf Android Auto spiegeln mit ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **So installierst du:**

@@ -344,6 +344,24 @@ footer .updated { border-top: 0; margin-top: 0; padding-top: 0; }
   [dir="rtl"] .ivideo .play { translate: 50%; }
   .ivideo figcaption { text-align: center; }
 }
+/* Introduction video on the landing pages: 16:9 on phones too */
+.ivideo.intro { margin: 34px auto 0; }
+.ivideo.intro img { display: block; width: 100%; height: auto; }
+.ivideo.intro > a { max-width: none; }
+.ivideo.intro figcaption { text-align: center; }
+/* its cover is full, so a round button sits in the middle and the length in the corner */
+.ivideo.intro .play {
+  inset: 50% auto auto 50%; translate: -50% -50%;
+  justify-content: center; width: 10%; min-width: 58px; aspect-ratio: 1; padding: 0; border-radius: 50%;
+  box-shadow: 0 6px 28px rgb(0 0 0 / 0.55);
+}
+[dir="rtl"] .ivideo.intro .play { translate: -50% -50%; }
+.ivideo.intro .play svg { width: 46%; margin-left: 6%; }
+.ivideo.intro .len {
+  position: absolute; right: 12px; bottom: 12px; padding: 5px 9px; border-radius: 6px;
+  background: rgb(0 0 0 / 0.78); color: #fff; font: 500 0.78rem/1 "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (max-width: 640px) { .ivideo.intro .len { right: 8px; bottom: 8px; font-size: 0.7rem; } }
 
 /* Beta-test form links. The 44-character form id was rendered in full and is pure noise
    to a reader — but the destination is not: this page asks people to sign in with their

@@ -49,13 +49,13 @@ Um Tester zu werden, meldest du dich auf der Installationsseite mit Google an. V
 
 Die Anmeldung übernimmt Google: Die Seite lädt das Anmeldeskript von Google, das Google-Cookies setzen kann und deine IP-Adresse erhält, gemäß der [Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de). Nach der Anmeldung liegt das von Google zurückgegebene Anmelde-Token, das Daten deines Google-Kontos wie die E-Mail-Adresse enthält, im Sitzungsspeicher deines Browsers, bis du den Tab schließt. Die Seite sendet es an den Installationsserver (api.screenonauto.lzn.idv.tw). Dieser erhält bei jeder Anfrage deine IP-Adresse, protokolliert aber weder deine IP-Adresse noch deine E-Mail-Adresse.
 
-### Video in der Installationsanleitung
+### Videos auf dieser Website
 
-Die Installationsanleitung enthält ein Video, das auf YouTube liegt. Von YouTube wird nichts geladen, bis du auf Wiedergabe tippst. Danach erhält Google deine IP-Adresse und kann Daten in deinem Browser speichern, gemäß der [Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de).
+Die Startseite und die Installationsanleitung enthalten jeweils ein Video, das auf YouTube liegt. Von YouTube wird nichts geladen, bis du auf Wiedergabe tippst. Danach erhält Google deine IP-Adresse und kann Daten in deinem Browser speichern, gemäß der [Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de).
 
 ### Alles andere
 
-Abgesehen von der Anmeldung auf der Installationsseite und dem Video in der Installationsanleitung verwendet die Website keine Analyse, kein Tracking und keine Cookies. Deine Wahl zwischen hellem und dunklem Design wird im lokalen Speicher deines Browsers abgelegt. Die Website wird über GitHub Pages bereitgestellt und lädt ihre Schriften von Google Fonts. Dadurch erhalten GitHub und Google beim Ausliefern der Seiten deine IP-Adresse, gemäß ihren eigenen Datenschutzerklärungen.
+Abgesehen von der Anmeldung auf der Installationsseite und den Videos verwendet die Website keine Analyse, kein Tracking und keine Cookies. Deine Wahl zwischen hellem und dunklem Design wird im lokalen Speicher deines Browsers abgelegt. Die Website wird über GitHub Pages bereitgestellt und lädt ihre Schriften von Google Fonts. Dadurch erhalten GitHub und Google beim Ausliefern der Seiten deine IP-Adresse, gemäß ihren eigenen Datenschutzerklärungen.
 
 ## Fehlerberichte, die du sendest
 

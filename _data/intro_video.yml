@@ -1,0 +1,51 @@
+# The introduction video on the 15 landing pages (_includes/intro-video.html) and, as a linked
+# cover, in the READMEs. Subtitles and dubbed audio of every language are on YouTube; title
+# and note repeat the YouTube texts. The vertical upload is youtube.com/shorts/mrOiettrqG8.
+wide: C4LEWnwwr-Y
+length: "0:48"
+text:
+  en:
+    title: "Mirror Your Phone to Android Auto with ScreenOnAuto"
+    note: "The screens in this video are illustrations. Narration is AI-generated."
+  zh-TW:
+    title: "把手機畫面鏡像到 Android Auto｜ScreenOnAuto"
+    note: "影片中的畫面為示意。本影片旁白由 AI 語音合成。"
+  pt-BR:
+    title: "Espelhe a tela do celular no Android Auto com o ScreenOnAuto"
+    note: "As telas deste vídeo são ilustrativas. Narração gerada por IA."
+  es:
+    title: "Duplica la pantalla del teléfono en Android Auto con ScreenOnAuto"
+    note: "Las pantallas de este vídeo son ilustrativas. Narración generada por IA."
+  de:
+    title: "Handy-Bildschirm auf Android Auto spiegeln mit ScreenOnAuto"
+    note: "Die Bildschirme in diesem Video sind Illustrationen. Die Sprecherstimme ist KI-generiert."
+  fr:
+    title: "Dupliquer l'écran du téléphone sur Android Auto avec ScreenOnAuto"
+    note: "Les écrans de cette vidéo sont des illustrations. Voix off générée par IA."
+  it:
+    title: "Duplica lo schermo del telefono su Android Auto con ScreenOnAuto"
+    note: "Le schermate in questo video sono illustrative. Voce narrante generata dall'IA."
+  tr:
+    title: "ScreenOnAuto ile Telefon Ekranını Android Auto'ya Yansıtın"
+    note: "Bu videodaki ekranlar temsilîdir. Seslendirme yapay zekâ ile oluşturulmuştur."
+  ar:
+    title: "اعرض شاشة هاتفك على Android Auto مع ScreenOnAuto"
+    note: "الشاشات في هذا الفيديو توضيحية. التعليق الصوتي مُنشأ بالذكاء الاصطناعي."
+  ko:
+    title: "휴대전화 화면을 Android Auto에 미러링하기 | ScreenOnAuto"
+    note: "영상 속 화면은 이해를 돕기 위한 예시입니다. 이 영상의 내레이션은 AI로 생성되었습니다."
+  ru:
+    title: "Экран телефона на Android Auto — ScreenOnAuto"
+    note: "Экраны в этом видео — иллюстрации. Закадровый голос создан с помощью ИИ."
+  vi:
+    title: "Phản chiếu màn hình điện thoại lên Android Auto với ScreenOnAuto"
+    note: "Các màn hình trong video chỉ mang tính minh họa. Giọng thuyết minh được tạo bằng AI."
+  id:
+    title: "Cerminkan Layar Ponsel ke Android Auto dengan ScreenOnAuto"
+    note: "Layar dalam video ini hanya ilustrasi. Narasi dibuat dengan AI."
+  ja:
+    title: "スマホの画面を Android Auto にミラーリング｜ScreenOnAuto"
+    note: "動画内の画面はイメージです。ナレーションは AI による合成音声です。"
+  th:
+    title: "สะท้อนหน้าจอโทรศัพท์ไปยัง Android Auto ด้วย ScreenOnAuto"
+    note: "หน้าจอในวิดีโอนี้เป็นภาพประกอบ เสียงบรรยายสร้างด้วย AI"

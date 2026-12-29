@@ -8,7 +8,7 @@
 >
 > **Бесплатно. Ни одна функция не требует дополнительной оплаты.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Экран телефона, дублированный на дисплей Android Auto рядом с картой"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/ru-readme.webp" width="640" alt="Экран телефона на Android Auto — ScreenOnAuto"><br>▶ Экран телефона на Android Auto — ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Как установить:**

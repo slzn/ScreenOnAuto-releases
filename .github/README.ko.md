@@ -8,7 +8,7 @@
 >
 > **무료로 사용할 수 있으며, 추가 결제가 필요한 기능은 없습니다.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Android Auto 디스플레이에 지도와 나란히 미러링된 휴대전화 화면"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/ko-readme.webp" width="640" alt="휴대전화 화면을 Android Auto에 미러링하기 | ScreenOnAuto"><br>▶ 휴대전화 화면을 Android Auto에 미러링하기 | ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **설치 방법:**

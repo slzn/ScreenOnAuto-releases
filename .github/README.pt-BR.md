@@ -8,7 +8,7 @@
 >
 > **Gratuito. Nenhum recurso exige pagamento adicional.**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="Tela do celular espelhada na tela do Android Auto, lado a lado com o mapa"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/pt-BR-readme.webp" width="640" alt="Espelhe a tela do celular no Android Auto com o ScreenOnAuto"><br>▶ Espelhe a tela do celular no Android Auto com o ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **Como instalar:**

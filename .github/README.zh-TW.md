@@ -8,7 +8,7 @@
 >
 > **完全免費，所有功能無需額外付費。**
 
-<p align="center"><img src="../images/screenshot-legacy-split.png" alt="手機畫面鏡像至 Android Auto 顯示器，與地圖並排顯示"></p>
+<p align="center"><a href="https://youtu.be/C4LEWnwwr-Y"><img src="../images/intro-video/zh-TW-readme.webp" width="640" alt="把手機畫面鏡像到 Android Auto｜ScreenOnAuto"><br>▶ 把手機畫面鏡像到 Android Auto｜ScreenOnAuto (0:48)</a></p>
 
 > [!IMPORTANT]
 > **安裝方式：**
