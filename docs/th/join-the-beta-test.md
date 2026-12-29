@@ -5,7 +5,7 @@ lang: th
 slug: join-the-beta-test
 permalink: /docs/th/join-the-beta-test/
 date: 2026-11-18
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-29
 ---
 
 # ติดตั้งผ่านโปรแกรมทดสอบของ Google Play

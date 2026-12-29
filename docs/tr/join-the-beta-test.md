@@ -5,7 +5,7 @@ lang: tr
 slug: join-the-beta-test
 permalink: /docs/tr/join-the-beta-test/
 date: 2026-07-20
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-29
 ---
 
 # Google Play Test Programı Üzerinden Yükleme

@@ -5,7 +5,7 @@ lang: de
 slug: join-the-beta-test
 permalink: /docs/de/join-the-beta-test/
 date: 2026-07-16
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-29
 ---
 
 # Über das Google-Play-Testprogramm installieren
